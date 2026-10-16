@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "es",
-  "revision": 1,
+  "revision": 2,
   "title": "Verdad o reto – España",
   "minAppVersion": "1.0.0",
   "items": [
@@ -439,6 +439,171 @@
       "tier": "pro",
       "kind": "dare",
       "text": "Describe un castillo de arena imaginario."
+    },
+    {
+      "id": "tod_es_0032",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué superpoder te gustaría tener durante un día?"
+    },
+    {
+      "id": "tod_es_0033",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué personaje de dibujos animados te gustaría conocer?"
+    },
+    {
+      "id": "tod_es_0034",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué es lo más divertido que te ha pasado en el colegio?"
+    },
+    {
+      "id": "tod_es_0035",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué te gustaría aprender este año?"
+    },
+    {
+      "id": "tod_es_0036",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿A qué jugabas más cuando eras pequeño o pequeña?"
+    },
+    {
+      "id": "tod_es_0037",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué canción te recuerda a unas vacaciones bonitas?"
+    },
+    {
+      "id": "tod_es_0038",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué lugar te gustaría enseñar a toda la familia?"
+    },
+    {
+      "id": "tod_es_0039",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Camina como un pingüino hasta la puerta y vuelve."
+    },
+    {
+      "id": "tod_es_0040",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Pon tres caras de animales diferentes."
+    },
+    {
+      "id": "tod_es_0041",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Mantén un libro en la cabeza durante diez segundos."
+    },
+    {
+      "id": "tod_es_0042",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Describe tu mañana en solo cinco palabras."
+    },
+    {
+      "id": "tod_es_0043",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Enseña al grupo un juego corto de tu infancia."
+    },
+    {
+      "id": "tod_es_0044",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Cuenta una historia de tres frases que termine bien."
+    },
+    {
+      "id": "tod_es_0045",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Nombra cinco cosas azules que veas desde tu sitio."
     }
   ]
 }

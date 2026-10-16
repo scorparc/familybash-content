@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "pt",
-  "revision": 1,
+  "revision": 2,
   "title": "Bomba de palavras – Portugal",
   "minAppVersion": "1.0.0",
   "items": [
@@ -327,6 +327,89 @@
       "tier": "pro",
       "category": "Cidades junto ao mar",
       "examples": "Porto, Faro, Setúbal"
+    },
+    {
+      "id": "wb_pt_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animais da selva",
+      "examples": "macaco, leão, papagaio"
+    },
+    {
+      "id": "wb_pt_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Brinquedos",
+      "examples": "boneca, bola, pião"
+    },
+    {
+      "id": "wb_pt_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Na cozinha",
+      "examples": "colher, frigideira, frigorífico"
+    },
+    {
+      "id": "wb_pt_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Partes do corpo",
+      "examples": "mão, joelho, nariz"
+    },
+    {
+      "id": "wb_pt_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Países da Europa",
+      "examples": "Espanha, França, Itália"
+    },
+    {
+      "id": "wb_pt_0029",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "No escritório",
+      "examples": "agrafador, impressora, pasta"
+    },
+    {
+      "id": "wb_pt_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Ferramentas",
+      "examples": "martelo, serrote, chave de fendas"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "fr",
-  "revision": 1,
+  "revision": 2,
   "title": "Imposteur – France",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,64 @@
       "category": "Animaux",
       "word": "Hérisson",
       "emoji": "🦔"
+    },
+    {
+      "id": "imp_fr_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🦒",
+      "category": "Animaux",
+      "word": "Girafe"
+    },
+    {
+      "id": "imp_fr_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🍓",
+      "category": "Goûter",
+      "word": "Fraise"
+    },
+    {
+      "id": "imp_fr_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛒",
+      "category": "Lieux",
+      "word": "Marché"
+    },
+    {
+      "id": "imp_fr_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🔦",
+      "category": "Objets",
+      "word": "Lampe de poche"
     }
   ]
 }

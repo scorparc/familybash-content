@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "fr",
-  "revision": 1,
+  "revision": 2,
   "title": "Bombe à mots – France",
   "minAppVersion": "1.0.0",
   "items": [
@@ -327,6 +327,89 @@
       "tier": "pro",
       "category": "Villes au bord de la mer",
       "examples": "Nice, Brest, Marseille"
+    },
+    {
+      "id": "wb_fr_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animaux de la jungle",
+      "examples": "singe, lion, perroquet"
+    },
+    {
+      "id": "wb_fr_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Jouets",
+      "examples": "poupée, ballon, toupie"
+    },
+    {
+      "id": "wb_fr_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dans la cuisine",
+      "examples": "cuillère, poêle, frigo"
+    },
+    {
+      "id": "wb_fr_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parties du corps",
+      "examples": "main, genou, nez"
+    },
+    {
+      "id": "wb_fr_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Pays d'Europe",
+      "examples": "Espagne, Italie, Portugal"
+    },
+    {
+      "id": "wb_fr_0029",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Au bureau",
+      "examples": "agrafeuse, imprimante, classeur"
+    },
+    {
+      "id": "wb_fr_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Outils",
+      "examples": "marteau, scie, tournevis"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "pt",
-  "revision": 1,
+  "revision": 2,
   "title": "Preferias? – Portugal",
   "minAppVersion": "1.0.0",
   "items": [
@@ -327,6 +327,97 @@
       "tier": "pro",
       "optionA": "organizar uma festa surpresa",
       "optionB": "organizar um passeio surpresa"
+    },
+    {
+      "id": "wyr_pt_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "ter um dragão como animal de estimação",
+      "optionB": "ter um unicórnio como animal de estimação"
+    },
+    {
+      "id": "wyr_pt_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "comer só gelado durante um dia",
+      "optionB": "comer só piza durante um dia"
+    },
+    {
+      "id": "wyr_pt_0026",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "conseguir falar com os animais",
+      "optionB": "falar todas as línguas do mundo"
+    },
+    {
+      "id": "wyr_pt_0027",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "viver num castelo",
+      "optionB": "viver num barco"
+    },
+    {
+      "id": "wyr_pt_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "viajar até ao passado",
+      "optionB": "viajar até ao futuro"
+    },
+    {
+      "id": "wyr_pt_0029",
+      "ageBands": [
+        "teen",
+        "adult"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "saber sempre a resposta certa",
+      "optionB": "fazer sempre rir os outros"
+    },
+    {
+      "id": "wyr_pt_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "passar as férias na montanha",
+      "optionB": "passá-las junto ao mar"
+    },
+    {
+      "id": "wyr_pt_0031",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "cozinhar para todos",
+      "optionB": "lavar a loiça de todos"
     }
   ]
 }

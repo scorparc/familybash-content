@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "es",
-  "revision": 1,
+  "revision": 2,
   "title": "Mímica – España",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,70 @@
       "term": "Buscar las llaves",
       "emoji": "🔑",
       "difficulty": 3
+    },
+    {
+      "id": "cha_es_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🐧",
+      "difficulty": 1,
+      "term": "Pingüino"
+    },
+    {
+      "id": "cha_es_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "⛄",
+      "difficulty": 1,
+      "term": "Hacer un muñeco de nieve"
+    },
+    {
+      "id": "cha_es_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛞",
+      "difficulty": 2,
+      "term": "Cambiar una rueda pinchada"
+    },
+    {
+      "id": "cha_es_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🪛",
+      "difficulty": 3,
+      "term": "Montar un mueble con instrucciones"
+    },
+    {
+      "id": "cha_es_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "📱",
+      "difficulty": 2,
+      "term": "Videollamada con mala conexión"
     }
   ]
 }

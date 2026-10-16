@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "pt",
-  "revision": 1,
+  "revision": 2,
   "title": "Mímica – Portugal",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,70 @@
       "term": "Procurar os óculos",
       "emoji": "👓",
       "difficulty": 3
+    },
+    {
+      "id": "cha_pt_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🐧",
+      "difficulty": 1,
+      "term": "Pinguim"
+    },
+    {
+      "id": "cha_pt_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "⛄",
+      "difficulty": 1,
+      "term": "Fazer um boneco de neve"
+    },
+    {
+      "id": "cha_pt_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛞",
+      "difficulty": 2,
+      "term": "Mudar um pneu furado"
+    },
+    {
+      "id": "cha_pt_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🪛",
+      "difficulty": 3,
+      "term": "Montar um móvel com instruções"
+    },
+    {
+      "id": "cha_pt_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "📱",
+      "difficulty": 2,
+      "term": "Videochamada com má ligação"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "es",
-  "revision": 1,
+  "revision": 2,
   "title": "Impostor – España",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,64 @@
       "category": "Animales",
       "word": "Caballo",
       "emoji": "🐎"
+    },
+    {
+      "id": "imp_es_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🦒",
+      "category": "Animales",
+      "word": "Jirafa"
+    },
+    {
+      "id": "imp_es_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🍓",
+      "category": "Comida",
+      "word": "Fresa"
+    },
+    {
+      "id": "imp_es_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛒",
+      "category": "Lugares",
+      "word": "Mercado"
+    },
+    {
+      "id": "imp_es_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🔦",
+      "category": "Objetos",
+      "word": "Linterna"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "fr",
-  "revision": 1,
+  "revision": 2,
   "title": "Qui serait le plus susceptible ? – France",
   "minAppVersion": "1.0.0",
   "items": [
@@ -304,6 +304,103 @@
       "filter": "clean",
       "tier": "pro",
       "text": "Qui choisirait la musique d'une fête de famille ?"
+    },
+    {
+      "id": "who_fr_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui construirait le plus haut château de sable ?"
+    },
+    {
+      "id": "who_fr_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui rirait le plus fort à un spectacle de clowns ?"
+    },
+    {
+      "id": "who_fr_0026",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui inventerait le meilleur nouveau jeu ?"
+    },
+    {
+      "id": "who_fr_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui organiserait les vacances parfaites pour tout le monde ?"
+    },
+    {
+      "id": "who_fr_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui se perdrait même avec une carte ?"
+    },
+    {
+      "id": "who_fr_0029",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui connaîtrait encore les paroles d'une vieille chanson ?"
+    },
+    {
+      "id": "who_fr_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui cuisinerait pour vingt personnes sans stresser ?"
+    },
+    {
+      "id": "who_fr_0031",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui lirait un livre entier en une seule journée ?"
+    },
+    {
+      "id": "who_fr_0032",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "family",
+      "tier": "free",
+      "text": "Qui s'endormirait le premier devant un film ?"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "it",
-  "revision": 1,
+  "revision": 2,
   "title": "Bomba di parole – Italia",
   "minAppVersion": "1.0.0",
   "items": [
@@ -327,6 +327,89 @@
       "tier": "pro",
       "category": "Città sul mare",
       "examples": "Genova, Bari, Palermo"
+    },
+    {
+      "id": "wb_it_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animali della giungla",
+      "examples": "scimmia, leone, pappagallo"
+    },
+    {
+      "id": "wb_it_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Giocattoli",
+      "examples": "bambola, palla, trottola"
+    },
+    {
+      "id": "wb_it_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "In cucina",
+      "examples": "cucchiaio, padella, frigorifero"
+    },
+    {
+      "id": "wb_it_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parti del corpo",
+      "examples": "mano, ginocchio, naso"
+    },
+    {
+      "id": "wb_it_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Paesi europei",
+      "examples": "Francia, Spagna, Portogallo"
+    },
+    {
+      "id": "wb_it_0029",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "In ufficio",
+      "examples": "spillatrice, stampante, raccoglitore"
+    },
+    {
+      "id": "wb_it_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Attrezzi",
+      "examples": "martello, sega, cacciavite"
     }
   ]
 }

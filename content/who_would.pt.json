@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "pt",
-  "revision": 1,
-  "title": "Quem seria mais capaz? – Portugal",
+  "revision": 2,
+  "title": "Quem é mais provável? – Portugal",
   "minAppVersion": "1.0.0",
   "items": [
     {
@@ -304,6 +304,103 @@
       "filter": "clean",
       "tier": "pro",
       "text": "Quem escolheria a música de uma festa de família?"
+    },
+    {
+      "id": "who_pt_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem construiria o castelo de areia mais alto?"
+    },
+    {
+      "id": "who_pt_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem se riria mais alto num espetáculo de palhaços?"
+    },
+    {
+      "id": "who_pt_0026",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem inventaria o melhor jogo novo?"
+    },
+    {
+      "id": "who_pt_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem organizaria as férias perfeitas para todos?"
+    },
+    {
+      "id": "who_pt_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem se perderia mesmo com um mapa?"
+    },
+    {
+      "id": "who_pt_0029",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem ainda saberia a letra de uma canção antiga?"
+    },
+    {
+      "id": "who_pt_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem cozinharia para vinte pessoas sem stress?"
+    },
+    {
+      "id": "who_pt_0031",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem leria um livro inteiro num só dia?"
+    },
+    {
+      "id": "who_pt_0032",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "family",
+      "tier": "free",
+      "text": "Quem adormeceria primeiro a ver um filme?"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "pt",
-  "revision": 1,
+  "revision": 2,
   "title": "Impostor – Portugal",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,64 @@
       "category": "Animais",
       "word": "Golfinho",
       "emoji": "🐬"
+    },
+    {
+      "id": "imp_pt_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🦒",
+      "category": "Animais",
+      "word": "Girafa"
+    },
+    {
+      "id": "imp_pt_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🍓",
+      "category": "Comida",
+      "word": "Morango"
+    },
+    {
+      "id": "imp_pt_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛒",
+      "category": "Lugares",
+      "word": "Mercado"
+    },
+    {
+      "id": "imp_pt_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🔦",
+      "category": "Objetos",
+      "word": "Lanterna"
     }
   ]
 }

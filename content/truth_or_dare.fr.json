@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "fr",
-  "revision": 1,
+  "revision": 2,
   "title": "Action ou vérité – France",
   "minAppVersion": "1.0.0",
   "items": [
@@ -439,6 +439,171 @@
       "tier": "pro",
       "kind": "dare",
       "text": "Décris un château de sable imaginaire."
+    },
+    {
+      "id": "tod_fr_0032",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quel super-pouvoir aimerais-tu avoir pendant une journée ?"
+    },
+    {
+      "id": "tod_fr_0033",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quel personnage de dessin animé aimerais-tu rencontrer ?"
+    },
+    {
+      "id": "tod_fr_0034",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quelle est la chose la plus drôle qui t'est arrivée à l'école ?"
+    },
+    {
+      "id": "tod_fr_0035",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Qu'aimerais-tu apprendre cette année ?"
+    },
+    {
+      "id": "tod_fr_0036",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "À quoi jouais-tu le plus quand tu étais petit ou petite ?"
+    },
+    {
+      "id": "tod_fr_0037",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quelle chanson te rappelle de belles vacances ?"
+    },
+    {
+      "id": "tod_fr_0038",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quel endroit aimerais-tu faire découvrir à toute la famille ?"
+    },
+    {
+      "id": "tod_fr_0039",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Marche comme un pingouin jusqu'à la porte et reviens."
+    },
+    {
+      "id": "tod_fr_0040",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Fais trois têtes d'animaux différentes."
+    },
+    {
+      "id": "tod_fr_0041",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Garde un livre en équilibre sur ta tête pendant dix secondes."
+    },
+    {
+      "id": "tod_fr_0042",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Décris ta matinée en cinq mots seulement."
+    },
+    {
+      "id": "tod_fr_0043",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Apprends au groupe un petit jeu de ton enfance."
+    },
+    {
+      "id": "tod_fr_0044",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Raconte une histoire en trois phrases qui finit bien."
+    },
+    {
+      "id": "tod_fr_0045",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Cite cinq choses bleues que tu vois depuis ta place."
     }
   ]
 }

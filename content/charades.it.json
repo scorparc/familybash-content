@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "it",
-  "revision": 1,
+  "revision": 2,
   "title": "Mimo – Italia",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,70 @@
       "term": "Cercare gli occhiali",
       "emoji": "👓",
       "difficulty": 3
+    },
+    {
+      "id": "cha_it_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🐧",
+      "difficulty": 1,
+      "term": "Pinguino"
+    },
+    {
+      "id": "cha_it_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "⛄",
+      "difficulty": 1,
+      "term": "Fare un pupazzo di neve"
+    },
+    {
+      "id": "cha_it_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛞",
+      "difficulty": 2,
+      "term": "Cambiare una gomma bucata"
+    },
+    {
+      "id": "cha_it_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🪛",
+      "difficulty": 3,
+      "term": "Montare un mobile con le istruzioni"
+    },
+    {
+      "id": "cha_it_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "📱",
+      "difficulty": 2,
+      "term": "Videochiamata con la linea che salta"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "it",
-  "revision": 1,
+  "revision": 2,
   "title": "Impostore – Italia",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,64 @@
       "category": "Animali",
       "word": "Riccio",
       "emoji": "🦔"
+    },
+    {
+      "id": "imp_it_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🦒",
+      "category": "Animali",
+      "word": "Giraffa"
+    },
+    {
+      "id": "imp_it_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🍓",
+      "category": "Cibo",
+      "word": "Fragola"
+    },
+    {
+      "id": "imp_it_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛒",
+      "category": "Luoghi",
+      "word": "Mercato"
+    },
+    {
+      "id": "imp_it_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🔦",
+      "category": "Oggetti",
+      "word": "Torcia"
     }
   ]
 }

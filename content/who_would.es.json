@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "es",
-  "revision": 1,
-  "title": "¿Quién sería más capaz? – España",
+  "revision": 2,
+  "title": "¿Quién es más probable? – España",
   "minAppVersion": "1.0.0",
   "items": [
     {
@@ -304,6 +304,103 @@
       "filter": "clean",
       "tier": "pro",
       "text": "¿Quién escogería la música para una fiesta familiar?"
+    },
+    {
+      "id": "who_es_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién construiría el castillo de arena más alto?"
+    },
+    {
+      "id": "who_es_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién se reiría más fuerte en un espectáculo de payasos?"
+    },
+    {
+      "id": "who_es_0026",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13",
+        "teen"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién inventaría el mejor juego nuevo?"
+    },
+    {
+      "id": "who_es_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién organizaría las vacaciones perfectas para todos?"
+    },
+    {
+      "id": "who_es_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién se perdería incluso con un mapa?"
+    },
+    {
+      "id": "who_es_0029",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién se sabría todavía la letra de una canción antigua?"
+    },
+    {
+      "id": "who_es_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién cocinaría para veinte personas sin estresarse?"
+    },
+    {
+      "id": "who_es_0031",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién leería un libro entero en un solo día?"
+    },
+    {
+      "id": "who_es_0032",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "family",
+      "tier": "free",
+      "text": "¿Quién se quedaría dormido primero viendo una película?"
     }
   ]
 }

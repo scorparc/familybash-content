@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "es",
-  "revision": 1,
+  "revision": 2,
   "title": "Bomba de palabras – España",
   "minAppVersion": "1.0.0",
   "items": [
@@ -327,6 +327,89 @@
       "tier": "pro",
       "category": "Pueblos o ciudades con playa",
       "examples": "Cádiz, Málaga, Alicante"
+    },
+    {
+      "id": "wb_es_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animales de la selva",
+      "examples": "mono, león, loro"
+    },
+    {
+      "id": "wb_es_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Juguetes",
+      "examples": "muñeca, pelota, peonza"
+    },
+    {
+      "id": "wb_es_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cosas de la cocina",
+      "examples": "cuchara, sartén, nevera"
+    },
+    {
+      "id": "wb_es_0027",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Partes del cuerpo",
+      "examples": "mano, rodilla, nariz"
+    },
+    {
+      "id": "wb_es_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Países de Europa",
+      "examples": "Francia, Italia, Portugal"
+    },
+    {
+      "id": "wb_es_0029",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cosas de una oficina",
+      "examples": "grapadora, impresora, carpeta"
+    },
+    {
+      "id": "wb_es_0030",
+      "ageBands": [
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Herramientas",
+      "examples": "martillo, sierra, destornillador"
     }
   ]
 }

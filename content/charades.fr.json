@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "fr",
-  "revision": 1,
+  "revision": 2,
   "title": "Mimes – France",
   "minAppVersion": "1.0.0",
   "items": [
@@ -350,6 +350,70 @@
       "term": "Chercher ses lunettes",
       "emoji": "👓",
       "difficulty": 3
+    },
+    {
+      "id": "cha_fr_0024",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🐧",
+      "difficulty": 1,
+      "term": "Pingouin"
+    },
+    {
+      "id": "cha_fr_0025",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "⛄",
+      "difficulty": 1,
+      "term": "Faire un bonhomme de neige"
+    },
+    {
+      "id": "cha_fr_0026",
+      "ageBands": [
+        "kid_10_13",
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🛞",
+      "difficulty": 2,
+      "term": "Changer un pneu crevé"
+    },
+    {
+      "id": "cha_fr_0027",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "🪛",
+      "difficulty": 3,
+      "term": "Monter un meuble en kit"
+    },
+    {
+      "id": "cha_fr_0028",
+      "ageBands": [
+        "teen",
+        "adult",
+        "senior"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "emoji": "📱",
+      "difficulty": 2,
+      "term": "Appel vidéo avec une mauvaise connexion"
     }
   ]
 }
