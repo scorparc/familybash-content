@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "en",
-  "revision": 3,
+  "revision": 4,
   "title": "Who's more likely – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "who_en_0001",
@@ -150,6 +150,70 @@
     {"id":"who_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Who's most likely to plant a garden of wildflowers?"},
     {"id":"who_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Who's most likely to plan a picnic despite the rain?"},
     {"id":"who_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Who's most likely to find a funny name for a pet?"},
-    {"id":"who_en_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Who's most likely to open a museum of odd inventions?"}
+    {"id":"who_en_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Who's most likely to open a museum of odd inventions?"},
+    {
+      "id": "who_en_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to build the biggest snowman?"
+    },
+    {
+      "id": "who_en_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to sneak cookies?"
+    },
+    {
+      "id": "who_en_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to look for presents early in the morning?"
+    },
+    {
+      "id": "who_en_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to win a snowball fight?"
+    },
+    {
+      "id": "who_en_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to stay in pyjamas all day?"
+    },
+    {
+      "id": "who_en_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to sing winter songs the loudest?"
+    },
+    {
+      "id": "who_en_0038",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to wrap presents the most beautifully?"
+    },
+    {
+      "id": "who_en_0039",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Who is most likely to leave their gloves somewhere?"
+    }
   ]
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "it",
-  "revision": 2,
+  "revision": 3,
   "title": "Impostore – Italia",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "imp_it_0001",
@@ -408,6 +408,86 @@
       "emoji": "🔦",
       "category": "Oggetti",
       "word": "Torcia"
+    },
+    {
+      "id": "imp_it_0028",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛄",
+      "category": "Inverno",
+      "word": "Pupazzo di neve"
+    },
+    {
+      "id": "imp_it_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🛷",
+      "category": "Inverno",
+      "word": "Slitta"
+    },
+    {
+      "id": "imp_it_0030",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "category": "Inverno",
+      "word": "Albero di Natale"
+    },
+    {
+      "id": "imp_it_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "category": "Inverno",
+      "word": "Biscotto"
+    },
+    {
+      "id": "imp_it_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "category": "Inverno",
+      "word": "Regalo"
+    },
+    {
+      "id": "imp_it_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🧤",
+      "category": "Inverno",
+      "word": "Guanto"
+    },
+    {
+      "id": "imp_it_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🕯️",
+      "category": "Inverno",
+      "word": "Candela"
+    },
+    {
+      "id": "imp_it_0035",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "category": "Inverno",
+      "word": "Pattino da ghiaccio"
     }
   ]
 }

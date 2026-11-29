@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "en",
-  "revision": 4,
+  "revision": 5,
   "title": "Truth or Dare – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "tod_en_0001",
@@ -288,6 +288,78 @@
     {"id":"tod_en_0042","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Make three different animal sounds."},
     {"id":"tod_en_0043","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"What new thing did you learn recently?"},
     {"id":"tod_en_0044","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Draw a star in the air with your finger."},
-    {"id":"tod_en_0045","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Which superpower would be useful every day?"}
+    {"id":"tod_en_0045","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Which superpower would be useful every day?"},
+    {
+      "id": "tod_en_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "What do you like best about winter?"
+    },
+    {
+      "id": "tod_en_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Which present really surprised you once?"
+    },
+    {
+      "id": "tod_en_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Which food means holidays to you?"
+    },
+    {
+      "id": "tod_en_0049",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "What was winter like when you were a child?"
+    },
+    {
+      "id": "tod_en_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Do your best reindeer impression."
+    },
+    {
+      "id": "tod_en_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Sing or hum a winter song."
+    },
+    {
+      "id": "tod_en_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Stand like a snowman and slowly melt."
+    },
+    {
+      "id": "tod_en_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Give everyone at the table a good wish for the new year."
+    }
   ]
 }

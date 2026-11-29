@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Preferias? – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wyr_pt_0001",
@@ -418,6 +418,78 @@
       "tier": "free",
       "optionA": "cozinhar para todos",
       "optionB": "lavar a loiça de todos"
+    },
+    {
+      "id": "wyr_pt_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "fazer um boneco de neve gigante",
+      "optionB": "construir um iglu"
+    },
+    {
+      "id": "wyr_pt_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "fazer bolachas",
+      "optionB": "enfeitar a árvore"
+    },
+    {
+      "id": "wyr_pt_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "andar de trenó",
+      "optionB": "patinar no gelo"
+    },
+    {
+      "id": "wyr_pt_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "ter uma rena de estimação",
+      "optionB": "ter um pinguim de estimação"
+    },
+    {
+      "id": "wyr_pt_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "receber um presente grande",
+      "optionB": "receber muitos presentes pequenos"
+    },
+    {
+      "id": "wyr_pt_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "que neve todos os dias",
+      "optionB": "receber um presente todos os dias"
+    },
+    {
+      "id": "wyr_pt_0038",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "passar as festas em casa",
+      "optionB": "passar as festas na praia"
+    },
+    {
+      "id": "wyr_pt_0039",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "oferecer presentes feitos à mão",
+      "optionB": "oferecer passeios em conjunto"
     }
   ]
 }

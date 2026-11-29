@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "de",
-  "revision": 3,
+  "revision": 4,
   "title": "Wer würde eher – Basis DE",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "who_de_0001",
@@ -157,6 +157,70 @@
     {"id":"who_de_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Wer würde eher einen Garten voller Wildblumen anlegen?"},
     {"id":"who_de_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Wer würde eher bei Regen trotzdem ein Picknick planen?"},
     {"id":"who_de_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Wer würde eher einen lustigen Namen für ein Haustier finden?"},
-    {"id":"who_de_0032","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Wer würde eher ein Museum für seltsame Erfindungen eröffnen?"}
+    {"id":"who_de_0032","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","text":"Wer würde eher ein Museum für seltsame Erfindungen eröffnen?"},
+    {
+      "id": "who_de_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher den größten Schneemann bauen?"
+    },
+    {
+      "id": "who_de_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher heimlich Plätzchen naschen?"
+    },
+    {
+      "id": "who_de_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher schon früh morgens die Geschenke suchen?"
+    },
+    {
+      "id": "who_de_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher beim Schneeballwerfen gewinnen?"
+    },
+    {
+      "id": "who_de_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher den ganzen Tag im Schlafanzug bleiben?"
+    },
+    {
+      "id": "who_de_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher beim Winterlied am lautesten mitsingen?"
+    },
+    {
+      "id": "who_de_0039",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher die Geschenke am schönsten einpacken?"
+    },
+    {
+      "id": "who_de_0040",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Wer würde eher die Handschuhe irgendwo vergessen?"
+    }
   ]
 }

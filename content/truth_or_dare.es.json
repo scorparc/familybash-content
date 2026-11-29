@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "es",
-  "revision": 2,
+  "revision": 3,
   "title": "Verdad o reto – España",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "tod_es_0001",
@@ -604,6 +604,78 @@
       "tier": "free",
       "kind": "dare",
       "text": "Nombra cinco cosas azules que veas desde tu sitio."
+    },
+    {
+      "id": "tod_es_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "¿Qué es lo que más te gusta del invierno?"
+    },
+    {
+      "id": "tod_es_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "¿Qué regalo te sorprendió de verdad?"
+    },
+    {
+      "id": "tod_es_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "¿Qué comida no puede faltar en las fiestas?"
+    },
+    {
+      "id": "tod_es_0049",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "¿Cómo era el invierno cuando eras pequeño o pequeña?"
+    },
+    {
+      "id": "tod_es_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Imita a un reno."
+    },
+    {
+      "id": "tod_es_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Canta o tararea una canción de invierno."
+    },
+    {
+      "id": "tod_es_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Ponte como un muñeco de nieve y derrítete despacio."
+    },
+    {
+      "id": "tod_es_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Desea algo bueno para el año nuevo a cada persona de la mesa."
     }
   ]
 }

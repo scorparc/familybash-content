@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Bombe à mots – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wb_fr_0001",
@@ -410,6 +410,78 @@
       "tier": "free",
       "category": "Outils",
       "examples": "marteau, scie, tournevis"
+    },
+    {
+      "id": "wb_fr_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Vêtements d'hiver",
+      "examples": "bonnet, écharpe, bottes"
+    },
+    {
+      "id": "wb_fr_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Choses sur le sapin de Noël",
+      "examples": "boule, étoile, guirlande"
+    },
+    {
+      "id": "wb_fr_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Choses qu'on peut demander en cadeau",
+      "examples": "livre, ballon, puzzle"
+    },
+    {
+      "id": "wb_fr_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Plaisirs d'hiver",
+      "examples": "luge, boules de neige, patinage"
+    },
+    {
+      "id": "wb_fr_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Animaux de la neige",
+      "examples": "ours polaire, manchot, renard"
+    },
+    {
+      "id": "wb_fr_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ingrédients pour pâtisser",
+      "examples": "farine, sucre, cannelle"
+    },
+    {
+      "id": "wb_fr_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ce qui scintille",
+      "examples": "étoile, guirlande, glace"
+    },
+    {
+      "id": "wb_fr_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Pour une soirée douillette",
+      "examples": "plaid, thé, jeu de société"
     }
   ]
 }

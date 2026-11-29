@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "de",
-  "revision": 4,
+  "revision": 5,
   "title": "Wahrheit oder Pflicht – Basis DE",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "tod_de_0001",
@@ -288,6 +288,78 @@
     {"id":"tod_de_0042","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Mache drei verschiedene Tiergeräusche."},
     {"id":"tod_de_0043","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Was hast du zuletzt Neues gelernt?"},
     {"id":"tod_de_0044","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Zeichne mit dem Finger einen Stern in die Luft."},
-    {"id":"tod_de_0045","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welche Superkraft wäre im Alltag besonders praktisch?"}
+    {"id":"tod_de_0045","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welche Superkraft wäre im Alltag besonders praktisch?"},
+    {
+      "id": "tod_de_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Was magst du am Winter am liebsten?"
+    },
+    {
+      "id": "tod_de_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Welches Geschenk hat dich einmal richtig überrascht?"
+    },
+    {
+      "id": "tod_de_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Welches Essen gehört für dich zu den Feiertagen?"
+    },
+    {
+      "id": "tod_de_0049",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Wie sah der Winter in deiner Kindheit aus?"
+    },
+    {
+      "id": "tod_de_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Mach ein Rentier nach."
+    },
+    {
+      "id": "tod_de_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Singe oder summe ein Winterlied."
+    },
+    {
+      "id": "tod_de_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Stell dich als Schneemann hin und schmelze langsam."
+    },
+    {
+      "id": "tod_de_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Sag jeder Person am Tisch einen guten Wunsch fürs neue Jahr."
+    }
   ]
 }

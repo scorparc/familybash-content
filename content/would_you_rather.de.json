@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "de",
-  "revision": 3,
+  "revision": 4,
   "title": "Würdest du lieber – Basis DE",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wyr_de_0001",
@@ -169,6 +169,78 @@
     {"id":"wyr_de_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"eine Zeitreise in die Vergangenheit machen","optionB":"eine Reise in die Zukunft machen"},
     {"id":"wyr_de_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"eine Schatzsuche veranstalten","optionB":"ein Rätselturnier veranstalten"},
     {"id":"wyr_de_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"ein Baumhaus bauen","optionB":"eine Höhle aus Decken bauen"},
-    {"id":"wyr_de_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"unter Wasser atmen können","optionB":"über Wolken schweben können"}
+    {"id":"wyr_de_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"unter Wasser atmen können","optionB":"über Wolken schweben können"},
+    {
+      "id": "wyr_de_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "einen riesigen Schneemann bauen",
+      "optionB": "eine Höhle aus Schnee bauen"
+    },
+    {
+      "id": "wyr_de_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "Plätzchen backen",
+      "optionB": "den Baum schmücken"
+    },
+    {
+      "id": "wyr_de_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "Schlitten fahren",
+      "optionB": "Schlittschuh laufen"
+    },
+    {
+      "id": "wyr_de_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "ein Rentier als Haustier haben",
+      "optionB": "einen Pinguin als Haustier haben"
+    },
+    {
+      "id": "wyr_de_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "ein großes Geschenk bekommen",
+      "optionB": "viele kleine Geschenke bekommen"
+    },
+    {
+      "id": "wyr_de_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "dass es jeden Tag schneit",
+      "optionB": "dass es jeden Tag Geschenke gibt"
+    },
+    {
+      "id": "wyr_de_0038",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "die Feiertage gemütlich zu Hause verbringen",
+      "optionB": "die Feiertage irgendwo am Strand verbringen"
+    },
+    {
+      "id": "wyr_de_0039",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "selbstgemachte Geschenke verschenken",
+      "optionB": "gemeinsame Ausflüge verschenken"
+    }
   ]
 }

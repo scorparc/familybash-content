@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "it",
-  "revision": 2,
+  "revision": 3,
   "title": "Obbligo o verità – Italia",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "tod_it_0001",
@@ -604,6 +604,78 @@
       "tier": "free",
       "kind": "dare",
       "text": "Nomina cinque cose blu che vedi dal tuo posto."
+    },
+    {
+      "id": "tod_it_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Che cosa ti piace di più dell'inverno?"
+    },
+    {
+      "id": "tod_it_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Quale regalo ti ha sorpreso davvero?"
+    },
+    {
+      "id": "tod_it_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Quale piatto non può mancare durante le feste?"
+    },
+    {
+      "id": "tod_it_0049",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Com'era l'inverno quando eri piccolo o piccola?"
+    },
+    {
+      "id": "tod_it_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Imita una renna."
+    },
+    {
+      "id": "tod_it_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Canta o canticchia una canzone d'inverno."
+    },
+    {
+      "id": "tod_it_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Fai il pupazzo di neve e sciogliti piano piano."
+    },
+    {
+      "id": "tod_it_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Fai un augurio a ciascuno per l'anno nuovo."
     }
   ]
 }

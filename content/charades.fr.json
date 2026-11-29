@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Mimes – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "cha_fr_0001",
@@ -414,6 +414,86 @@
       "emoji": "📱",
       "difficulty": 2,
       "term": "Appel vidéo avec une mauvaise connexion"
+    },
+    {
+      "id": "cha_fr_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "❄️",
+      "difficulty": 1,
+      "term": "Faire une bataille de boules de neige"
+    },
+    {
+      "id": "cha_fr_0030",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "difficulty": 1,
+      "term": "Déballer un cadeau"
+    },
+    {
+      "id": "cha_fr_0031",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🥶",
+      "difficulty": 1,
+      "term": "Grelotter de froid"
+    },
+    {
+      "id": "cha_fr_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🦌",
+      "difficulty": 1,
+      "term": "Renne"
+    },
+    {
+      "id": "cha_fr_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "difficulty": 2,
+      "term": "Décorer le sapin"
+    },
+    {
+      "id": "cha_fr_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "difficulty": 2,
+      "term": "Glisser sur le verglas"
+    },
+    {
+      "id": "cha_fr_0035",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "difficulty": 2,
+      "term": "Faire des biscuits"
+    },
+    {
+      "id": "cha_fr_0036",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🚗",
+      "difficulty": 3,
+      "term": "Gratter le givre du pare-brise"
     }
   ]
 }

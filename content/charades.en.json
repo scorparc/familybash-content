@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "en",
-  "revision": 3,
+  "revision": 4,
   "title": "Charades – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "cha_en_0001",
@@ -170,6 +170,86 @@
     {"id":"cha_en_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Floating like an astronaut","emoji":"🧑‍🚀","difficulty":3},
     {"id":"cha_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Watching birds through binoculars","emoji":"🔭","difficulty":3},
     {"id":"cha_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Wrapping a present","emoji":"🎁","difficulty":2},
-    {"id":"cha_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Blowing a giant bubble","emoji":"🫧","difficulty":2}
+    {"id":"cha_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Blowing a giant bubble","emoji":"🫧","difficulty":2},
+    {
+      "id": "cha_en_0030",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "❄️",
+      "difficulty": 1,
+      "term": "Have a snowball fight"
+    },
+    {
+      "id": "cha_en_0031",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "difficulty": 1,
+      "term": "Unwrap a present"
+    },
+    {
+      "id": "cha_en_0032",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🥶",
+      "difficulty": 1,
+      "term": "Shiver in the cold"
+    },
+    {
+      "id": "cha_en_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🦌",
+      "difficulty": 1,
+      "term": "Reindeer"
+    },
+    {
+      "id": "cha_en_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "difficulty": 2,
+      "term": "Decorate the Christmas tree"
+    },
+    {
+      "id": "cha_en_0035",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "difficulty": 2,
+      "term": "Slip on the ice"
+    },
+    {
+      "id": "cha_en_0036",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "difficulty": 2,
+      "term": "Bake cookies"
+    },
+    {
+      "id": "cha_en_0037",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🚗",
+      "difficulty": 3,
+      "term": "Scrape ice off a windscreen"
+    }
   ]
 }

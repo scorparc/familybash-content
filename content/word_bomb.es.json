@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "es",
-  "revision": 2,
+  "revision": 3,
   "title": "Bomba de palabras – España",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wb_es_0001",
@@ -410,6 +410,78 @@
       "tier": "free",
       "category": "Herramientas",
       "examples": "martillo, sierra, destornillador"
+    },
+    {
+      "id": "wb_es_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ropa de invierno",
+      "examples": "gorro, bufanda, botas"
+    },
+    {
+      "id": "wb_es_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cosas del árbol de Navidad",
+      "examples": "bola, estrella, luces"
+    },
+    {
+      "id": "wb_es_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cosas que se pueden pedir de regalo",
+      "examples": "libro, pelota, puzle"
+    },
+    {
+      "id": "wb_es_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Diversión de invierno",
+      "examples": "trineo, bolas de nieve, patinar"
+    },
+    {
+      "id": "wb_es_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Animales de la nieve",
+      "examples": "oso polar, pingüino, zorro"
+    },
+    {
+      "id": "wb_es_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ingredientes para hornear",
+      "examples": "harina, azúcar, canela"
+    },
+    {
+      "id": "wb_es_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cosas que brillan",
+      "examples": "estrella, espumillón, hielo"
+    },
+    {
+      "id": "wb_es_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cosas para una tarde acogedora",
+      "examples": "manta, té, juego de mesa"
     }
   ]
 }

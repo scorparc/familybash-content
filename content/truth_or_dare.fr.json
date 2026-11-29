@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Action ou vérité – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "tod_fr_0001",
@@ -604,6 +604,78 @@
       "tier": "free",
       "kind": "dare",
       "text": "Cite cinq choses bleues que tu vois depuis ta place."
+    },
+    {
+      "id": "tod_fr_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Qu'est-ce que tu préfères en hiver ?"
+    },
+    {
+      "id": "tod_fr_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Quel cadeau t'a vraiment surpris un jour ?"
+    },
+    {
+      "id": "tod_fr_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Quel plat est indispensable pendant les fêtes ?"
+    },
+    {
+      "id": "tod_fr_0049",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Comment était l'hiver quand tu étais enfant ?"
+    },
+    {
+      "id": "tod_fr_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Imite un renne."
+    },
+    {
+      "id": "tod_fr_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Chante ou fredonne une chanson d'hiver."
+    },
+    {
+      "id": "tod_fr_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Fais le bonhomme de neige et fonds lentement."
+    },
+    {
+      "id": "tod_fr_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Adresse un vœu à chacun pour la nouvelle année."
     }
   ]
 }

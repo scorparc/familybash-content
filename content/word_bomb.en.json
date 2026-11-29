@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "en",
-  "revision": 2,
+  "revision": 3,
   "title": "Word Bomb – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wb_en_0001",
@@ -161,6 +161,78 @@
     {"id":"wb_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things that roll","examples":"e.g. marble, wheel, ball"},
     {"id":"wb_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Words about space","examples":"e.g. planet, rocket, comet"},
     {"id":"wb_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in a library","examples":"e.g. book, shelf, bookmark"},
-    {"id":"wb_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things at the beach","examples":"e.g. shell, sandcastle, wave"}
+    {"id":"wb_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things at the beach","examples":"e.g. shell, sandcastle, wave"},
+    {
+      "id": "wb_en_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Winter clothes",
+      "examples": "hat, scarf, boots"
+    },
+    {
+      "id": "wb_en_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Things on a Christmas tree",
+      "examples": "bauble, star, lights"
+    },
+    {
+      "id": "wb_en_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Things you can wish for",
+      "examples": "book, ball, puzzle"
+    },
+    {
+      "id": "wb_en_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Winter fun",
+      "examples": "sledding, snowball, skating"
+    },
+    {
+      "id": "wb_en_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Animals in the snow",
+      "examples": "polar bear, penguin, fox"
+    },
+    {
+      "id": "wb_en_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Baking ingredients",
+      "examples": "flour, sugar, cinnamon"
+    },
+    {
+      "id": "wb_en_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Things that sparkle",
+      "examples": "star, tinsel, ice"
+    },
+    {
+      "id": "wb_en_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Things for a cosy evening",
+      "examples": "blanket, tea, board game"
+    }
   ]
 }

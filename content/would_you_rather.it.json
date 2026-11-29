@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "it",
-  "revision": 2,
+  "revision": 3,
   "title": "Preferiresti? – Italia",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wyr_it_0001",
@@ -418,6 +418,78 @@
       "tier": "free",
       "optionA": "cucinare per tutti",
       "optionB": "lavare i piatti di tutti"
+    },
+    {
+      "id": "wyr_it_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "fare un pupazzo di neve gigante",
+      "optionB": "costruire un igloo"
+    },
+    {
+      "id": "wyr_it_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "preparare biscotti",
+      "optionB": "addobbare l'albero"
+    },
+    {
+      "id": "wyr_it_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "andare in slittino",
+      "optionB": "pattinare sul ghiaccio"
+    },
+    {
+      "id": "wyr_it_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "avere una renna come animale domestico",
+      "optionB": "avere un pinguino come animale domestico"
+    },
+    {
+      "id": "wyr_it_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "ricevere un regalo grande",
+      "optionB": "ricevere tanti regalini"
+    },
+    {
+      "id": "wyr_it_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "che nevichi ogni giorno",
+      "optionB": "ricevere un regalo ogni giorno"
+    },
+    {
+      "id": "wyr_it_0038",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "passare le feste a casa",
+      "optionB": "passare le feste al mare"
+    },
+    {
+      "id": "wyr_it_0039",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "regalare cose fatte a mano",
+      "optionB": "regalare gite da fare insieme"
     }
   ]
 }

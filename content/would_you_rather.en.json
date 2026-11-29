@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "en",
-  "revision": 3,
+  "revision": 4,
   "title": "Would you rather – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wyr_en_0001",
@@ -161,6 +161,78 @@
     {"id":"wyr_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"visit the distant past","optionB":"visit the distant future"},
     {"id":"wyr_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"host a treasure hunt","optionB":"host a puzzle tournament"},
     {"id":"wyr_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"build a treehouse","optionB":"build a blanket fort"},
-    {"id":"wyr_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"breathe underwater","optionB":"float above the clouds"}
+    {"id":"wyr_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","optionA":"breathe underwater","optionB":"float above the clouds"},
+    {
+      "id": "wyr_en_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "build a giant snowman",
+      "optionB": "build a snow cave"
+    },
+    {
+      "id": "wyr_en_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "bake cookies",
+      "optionB": "decorate the tree"
+    },
+    {
+      "id": "wyr_en_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "go sledding",
+      "optionB": "go ice skating"
+    },
+    {
+      "id": "wyr_en_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "have a pet reindeer",
+      "optionB": "have a pet penguin"
+    },
+    {
+      "id": "wyr_en_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "get one big present",
+      "optionB": "get lots of small presents"
+    },
+    {
+      "id": "wyr_en_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "have snow every day",
+      "optionB": "get a present every day"
+    },
+    {
+      "id": "wyr_en_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "spend the holidays cosily at home",
+      "optionB": "spend the holidays on a beach"
+    },
+    {
+      "id": "wyr_en_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "give home-made presents",
+      "optionB": "give shared day trips as presents"
+    }
   ]
 }

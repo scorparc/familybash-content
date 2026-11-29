@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "fr",
-  "revision": 1,
+  "revision": 2,
   "title": "Duel de questions – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "qz_fr_0001",
@@ -759,6 +759,94 @@
       ],
       "correctIndex": 2,
       "difficulty": 3
+    },
+    {
+      "id": "qz_fr_0040",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Combien de branches a en général un flocon de neige ?",
+      "options": ["4", "5", "6", "8"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_fr_0041",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Que met-on souvent comme nez à un bonhomme de neige ?",
+      "options": ["Une carotte", "Une banane", "Un concombre", "Une cuillère"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_fr_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Quels animaux tirent le traîneau du père Noël ?",
+      "options": ["Des rennes", "Des chevaux", "Des chiens", "Des chameaux"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_fr_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "À combien de degrés Celsius l'eau gèle-t-elle ?",
+      "options": ["-10", "0", "10", "100"],
+      "correctIndex": 1
+    },
+    {
+      "id": "qz_fr_0044",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Sur quel continent vit le manchot empereur ?",
+      "options": ["Antarctique", "Europe", "Afrique", "Asie"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_fr_0045",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Pendant quel mois tombe le jour le plus court dans l'hémisphère nord ?",
+      "options": ["Octobre", "Novembre", "Décembre", "Février"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_fr_0046",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Qui a écrit « Un chant de Noël », avec Ebenezer Scrooge ?",
+      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_fr_0047",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Qui a composé la musique du ballet « Casse-Noisette » ?",
+      "options": ["Tchaïkovski", "Mozart", "Verdi", "Chopin"],
+      "correctIndex": 0
     }
   ]
 }

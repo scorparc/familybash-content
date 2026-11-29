@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "es",
-  "revision": 2,
+  "revision": 3,
   "title": "¿Quién es más probable? – España",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "who_es_0001",
@@ -401,6 +401,70 @@
       "filter": "family",
       "tier": "free",
       "text": "¿Quién se quedaría dormido primero viendo una película?"
+    },
+    {
+      "id": "who_es_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién haría el muñeco de nieve más grande?"
+    },
+    {
+      "id": "who_es_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién cogería galletas a escondidas?"
+    },
+    {
+      "id": "who_es_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién buscaría los regalos muy temprano?"
+    },
+    {
+      "id": "who_es_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién ganaría una guerra de bolas de nieve?"
+    },
+    {
+      "id": "who_es_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién se quedaría en pijama todo el día?"
+    },
+    {
+      "id": "who_es_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién cantaría más fuerte las canciones de invierno?"
+    },
+    {
+      "id": "who_es_0039",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién envolvería los regalos de la forma más bonita?"
+    },
+    {
+      "id": "who_es_0040",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "¿Quién se olvidaría los guantes en cualquier sitio?"
     }
   ]
 }

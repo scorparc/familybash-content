@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Imposteur – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "imp_fr_0001",
@@ -408,6 +408,86 @@
       "emoji": "🔦",
       "category": "Objets",
       "word": "Lampe de poche"
+    },
+    {
+      "id": "imp_fr_0028",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛄",
+      "category": "Hiver",
+      "word": "Bonhomme de neige"
+    },
+    {
+      "id": "imp_fr_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🛷",
+      "category": "Hiver",
+      "word": "Luge"
+    },
+    {
+      "id": "imp_fr_0030",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "category": "Hiver",
+      "word": "Sapin de Noël"
+    },
+    {
+      "id": "imp_fr_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "category": "Hiver",
+      "word": "Biscuit"
+    },
+    {
+      "id": "imp_fr_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "category": "Hiver",
+      "word": "Cadeau"
+    },
+    {
+      "id": "imp_fr_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🧤",
+      "category": "Hiver",
+      "word": "Gant"
+    },
+    {
+      "id": "imp_fr_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🕯️",
+      "category": "Hiver",
+      "word": "Bougie"
+    },
+    {
+      "id": "imp_fr_0035",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "category": "Hiver",
+      "word": "Patin à glace"
     }
   ]
 }

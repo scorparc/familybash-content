@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Quem é mais provável? – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "who_pt_0001",
@@ -401,6 +401,70 @@
       "filter": "family",
       "tier": "free",
       "text": "Quem adormeceria primeiro a ver um filme?"
+    },
+    {
+      "id": "who_pt_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem faria o maior boneco de neve?"
+    },
+    {
+      "id": "who_pt_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem comeria bolachas às escondidas?"
+    },
+    {
+      "id": "who_pt_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem procuraria os presentes de manhã cedo?"
+    },
+    {
+      "id": "who_pt_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem ganharia uma luta de bolas de neve?"
+    },
+    {
+      "id": "who_pt_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem ficaria de pijama o dia todo?"
+    },
+    {
+      "id": "who_pt_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem cantaria mais alto as canções de inverno?"
+    },
+    {
+      "id": "who_pt_0039",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem faria os embrulhos mais bonitos?"
+    },
+    {
+      "id": "who_pt_0040",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Quem se esqueceria das luvas em qualquer lado?"
     }
   ]
 }

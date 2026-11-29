@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "de",
-  "revision": 2,
+  "revision": 3,
   "title": "Wortbombe – Basis DE",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wb_de_0001",
@@ -161,6 +161,78 @@
     {"id":"wb_de_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Dinge, die rollen","examples":"z. B. Murmel, Rad, Ball"},
     {"id":"wb_de_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Wörter aus dem Weltall","examples":"z. B. Planet, Rakete, Komet"},
     {"id":"wb_de_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Dinge in einer Bibliothek","examples":"z. B. Buch, Regal, Lesezeichen"},
-    {"id":"wb_de_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Dinge am Strand","examples":"z. B. Muschel, Sandburg, Welle"}
+    {"id":"wb_de_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Dinge am Strand","examples":"z. B. Muschel, Sandburg, Welle"},
+    {
+      "id": "wb_de_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Winterkleidung",
+      "examples": "Mütze, Schal, Stiefel"
+    },
+    {
+      "id": "wb_de_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Dinge am Weihnachtsbaum",
+      "examples": "Kugel, Stern, Lichterkette"
+    },
+    {
+      "id": "wb_de_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Dinge, die man sich wünschen kann",
+      "examples": "Buch, Ball, Puzzle"
+    },
+    {
+      "id": "wb_de_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Winterspaß",
+      "examples": "rodeln, Schneeball, Eislaufen"
+    },
+    {
+      "id": "wb_de_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Tiere im Schnee",
+      "examples": "Eisbär, Pinguin, Fuchs"
+    },
+    {
+      "id": "wb_de_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Zutaten zum Backen",
+      "examples": "Mehl, Zucker, Zimt"
+    },
+    {
+      "id": "wb_de_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Dinge, die glitzern",
+      "examples": "Stern, Lametta, Eis"
+    },
+    {
+      "id": "wb_de_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Dinge für einen gemütlichen Abend",
+      "examples": "Decke, Tee, Brettspiel"
+    }
   ]
 }

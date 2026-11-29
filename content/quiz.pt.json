@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "pt",
-  "revision": 1,
+  "revision": 2,
   "title": "Duelo de perguntas – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "qz_pt_0001",
@@ -759,6 +759,94 @@
       ],
       "correctIndex": 2,
       "difficulty": 3
+    },
+    {
+      "id": "qz_pt_0040",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Quantos braços tem normalmente um floco de neve?",
+      "options": ["4", "5", "6", "8"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_pt_0041",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "O que se usa normalmente como nariz de um boneco de neve?",
+      "options": ["Uma cenoura", "Uma banana", "Um pepino", "Uma colher"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_pt_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Que animais puxam o trenó do Pai Natal?",
+      "options": ["Renas", "Cavalos", "Cães", "Camelos"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_pt_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "A quantos graus Celsius congela a água?",
+      "options": ["-10", "0", "10", "100"],
+      "correctIndex": 1
+    },
+    {
+      "id": "qz_pt_0044",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Em que continente vive o pinguim-imperador?",
+      "options": ["Antártida", "Europa", "África", "Ásia"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_pt_0045",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Em que mês é o dia mais curto no hemisfério norte?",
+      "options": ["Outubro", "Novembro", "Dezembro", "Fevereiro"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_pt_0046",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Quem escreveu «Um Cântico de Natal», com Ebenezer Scrooge?",
+      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_pt_0047",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Quem compôs a música do bailado «O Quebra-Nozes»?",
+      "options": ["Tchaikovsky", "Mozart", "Verdi", "Chopin"],
+      "correctIndex": 0
     }
   ]
 }

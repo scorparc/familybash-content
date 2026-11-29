@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "de",
-  "revision": 2,
+  "revision": 3,
   "title": "Impostor – Basis DE",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "imp_de_0001",
@@ -152,6 +152,86 @@
     {"id":"imp_de_0024","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Tiere","word":"Flamingo","emoji":"🦩"},
     {"id":"imp_de_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Garten","word":"Sonnenblume","emoji":"🌻"},
     {"id":"imp_de_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Wetter","word":"Regenbogen","emoji":"🌈"},
-    {"id":"imp_de_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Handwerk","word":"Töpferscheibe","emoji":"🏺"}
+    {"id":"imp_de_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Handwerk","word":"Töpferscheibe","emoji":"🏺"},
+    {
+      "id": "imp_de_0028",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛄",
+      "category": "Winter",
+      "word": "Schneemann"
+    },
+    {
+      "id": "imp_de_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🛷",
+      "category": "Winter",
+      "word": "Schlitten"
+    },
+    {
+      "id": "imp_de_0030",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "category": "Winter",
+      "word": "Tannenbaum"
+    },
+    {
+      "id": "imp_de_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "category": "Winter",
+      "word": "Plätzchen"
+    },
+    {
+      "id": "imp_de_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "category": "Winter",
+      "word": "Geschenk"
+    },
+    {
+      "id": "imp_de_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🧤",
+      "category": "Winter",
+      "word": "Handschuh"
+    },
+    {
+      "id": "imp_de_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🕯️",
+      "category": "Winter",
+      "word": "Kerze"
+    },
+    {
+      "id": "imp_de_0035",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "category": "Winter",
+      "word": "Schlittschuh"
+    }
   ]
 }

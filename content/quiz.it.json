@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "it",
-  "revision": 1,
+  "revision": 2,
   "title": "Sfida a quiz – Italia",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "qz_it_0001",
@@ -759,6 +759,94 @@
       ],
       "correctIndex": 2,
       "difficulty": 3
+    },
+    {
+      "id": "qz_it_0040",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Quanti bracci ha di solito un fiocco di neve?",
+      "options": ["4", "5", "6", "8"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_it_0041",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Che cosa si usa di solito come naso di un pupazzo di neve?",
+      "options": ["Una carota", "Una banana", "Un cetriolo", "Un cucchiaio"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_it_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Quali animali trainano la slitta di Babbo Natale?",
+      "options": ["Le renne", "I cavalli", "I cani", "I cammelli"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_it_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "A quanti gradi Celsius gela l'acqua?",
+      "options": ["-10", "0", "10", "100"],
+      "correctIndex": 1
+    },
+    {
+      "id": "qz_it_0044",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "In quale continente vive il pinguino imperatore?",
+      "options": ["Antartide", "Europa", "Africa", "Asia"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_it_0045",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "In quale mese cade il giorno più corto nell'emisfero nord?",
+      "options": ["Ottobre", "Novembre", "Dicembre", "Febbraio"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_it_0046",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Chi scrisse «Canto di Natale», con Ebenezer Scrooge?",
+      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_it_0047",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Chi compose la musica del balletto «Lo schiaccianoci»?",
+      "options": ["Čajkovskij", "Mozart", "Verdi", "Chopin"],
+      "correctIndex": 0
     }
   ]
 }

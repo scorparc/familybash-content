@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "es",
-  "revision": 2,
+  "revision": 3,
   "title": "Mímica – España",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "cha_es_0001",
@@ -414,6 +414,86 @@
       "emoji": "📱",
       "difficulty": 2,
       "term": "Videollamada con mala conexión"
+    },
+    {
+      "id": "cha_es_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "❄️",
+      "difficulty": 1,
+      "term": "Hacer una guerra de bolas de nieve"
+    },
+    {
+      "id": "cha_es_0030",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "difficulty": 1,
+      "term": "Abrir un regalo"
+    },
+    {
+      "id": "cha_es_0031",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🥶",
+      "difficulty": 1,
+      "term": "Tiritar de frío"
+    },
+    {
+      "id": "cha_es_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🦌",
+      "difficulty": 1,
+      "term": "Reno"
+    },
+    {
+      "id": "cha_es_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "difficulty": 2,
+      "term": "Decorar el árbol de Navidad"
+    },
+    {
+      "id": "cha_es_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "difficulty": 2,
+      "term": "Resbalar en el hielo"
+    },
+    {
+      "id": "cha_es_0035",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "difficulty": 2,
+      "term": "Hornear galletas"
+    },
+    {
+      "id": "cha_es_0036",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🚗",
+      "difficulty": 3,
+      "term": "Quitar el hielo del parabrisas"
     }
   ]
 }

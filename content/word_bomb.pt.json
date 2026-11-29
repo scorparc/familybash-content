@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Bomba de palavras – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wb_pt_0001",
@@ -410,6 +410,78 @@
       "tier": "free",
       "category": "Ferramentas",
       "examples": "martelo, serrote, chave de fendas"
+    },
+    {
+      "id": "wb_pt_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Roupa de inverno",
+      "examples": "gorro, cachecol, botas"
+    },
+    {
+      "id": "wb_pt_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Coisas na árvore de Natal",
+      "examples": "bola, estrela, luzes"
+    },
+    {
+      "id": "wb_pt_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ideias de presentes",
+      "examples": "livro, bola, puzzle"
+    },
+    {
+      "id": "wb_pt_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Diversões de inverno",
+      "examples": "trenó, bolas de neve, patinagem"
+    },
+    {
+      "id": "wb_pt_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Animais da neve",
+      "examples": "urso polar, pinguim, raposa"
+    },
+    {
+      "id": "wb_pt_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ingredientes para bolos",
+      "examples": "farinha, açúcar, canela"
+    },
+    {
+      "id": "wb_pt_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Coisas que brilham",
+      "examples": "estrela, fitas brilhantes, gelo"
+    },
+    {
+      "id": "wb_pt_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Coisas para um serão aconchegante",
+      "examples": "manta, chá, jogo de tabuleiro"
     }
   ]
 }

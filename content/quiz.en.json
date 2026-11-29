@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "en",
-  "revision": 4,
+  "revision": 5,
   "title": "Quiz – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "qz_en_0001",
@@ -277,6 +277,94 @@
     {"id":"qz_en_0035","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which bird can fly backwards?","options":["Sparrow","Penguin","Hummingbird","Stork"],"correctIndex":2,"difficulty":2},
     {"id":"qz_en_0036","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"How many minutes are in a quarter of an hour?","options":["10","15","20","25"],"correctIndex":1,"difficulty":2},
     {"id":"qz_en_0037","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What gives most plant leaves their green color?","options":["Chlorophyll","Lime","Salt","Iron"],"correctIndex":0,"difficulty":2},
-    {"id":"qz_en_0038","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which ocean is the largest?","options":["Atlantic","Indian","Pacific","Arctic"],"correctIndex":2,"difficulty":2}
+    {"id":"qz_en_0038","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which ocean is the largest?","options":["Atlantic","Indian","Pacific","Arctic"],"correctIndex":2,"difficulty":2},
+    {
+      "id": "qz_en_0039",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "How many arms does a snowflake usually have?",
+      "options": ["4", "5", "6", "8"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_en_0040",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "What is a snowman’s nose usually made of?",
+      "options": ["Carrot", "Banana", "Cucumber", "Spoon"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_en_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "Which animals pull Santa’s sleigh?",
+      "options": ["Reindeer", "Horses", "Dogs", "Camels"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_en_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "At how many degrees Celsius does water freeze?",
+      "options": ["-10", "0", "10", "100"],
+      "correctIndex": 1
+    },
+    {
+      "id": "qz_en_0043",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "On which continent do emperor penguins live?",
+      "options": ["Antarctica", "Europe", "Africa", "Asia"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_en_0044",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "In which month is the shortest day in the northern hemisphere?",
+      "options": ["October", "November", "December", "February"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_en_0045",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Who wrote “A Christmas Carol” with Ebenezer Scrooge?",
+      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_en_0046",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "Who composed the music for the ballet “The Nutcracker”?",
+      "options": ["Tchaikovsky", "Mozart", "Verdi", "Chopin"],
+      "correctIndex": 0
+    }
   ]
 }

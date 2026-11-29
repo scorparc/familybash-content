@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "it",
-  "revision": 2,
+  "revision": 3,
   "title": "Bomba di parole – Italia",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wb_it_0001",
@@ -410,6 +410,78 @@
       "tier": "free",
       "category": "Attrezzi",
       "examples": "martello, sega, cacciavite"
+    },
+    {
+      "id": "wb_it_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Vestiti invernali",
+      "examples": "berretto, sciarpa, stivali"
+    },
+    {
+      "id": "wb_it_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cose sull'albero di Natale",
+      "examples": "pallina, stella, lucine"
+    },
+    {
+      "id": "wb_it_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Idee regalo",
+      "examples": "libro, palla, puzzle"
+    },
+    {
+      "id": "wb_it_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Divertimenti invernali",
+      "examples": "slittino, palle di neve, pattinaggio"
+    },
+    {
+      "id": "wb_it_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Animali della neve",
+      "examples": "orso polare, pinguino, volpe"
+    },
+    {
+      "id": "wb_it_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Ingredienti per i dolci",
+      "examples": "farina, zucchero, cannella"
+    },
+    {
+      "id": "wb_it_0037",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cose che luccicano",
+      "examples": "stella, festoni, ghiaccio"
+    },
+    {
+      "id": "wb_it_0038",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "category": "Cose per una serata accogliente",
+      "examples": "coperta, tè, gioco da tavolo"
     }
   ]
 }

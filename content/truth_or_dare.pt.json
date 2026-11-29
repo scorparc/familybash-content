@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Verdade ou desafio – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "tod_pt_0001",
@@ -604,6 +604,78 @@
       "tier": "free",
       "kind": "dare",
       "text": "Diz cinco coisas azuis que consegues ver do teu lugar."
+    },
+    {
+      "id": "tod_pt_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Do que mais gostas no inverno?"
+    },
+    {
+      "id": "tod_pt_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Que presente te surpreendeu mesmo?"
+    },
+    {
+      "id": "tod_pt_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Que comida não pode faltar nas festas?"
+    },
+    {
+      "id": "tod_pt_0049",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "truth",
+      "text": "Como era o inverno quando eras criança?"
+    },
+    {
+      "id": "tod_pt_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Imita uma rena."
+    },
+    {
+      "id": "tod_pt_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Canta ou trauteia uma canção de inverno."
+    },
+    {
+      "id": "tod_pt_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Faz de boneco de neve e derrete devagar."
+    },
+    {
+      "id": "tod_pt_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "kind": "dare",
+      "text": "Deseja a cada pessoa algo de bom para o ano novo."
     }
   ]
 }

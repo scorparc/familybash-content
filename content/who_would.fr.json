@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Qui serait le plus susceptible ? – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "who_fr_0001",
@@ -401,6 +401,70 @@
       "filter": "family",
       "tier": "free",
       "text": "Qui s'endormirait le premier devant un film ?"
+    },
+    {
+      "id": "who_fr_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui ferait le plus grand bonhomme de neige ?"
+    },
+    {
+      "id": "who_fr_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui chiperait des biscuits en cachette ?"
+    },
+    {
+      "id": "who_fr_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui chercherait les cadeaux dès l’aube ?"
+    },
+    {
+      "id": "who_fr_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui gagnerait une bataille de boules de neige ?"
+    },
+    {
+      "id": "who_fr_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui resterait en pyjama toute la journée ?"
+    },
+    {
+      "id": "who_fr_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui chanterait le plus fort les chansons d'hiver ?"
+    },
+    {
+      "id": "who_fr_0039",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui ferait les plus beaux paquets cadeaux ?"
+    },
+    {
+      "id": "who_fr_0040",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "text": "Qui oublierait ses gants quelque part ?"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Tu préfères ? – France",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "wyr_fr_0001",
@@ -418,6 +418,78 @@
       "tier": "free",
       "optionA": "cuisiner pour tout le monde",
       "optionB": "faire la vaisselle pour tout le monde"
+    },
+    {
+      "id": "wyr_fr_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "faire un bonhomme de neige géant",
+      "optionB": "construire un igloo"
+    },
+    {
+      "id": "wyr_fr_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "faire des biscuits",
+      "optionB": "décorer le sapin"
+    },
+    {
+      "id": "wyr_fr_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "faire de la luge",
+      "optionB": "faire du patin à glace"
+    },
+    {
+      "id": "wyr_fr_0035",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "avoir un renne comme animal de compagnie",
+      "optionB": "avoir un manchot comme animal de compagnie"
+    },
+    {
+      "id": "wyr_fr_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "recevoir un grand cadeau",
+      "optionB": "recevoir plein de petits cadeaux"
+    },
+    {
+      "id": "wyr_fr_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "qu'il neige tous les jours",
+      "optionB": "recevoir un cadeau chaque jour"
+    },
+    {
+      "id": "wyr_fr_0038",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "passer les fêtes à la maison",
+      "optionB": "passer les fêtes à la plage"
+    },
+    {
+      "id": "wyr_fr_0039",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "optionA": "offrir des cadeaux faits maison",
+      "optionB": "offrir des sorties ensemble"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "it",
-  "revision": 2,
+  "revision": 3,
   "title": "Mimo – Italia",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "cha_it_0001",
@@ -414,6 +414,86 @@
       "emoji": "📱",
       "difficulty": 2,
       "term": "Videochiamata con la linea che salta"
+    },
+    {
+      "id": "cha_it_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "❄️",
+      "difficulty": 1,
+      "term": "Fare una battaglia a palle di neve"
+    },
+    {
+      "id": "cha_it_0030",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "difficulty": 1,
+      "term": "Scartare un regalo"
+    },
+    {
+      "id": "cha_it_0031",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🥶",
+      "difficulty": 1,
+      "term": "Tremare dal freddo"
+    },
+    {
+      "id": "cha_it_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🦌",
+      "difficulty": 1,
+      "term": "Renna"
+    },
+    {
+      "id": "cha_it_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "difficulty": 2,
+      "term": "Addobbare l'albero di Natale"
+    },
+    {
+      "id": "cha_it_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "difficulty": 2,
+      "term": "Scivolare sul ghiaccio"
+    },
+    {
+      "id": "cha_it_0035",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "difficulty": 2,
+      "term": "Cuocere i biscotti"
+    },
+    {
+      "id": "cha_it_0036",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🚗",
+      "difficulty": 3,
+      "term": "Raschiare il ghiaccio dal parabrezza"
     }
   ]
 }

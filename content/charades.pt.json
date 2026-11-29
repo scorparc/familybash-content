@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Mímica – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "cha_pt_0001",
@@ -414,6 +414,86 @@
       "emoji": "📱",
       "difficulty": 2,
       "term": "Videochamada com má ligação"
+    },
+    {
+      "id": "cha_pt_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "❄️",
+      "difficulty": 1,
+      "term": "Fazer uma luta de bolas de neve"
+    },
+    {
+      "id": "cha_pt_0030",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "difficulty": 1,
+      "term": "Abrir um presente"
+    },
+    {
+      "id": "cha_pt_0031",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🥶",
+      "difficulty": 1,
+      "term": "Tremer de frio"
+    },
+    {
+      "id": "cha_pt_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🦌",
+      "difficulty": 1,
+      "term": "Rena"
+    },
+    {
+      "id": "cha_pt_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "difficulty": 2,
+      "term": "Enfeitar a árvore de Natal"
+    },
+    {
+      "id": "cha_pt_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "difficulty": 2,
+      "term": "Escorregar no gelo"
+    },
+    {
+      "id": "cha_pt_0035",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "difficulty": 2,
+      "term": "Fazer bolachas no forno"
+    },
+    {
+      "id": "cha_pt_0036",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🚗",
+      "difficulty": 3,
+      "term": "Raspar o gelo do para-brisas"
     }
   ]
 }

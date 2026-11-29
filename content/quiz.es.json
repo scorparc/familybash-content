@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "es",
-  "revision": 1,
+  "revision": 2,
   "title": "Duelo de preguntas – España",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "qz_es_0001",
@@ -759,6 +759,94 @@
       ],
       "correctIndex": 2,
       "difficulty": 3
+    },
+    {
+      "id": "qz_es_0040",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "¿Cuántos brazos suele tener un copo de nieve?",
+      "options": ["4", "5", "6", "8"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_es_0041",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "¿Qué se suele usar de nariz en un muñeco de nieve?",
+      "options": ["Zanahoria", "Plátano", "Pepino", "Cuchara"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_es_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 1,
+      "question": "¿Qué animales tiran del trineo de Papá Noel?",
+      "options": ["Renos", "Caballos", "Perros", "Camellos"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_es_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "¿A cuántos grados Celsius se congela el agua?",
+      "options": ["-10", "0", "10", "100"],
+      "correctIndex": 1
+    },
+    {
+      "id": "qz_es_0044",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "¿En qué continente vive el pingüino emperador?",
+      "options": ["Antártida", "Europa", "África", "Asia"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_es_0045",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "¿En qué mes cae el día más corto en el hemisferio norte?",
+      "options": ["Octubre", "Noviembre", "Diciembre", "Febrero"],
+      "correctIndex": 2
+    },
+    {
+      "id": "qz_es_0046",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "¿Quién escribió «Cuento de Navidad», con Ebenezer Scrooge?",
+      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
+      "correctIndex": 0
+    },
+    {
+      "id": "qz_es_0047",
+      "ageBands": ["adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "difficulty": 2,
+      "question": "¿Quién compuso la música del ballet «El cascanueces»?",
+      "options": ["Chaikovski", "Mozart", "Verdi", "Chopin"],
+      "correctIndex": 0
     }
   ]
 }

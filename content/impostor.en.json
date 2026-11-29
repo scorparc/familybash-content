@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "en",
-  "revision": 3,
+  "revision": 4,
   "title": "Impostor – Core EN",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "imp_en_0001",
@@ -161,6 +161,86 @@
     {"id":"imp_en_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Animals","word":"Flamingo","emoji":"🦩"},
     {"id":"imp_en_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Garden","word":"Sunflower","emoji":"🌻"},
     {"id":"imp_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Weather","word":"Rainbow","emoji":"🌈"},
-    {"id":"imp_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Crafts","word":"Potter's wheel","emoji":"🏺"}
+    {"id":"imp_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Crafts","word":"Potter's wheel","emoji":"🏺"},
+    {
+      "id": "imp_en_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛄",
+      "category": "Winter",
+      "word": "Snowman"
+    },
+    {
+      "id": "imp_en_0030",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🛷",
+      "category": "Winter",
+      "word": "Sled"
+    },
+    {
+      "id": "imp_en_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "category": "Winter",
+      "word": "Christmas tree"
+    },
+    {
+      "id": "imp_en_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "category": "Winter",
+      "word": "Cookie"
+    },
+    {
+      "id": "imp_en_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "category": "Winter",
+      "word": "Present"
+    },
+    {
+      "id": "imp_en_0034",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🧤",
+      "category": "Winter",
+      "word": "Mitten"
+    },
+    {
+      "id": "imp_en_0035",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🕯️",
+      "category": "Winter",
+      "word": "Candle"
+    },
+    {
+      "id": "imp_en_0036",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "category": "Winter",
+      "word": "Ice skate"
+    }
   ]
 }

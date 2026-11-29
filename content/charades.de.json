@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "de",
-  "revision": 3,
+  "revision": 4,
   "title": "Scharade – Basis DE",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "cha_de_0001",
@@ -161,6 +161,86 @@
     {"id":"cha_de_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Als Astronaut schweben","emoji":"🧑‍🚀","difficulty":3},
     {"id":"cha_de_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Mit einem Fernglas Vögel beobachten","emoji":"🔭","difficulty":3},
     {"id":"cha_de_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Ein Geschenk einpacken","emoji":"🎁","difficulty":2},
-    {"id":"cha_de_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Eine große Seifenblase pusten","emoji":"🫧","difficulty":2}
+    {"id":"cha_de_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Eine große Seifenblase pusten","emoji":"🫧","difficulty":2},
+    {
+      "id": "cha_de_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "❄️",
+      "difficulty": 1,
+      "term": "Eine Schneeballschlacht machen"
+    },
+    {
+      "id": "cha_de_0030",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "difficulty": 1,
+      "term": "Ein Geschenk auspacken"
+    },
+    {
+      "id": "cha_de_0031",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🥶",
+      "difficulty": 1,
+      "term": "Frieren und zittern"
+    },
+    {
+      "id": "cha_de_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🦌",
+      "difficulty": 1,
+      "term": "Rentier"
+    },
+    {
+      "id": "cha_de_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "difficulty": 2,
+      "term": "Den Weihnachtsbaum schmücken"
+    },
+    {
+      "id": "cha_de_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "difficulty": 2,
+      "term": "Auf dem Eis ausrutschen"
+    },
+    {
+      "id": "cha_de_0035",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "difficulty": 2,
+      "term": "Plätzchen backen"
+    },
+    {
+      "id": "cha_de_0036",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🚗",
+      "difficulty": 3,
+      "term": "Eine vereiste Autoscheibe freikratzen"
+    }
   ]
 }

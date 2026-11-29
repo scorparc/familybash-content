@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Impostor – Portugal",
-  "minAppVersion": "1.0.0",
+  "minAppVersion": "1.1.0",
   "items": [
     {
       "id": "imp_pt_0001",
@@ -408,6 +408,86 @@
       "emoji": "🔦",
       "category": "Objetos",
       "word": "Lanterna"
+    },
+    {
+      "id": "imp_pt_0028",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛄",
+      "category": "Inverno",
+      "word": "Boneco de neve"
+    },
+    {
+      "id": "imp_pt_0029",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🛷",
+      "category": "Inverno",
+      "word": "Trenó"
+    },
+    {
+      "id": "imp_pt_0030",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎄",
+      "category": "Inverno",
+      "word": "Árvore de Natal"
+    },
+    {
+      "id": "imp_pt_0031",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🍪",
+      "category": "Inverno",
+      "word": "Bolacha"
+    },
+    {
+      "id": "imp_pt_0032",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🎁",
+      "category": "Inverno",
+      "word": "Presente"
+    },
+    {
+      "id": "imp_pt_0033",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🧤",
+      "category": "Inverno",
+      "word": "Luva"
+    },
+    {
+      "id": "imp_pt_0034",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "🕯️",
+      "category": "Inverno",
+      "word": "Vela"
+    },
+    {
+      "id": "imp_pt_0035",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "tags": ["winter"],
+      "emoji": "⛸️",
+      "category": "Inverno",
+      "word": "Patim de gelo"
     }
   ]
 }
