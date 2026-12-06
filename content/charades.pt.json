@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "pt",
-  "revision": 3,
+  "revision": 4,
   "title": "Mímica – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -371,6 +371,7 @@
       ],
       "filter": "clean",
       "tier": "free",
+      "tags": ["winter"],
       "emoji": "⛄",
       "difficulty": 1,
       "term": "Fazer um boneco de neve"

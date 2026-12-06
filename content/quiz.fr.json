@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "fr",
-  "revision": 2,
+  "revision": 3,
   "title": "Duel de questions – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -11,20 +11,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Combien de pattes a une araignée ?",
       "options": [
-        "Huit",
         "Six",
         "Quatre",
-        "Dix"
+        "Dix",
+        "Huit"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -32,20 +30,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quelle couleur obtient-on en mélangeant bleu et jaune ?",
       "options": [
-        "Violet",
         "Vert",
+        "Rouge",
         "Orange",
-        "Rouge"
+        "Violet"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -53,9 +49,7 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
@@ -74,17 +68,15 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quel animal porte une coquille sur son dos ?",
       "options": [
-        "Renard",
-        "Canard",
         "Cheval",
+        "Canard",
+        "Renard",
         "Escargot"
       ],
       "correctIndex": 3,
@@ -95,18 +87,16 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quelle forme possède trois côtés ?",
       "options": [
         "Triangle",
-        "Carré",
+        "Rectangle",
         "Cercle",
-        "Rectangle"
+        "Carré"
       ],
       "correctIndex": 0,
       "difficulty": 1
@@ -116,20 +106,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "À quelle saison les feuilles tombent-elles souvent ?",
       "options": [
-        "Printemps",
-        "Automne",
-        "Été",
-        "Hiver"
+        "En automne",
+        "Au printemps",
+        "En été",
+        "En hiver"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -137,20 +125,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quel objet sert à regarder les étoiles de loin ?",
       "options": [
+        "Microscope",
         "Thermomètre",
-        "Loupe",
-        "Télescope",
-        "Boussole"
+        "Boussole",
+        "Télescope"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -158,20 +144,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Quel fruit pousse sur un pommier ?",
+      "question": "Quel animal nous donne la laine ?",
       "options": [
-        "Poire",
-        "Pêche",
-        "Prune",
-        "Pomme"
+        "Cochon",
+        "Poule",
+        "Mouton",
+        "Chien"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -185,12 +169,12 @@
       "tier": "free",
       "question": "Quelle ville est la capitale de la Bretagne ?",
       "options": [
-        "Rennes",
         "Tours",
         "Amiens",
-        "Dijon"
+        "Dijon",
+        "Rennes"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -204,12 +188,12 @@
       "tier": "free",
       "question": "Quel fleuve traverse Paris ?",
       "options": [
-        "Loire",
         "Seine",
         "Rhône",
+        "Loire",
         "Garonne"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -223,10 +207,10 @@
       "tier": "free",
       "question": "Dans quelle région se trouve le mont Blanc côté français ?",
       "options": [
-        "Bretagne",
-        "Normandie",
+        "Bourgogne-Franche-Comté",
+        "Nouvelle-Aquitaine",
         "Auvergne-Rhône-Alpes",
-        "Occitanie"
+        "Hauts-de-France"
       ],
       "correctIndex": 2,
       "difficulty": 2
@@ -242,12 +226,12 @@
       "tier": "free",
       "question": "Quel sport se joue avec une raquette et un volant ?",
       "options": [
+        "Badminton",
         "Handball",
-        "Natation",
         "Pétanque",
-        "Badminton"
+        "Natation"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -261,12 +245,12 @@
       "tier": "free",
       "question": "Quelle ville est connue pour sa fête des Lumières ?",
       "options": [
-        "Lyon",
+        "Limoges",
         "Brest",
         "Nancy",
-        "Limoges"
+        "Lyon"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -297,14 +281,14 @@
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Quel gaz les plantes absorbent-elles pendant la photosynthèse ?",
+      "question": "Quel gaz les plantes rejettent-elles pendant la photosynthèse ?",
       "options": [
         "Oxygène",
-        "Hélium",
-        "Dioxyde de carbone",
-        "Azote"
+        "Azote",
+        "Méthane",
+        "Hydrogène"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -318,12 +302,12 @@
       "tier": "free",
       "question": "Quel auteur a écrit Le Petit Prince ?",
       "options": [
-        "Jules Verne",
-        "Victor Hugo",
-        "Marcel Pagnol",
-        "Antoine de Saint-Exupéry"
+        "Alexandre Dumas",
+        "Jean de La Fontaine",
+        "Antoine de Saint-Exupéry",
+        "Charles Perrault"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 2
     },
     {
@@ -336,12 +320,12 @@
       "tier": "free",
       "question": "Quelle chanteuse a rendu célèbre « La Vie en rose » ?",
       "options": [
-        "Édith Piaf",
         "Dalida",
         "Françoise Hardy",
-        "Juliette Gréco"
+        "Juliette Gréco",
+        "Édith Piaf"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -354,12 +338,12 @@
       "tier": "free",
       "question": "Quelle monnaie précédait l'euro en France ?",
       "options": [
-        "Lire",
-        "Franc",
         "Peseta",
-        "Mark"
+        "Mark",
+        "Lire",
+        "Franc"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -372,10 +356,10 @@
       "tier": "free",
       "question": "Quel jeu télévisé opposait des villes françaises dans des épreuves amusantes ?",
       "options": [
-        "Fort Boyard",
         "Questions pour un champion",
+        "Des chiffres et des lettres",
         "Intervilles",
-        "Des chiffres et des lettres"
+        "Fort Boyard"
       ],
       "correctIndex": 2,
       "difficulty": 3
@@ -390,12 +374,12 @@
       "tier": "free",
       "question": "Quelle course cycliste traverse la France chaque été ?",
       "options": [
-        "Paris-Roubaix",
-        "Vuelta",
-        "Giro",
-        "Tour de France"
+        "Tour d'Espagne",
+        "Tour de France",
+        "Tour d'Italie",
+        "Paris-Roubaix"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -409,9 +393,9 @@
       "question": "Quel peintre a créé les Nymphéas ?",
       "options": [
         "Claude Monet",
+        "Henri Matisse",
         "Auguste Renoir",
-        "Paul Cézanne",
-        "Henri Matisse"
+        "Paul Cézanne"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -427,11 +411,11 @@
       "question": "Qui chantait « La Bohème » ?",
       "options": [
         "Joe Dassin",
-        "Charles Aznavour",
         "Michel Delpech",
+        "Charles Aznavour",
         "Serge Gainsbourg"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -444,12 +428,12 @@
       "tier": "free",
       "question": "Dans quelle ville se trouve le Palais des papes ?",
       "options": [
+        "Avignon",
         "Reims",
         "Tours",
-        "Avignon",
         "Rouen"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -462,12 +446,12 @@
       "tier": "free",
       "question": "Quel écrivain a imaginé les aventures d'Astérix avec Albert Uderzo ?",
       "options": [
-        "Hergé",
-        "Tardi",
-        "Peyo",
-        "René Goscinny"
+        "André Franquin",
+        "René Goscinny",
+        "Jean Giraud",
+        "Jacques Tardi"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -483,12 +467,12 @@
       "tier": "pro",
       "question": "Quel animal construit des barrages ?",
       "options": [
-        "Castor",
-        "Hérisson",
+        "Écureuil",
         "Lièvre",
-        "Écureuil"
+        "Hérisson",
+        "Castor"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -526,11 +510,11 @@
       "question": "Quel instrument mesure la température ?",
       "options": [
         "Baromètre",
-        "Chronomètre",
         "Thermomètre",
+        "Chronomètre",
         "Altimètre"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "difficulty": 1
     },
     {
@@ -546,12 +530,12 @@
       "tier": "pro",
       "question": "Quelle ville française est connue pour ses calissons ?",
       "options": [
-        "Metz",
-        "Le Havre",
-        "Angers",
-        "Aix-en-Provence"
+        "Aix-en-Provence",
+        "Saint-Étienne",
+        "Montpellier",
+        "Clermont-Ferrand"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -565,14 +549,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "Quel fruit sert à faire du jus de pomme ?",
+      "question": "De quel fruit obtient-on le vin ?",
       "options": [
-        "Pomme",
-        "Citron",
-        "Figue",
-        "Cerise"
+        "Poire",
+        "Cerise",
+        "Raisin",
+        "Pomme"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -587,11 +571,11 @@
       "question": "Quel massif montagneux sépare la France et l'Espagne ?",
       "options": [
         "Alpes",
-        "Pyrénées",
+        "Ardennes",
         "Vosges",
-        "Jura"
+        "Pyrénées"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -605,10 +589,10 @@
       "tier": "pro",
       "question": "Quelle ville accueille le Festival de cinéma sur la Croisette ?",
       "options": [
-        "Deauville",
         "Annecy",
+        "Arles",
         "Cannes",
-        "Arles"
+        "Deauville"
       ],
       "correctIndex": 2,
       "difficulty": 2
@@ -624,12 +608,12 @@
       "tier": "pro",
       "question": "Quelle autrice a créé Bécassine avec le dessinateur Joseph Pinchon ?",
       "options": [
-        "Colette",
-        "George Sand",
-        "Marguerite Duras",
-        "Jacqueline Rivière"
+        "Françoise Sagan",
+        "Jacqueline Rivière",
+        "Simone de Beauvoir",
+        "Marguerite Duras"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 2
     },
     {
@@ -643,12 +627,12 @@
       "tier": "pro",
       "question": "Quel instrument à anches est associé aux bals musette ?",
       "options": [
-        "Accordéon",
-        "Harpe",
-        "Flûte",
-        "Violon"
+        "Contrebasse",
+        "Violoncelle",
+        "Trompette",
+        "Accordéon"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -662,12 +646,12 @@
       "tier": "pro",
       "question": "Quel fleuve passe par Lyon ?",
       "options": [
-        "Seine",
         "Rhône",
-        "Loire",
-        "Somme"
+        "Somme",
+        "Seine",
+        "Loire"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -680,12 +664,12 @@
       "tier": "pro",
       "question": "Quel film d'animation français suit un ours et une petite souris ?",
       "options": [
+        "Le Petit Nicolas",
         "Kirikou et la Sorcière",
         "Le Roi et l'Oiseau",
-        "Ernest et Célestine",
-        "Le Petit Nicolas"
+        "Ernest et Célestine"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -699,11 +683,11 @@
       "question": "Quel chanteur français a popularisé « Aux Champs-Élysées » ?",
       "options": [
         "Alain Souchon",
-        "Jacques Dutronc",
+        "Joe Dassin",
         "Gilbert Bécaud",
-        "Joe Dassin"
+        "Jacques Dutronc"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -717,9 +701,9 @@
       "question": "Quel dessert consiste en une pâte fine cuite dans une poêle ?",
       "options": [
         "Crêpe",
-        "Éclair",
+        "Macaron",
         "Canelé",
-        "Macaron"
+        "Éclair"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -735,11 +719,11 @@
       "question": "Qui a écrit Voyage au centre de la Terre ?",
       "options": [
         "Alexandre Dumas",
+        "Albert Camus",
         "Jules Verne",
-        "Émile Zola",
-        "Albert Camus"
+        "Émile Zola"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -752,12 +736,12 @@
       "tier": "pro",
       "question": "Dans quel sport utilise-t-on un cochonnet ?",
       "options": [
-        "Rugby",
-        "Escrime",
         "Pétanque",
-        "Cyclisme"
+        "Escrime",
+        "Cyclisme",
+        "Rugby"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -779,8 +763,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "Que met-on souvent comme nez à un bonhomme de neige ?",
-      "options": ["Une carotte", "Une banane", "Un concombre", "Une cuillère"],
-      "correctIndex": 0
+      "options": ["Une banane", "Une carotte", "Une cuillère", "Un concombre"],
+      "correctIndex": 1
     },
     {
       "id": "qz_fr_0042",
@@ -790,8 +774,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "Quels animaux tirent le traîneau du père Noël ?",
-      "options": ["Des rennes", "Des chevaux", "Des chiens", "Des chameaux"],
-      "correctIndex": 0
+      "options": ["Des chiens", "Des chevaux", "Des rennes", "Des chameaux"],
+      "correctIndex": 2
     },
     {
       "id": "qz_fr_0043",
@@ -812,8 +796,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Sur quel continent vit le manchot empereur ?",
-      "options": ["Antarctique", "Europe", "Afrique", "Asie"],
-      "correctIndex": 0
+      "options": ["Océanie", "Amérique", "Afrique", "Antarctique"],
+      "correctIndex": 3
     },
     {
       "id": "qz_fr_0045",
@@ -823,8 +807,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Pendant quel mois tombe le jour le plus court dans l'hémisphère nord ?",
-      "options": ["Octobre", "Novembre", "Décembre", "Février"],
-      "correctIndex": 2
+      "options": ["Novembre", "Décembre", "Février", "Octobre"],
+      "correctIndex": 1
     },
     {
       "id": "qz_fr_0046",
@@ -834,8 +818,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Qui a écrit « Un chant de Noël », avec Ebenezer Scrooge ?",
-      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
-      "correctIndex": 0
+      "options": ["Mark Twain", "Jules Verne", "Charles Dickens", "Oscar Wilde"],
+      "correctIndex": 2
     },
     {
       "id": "qz_fr_0047",
@@ -845,8 +829,296 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Qui a composé la musique du ballet « Casse-Noisette » ?",
-      "options": ["Tchaïkovski", "Mozart", "Verdi", "Chopin"],
+      "options": ["Tchaïkovski", "Mendelssohn", "Schubert", "Stravinski"],
       "correctIndex": 0
+    },
+    {
+      "id": "qz_fr_0048",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Lequel de ces animaux nous donne du lait ?",
+      "options": [
+        "Lion",
+        "Serpent",
+        "Aigle",
+        "Vache"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0049",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quel insecte fabrique du miel ?",
+      "options": [
+        "Coccinelle",
+        "Abeille",
+        "Fourmi",
+        "Mouche"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0050",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Combien de roues a un vélo ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0051",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "De quelle couleur est une banane mûre ?",
+      "options": [
+        "Violette",
+        "Bleue",
+        "Jaune",
+        "Noire"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0052",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quel animal est le plus haut du monde ?",
+      "options": [
+        "Girafe",
+        "Éléphant",
+        "Chameau",
+        "Cheval"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0053",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Comment s'appelle le petit de la vache ?",
+      "options": [
+        "Poulain",
+        "Agneau",
+        "Porcelet",
+        "Veau"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0054",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Avec quelle partie du corps sent-on les odeurs ?",
+      "options": [
+        "Nez",
+        "Main",
+        "Oreille",
+        "Œil"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0055",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quel animal a des rayures noires et blanches ?",
+      "options": [
+        "Lion",
+        "Éléphant",
+        "Zèbre",
+        "Girafe"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_fr_0056",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quel est le plus grand animal du monde ?",
+      "options": [
+        "Éléphant",
+        "Baleine bleue",
+        "Requin blanc",
+        "Hippopotame"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0057",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Lequel de ces animaux est un mammifère ?",
+      "options": [
+        "Requin",
+        "Saumon",
+        "Poulpe",
+        "Dauphin"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0058",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "En quoi une chenille se transforme-t-elle ?",
+      "options": [
+        "Papillon",
+        "Scarabée",
+        "Libellule",
+        "Moustique"
+      ],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0059",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quelle est la plus grande planète du système solaire ?",
+      "options": [
+        "Uranus",
+        "Jupiter",
+        "Terre",
+        "Saturne"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0060",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Combien de pattes a un insecte ?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0061",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Combien d'heures y a-t-il dans une journée ?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0062",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Combien de jours compte une année bissextile ?",
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_fr_0063",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quelle planète est célèbre pour ses anneaux ?",
+      "options": [
+        "Mercure",
+        "Vénus",
+        "Mars",
+        "Saturne"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
     }
   ]
 }

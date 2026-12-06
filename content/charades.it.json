@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "it",
-  "revision": 3,
+  "revision": 4,
   "title": "Mimo – Italia",
   "minAppVersion": "1.1.0",
   "items": [
@@ -371,6 +371,7 @@
       ],
       "filter": "clean",
       "tier": "free",
+      "tags": ["winter"],
       "emoji": "⛄",
       "difficulty": 1,
       "term": "Fare un pupazzo di neve"

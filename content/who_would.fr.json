@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "fr",
-  "revision": 3,
+  "revision": 4,
   "title": "Qui serait le plus susceptible ? – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -313,7 +313,7 @@
       ],
       "filter": "clean",
       "tier": "free",
-      "text": "Qui construirait le plus haut château de sable ?"
+      "text": "Qui saurait faire rire tout le monde avec une grimace ?"
     },
     {
       "id": "who_fr_0025",

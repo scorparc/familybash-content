@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "pt",
-  "revision": 2,
+  "revision": 3,
   "title": "Duelo de perguntas – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -11,20 +11,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quantas patas tem uma aranha?",
       "options": [
-        "Oito",
         "Seis",
+        "Dez",
         "Quatro",
-        "Dez"
+        "Oito"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -32,20 +30,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Que cor resulta da mistura de azul e amarelo?",
       "options": [
-        "Roxo",
         "Verde",
-        "Laranja",
-        "Vermelho"
+        "Roxo",
+        "Vermelho",
+        "Laranja"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -53,9 +49,7 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
@@ -74,16 +68,14 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Que animal transporta a casa às costas?",
       "options": [
-        "Raposa",
         "Pato",
+        "Raposa",
         "Cavalo",
         "Caracol"
       ],
@@ -95,18 +87,16 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Que forma tem três lados?",
       "options": [
         "Triângulo",
+        "Retângulo",
         "Quadrado",
-        "Círculo",
-        "Retângulo"
+        "Círculo"
       ],
       "correctIndex": 0,
       "difficulty": 1
@@ -116,20 +106,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Em que estação caem muitas folhas das árvores?",
       "options": [
-        "Primavera",
         "Outono",
+        "Inverno",
         "Verão",
-        "Inverno"
+        "Primavera"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -137,20 +125,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Com que instrumento se observam estrelas distantes?",
       "options": [
+        "Bússola",
+        "Microscópio",
         "Termómetro",
-        "Lupa",
-        "Telescópio",
-        "Bússola"
+        "Telescópio"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -158,20 +144,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Que fruto cresce numa macieira?",
+      "question": "Que animal nos dá a lã?",
       "options": [
-        "Pera",
-        "Pêssego",
-        "Ameixa",
-        "Maçã"
+        "Porco",
+        "Cavalo",
+        "Ovelha",
+        "Galinha"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -185,12 +169,12 @@
       "tier": "free",
       "question": "Qual é a capital do Alentejo?",
       "options": [
-        "Évora",
         "Beja",
         "Portalegre",
-        "Santarém"
+        "Santarém",
+        "Évora"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -204,12 +188,12 @@
       "tier": "free",
       "question": "Que rio atravessa Lisboa?",
       "options": [
-        "Douro",
         "Tejo",
+        "Sado",
         "Mondego",
-        "Sado"
+        "Douro"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -223,8 +207,8 @@
       "tier": "free",
       "question": "Em que cidade se encontra a Torre dos Clérigos?",
       "options": [
-        "Braga",
         "Coimbra",
+        "Braga",
         "Porto",
         "Faro"
       ],
@@ -242,12 +226,12 @@
       "tier": "free",
       "question": "Qual é a montanha mais alta de Portugal continental?",
       "options": [
-        "Pico",
-        "Foia",
+        "Torre",
         "Marão",
-        "Torre"
+        "Pico",
+        "Foia"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -261,12 +245,12 @@
       "tier": "free",
       "question": "Que oceano banha a costa de Portugal continental?",
       "options": [
-        "Atlântico",
+        "Ártico",
         "Índico",
         "Pacífico",
-        "Ártico"
+        "Atlântico"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -280,10 +264,10 @@
       "tier": "free",
       "question": "Em que cidade se encontra a Universidade mais antiga do país?",
       "options": [
-        "Aveiro",
-        "Coimbra",
         "Viseu",
-        "Leiria"
+        "Coimbra",
+        "Leiria",
+        "Aveiro"
       ],
       "correctIndex": 1,
       "difficulty": 2
@@ -297,14 +281,14 @@
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Que gás absorvem as plantas na fotossíntese?",
+      "question": "Que gás libertam as plantas na fotossíntese?",
       "options": [
         "Oxigénio",
-        "Hélio",
-        "Dióxido de carbono",
+        "Metano",
+        "Hidrogénio",
         "Azoto"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -318,12 +302,12 @@
       "tier": "free",
       "question": "Quem escreveu A Menina do Mar?",
       "options": [
-        "Eça de Queirós",
-        "José Saramago",
-        "Alice Vieira",
-        "Sophia de Mello Breyner Andresen"
+        "Florbela Espanca",
+        "Fernando Pessoa",
+        "Sophia de Mello Breyner",
+        "António Lobo Antunes"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 2
     },
     {
@@ -336,12 +320,12 @@
       "tier": "free",
       "question": "Que cantora portuguesa ficou conhecida como «rainha do fado»?",
       "options": [
-        "Amália Rodrigues",
-        "Simone de Oliveira",
         "Dulce Pontes",
-        "Mariza"
+        "Simone de Oliveira",
+        "Cristina Branco",
+        "Amália Rodrigues"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -354,12 +338,12 @@
       "tier": "free",
       "question": "Que moeda se usava em Portugal antes do euro?",
       "options": [
-        "Real",
-        "Escudo",
         "Peseta",
-        "Lira"
+        "Lira",
+        "Real",
+        "Escudo"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -391,11 +375,11 @@
       "question": "Que exposição internacional decorreu em Lisboa em 1998?",
       "options": [
         "Expo 2000",
-        "Expo 92",
+        "Expo 98",
         "Expo 2010",
-        "Expo 98"
+        "Expo 92"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -409,9 +393,9 @@
       "question": "Que escritor criou a família retratada em Os Maias?",
       "options": [
         "Eça de Queirós",
+        "Júlio Dinis",
         "Camilo Castelo Branco",
-        "Fernando Pessoa",
-        "Júlio Dinis"
+        "Fernando Pessoa"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -426,12 +410,12 @@
       "tier": "free",
       "question": "Qual é o estilo musical tradicional associado a Lisboa e Coimbra?",
       "options": [
-        "Tango",
-        "Fado",
         "Flamenco",
-        "Polca"
+        "Polca",
+        "Fado",
+        "Tango"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -444,12 +428,12 @@
       "tier": "free",
       "question": "Que arquipélago português inclui a ilha de São Miguel?",
       "options": [
+        "Açores",
         "Madeira",
         "Berlengas",
-        "Açores",
         "Cíes"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -463,11 +447,11 @@
       "question": "Que programa português de 1969 reuniu Fialho Gouveia e Raul Solnado?",
       "options": [
         "Hermanias",
-        "Praça da Alegria",
+        "Zip-Zip",
         "Chuva de Estrelas",
-        "Zip-Zip"
+        "Praça da Alegria"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -483,12 +467,12 @@
       "tier": "pro",
       "question": "Que animal constrói barragens?",
       "options": [
-        "Castor",
-        "Ouriço",
+        "Esquilo",
         "Lebre",
-        "Esquilo"
+        "Ouriço",
+        "Castor"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -525,12 +509,12 @@
       "tier": "pro",
       "question": "Que instrumento mede a temperatura?",
       "options": [
-        "Barómetro",
-        "Cronómetro",
+        "Altímetro",
         "Termómetro",
-        "Altímetro"
+        "Barómetro",
+        "Cronómetro"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "difficulty": 1
     },
     {
@@ -546,12 +530,12 @@
       "tier": "pro",
       "question": "Que cidade portuguesa é conhecida pelos ovos moles?",
       "options": [
-        "Chaves",
-        "Guimarães",
+        "Aveiro",
         "Portimão",
-        "Aveiro"
+        "Guimarães",
+        "Chaves"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -565,14 +549,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "Que fruto é usado para fazer sumo de laranja?",
+      "question": "De que fruto se obtém o vinho?",
       "options": [
-        "Laranja",
+        "Pera",
         "Maçã",
-        "Figo",
-        "Pera"
+        "Uva",
+        "Cereja"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -587,11 +571,11 @@
       "question": "Em que concelho fica o Palácio da Pena?",
       "options": [
         "Cascais",
-        "Sintra",
         "Mafra",
-        "Loures"
+        "Loures",
+        "Sintra"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -624,12 +608,12 @@
       "tier": "pro",
       "question": "Quem escreveu Viagem a Portugal?",
       "options": [
-        "Miguel Torga",
         "António Lobo Antunes",
+        "José Saramago",
         "Almeida Garrett",
-        "José Saramago"
+        "Miguel Torga"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 2
     },
     {
@@ -641,14 +625,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "Que instrumento português de doze cordas acompanha frequentemente o fado?",
+      "question": "Que instrumento de doze cordas, típico de Lisboa e Coimbra, acompanha frequentemente o fado?",
       "options": [
-        "Guitarra portuguesa",
-        "Ukulele",
-        "Bandolim",
-        "Harpa"
+        "Contrabaixo",
+        "Viola campaniça",
+        "Viola braguesa",
+        "Guitarra portuguesa"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -662,12 +646,12 @@
       "tier": "pro",
       "question": "Que rio passa pela cidade do Porto?",
       "options": [
-        "Tejo",
         "Douro",
         "Mondego",
+        "Tejo",
         "Guadiana"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -680,12 +664,12 @@
       "tier": "pro",
       "question": "Que realizador português dirigiu Aniki-Bóbó?",
       "options": [
-        "João César Monteiro",
         "Miguel Gomes",
-        "Manoel de Oliveira",
-        "Pedro Costa"
+        "Pedro Costa",
+        "João César Monteiro",
+        "Manoel de Oliveira"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -699,11 +683,11 @@
       "question": "Que cantor português gravou «Canção do Mar» em 1993?",
       "options": [
         "Rui Veloso",
+        "Dulce Pontes",
         "António Variações",
-        "Pedro Abrunhosa",
-        "Dulce Pontes"
+        "Pedro Abrunhosa"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -734,12 +718,12 @@
       "tier": "pro",
       "question": "Quem escreveu o poema «Mar Português»?",
       "options": [
-        "Luís de Camões",
-        "Fernando Pessoa",
+        "Sophia de Mello Breyner Andresen",
         "Florbela Espanca",
-        "Sophia de Mello Breyner Andresen"
+        "Fernando Pessoa",
+        "Luís de Camões"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -752,12 +736,12 @@
       "tier": "pro",
       "question": "Em que desporto se usa uma rede e se bate na bola com as mãos?",
       "options": [
-        "Ténis",
-        "Futebol",
         "Voleibol",
-        "Ciclismo"
+        "Futebol",
+        "Ciclismo",
+        "Ténis"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -779,8 +763,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "O que se usa normalmente como nariz de um boneco de neve?",
-      "options": ["Uma cenoura", "Uma banana", "Um pepino", "Uma colher"],
-      "correctIndex": 0
+      "options": ["Um pepino", "Uma cenoura", "Uma colher", "Uma banana"],
+      "correctIndex": 1
     },
     {
       "id": "qz_pt_0042",
@@ -790,8 +774,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "Que animais puxam o trenó do Pai Natal?",
-      "options": ["Renas", "Cavalos", "Cães", "Camelos"],
-      "correctIndex": 0
+      "options": ["Cães", "Camelos", "Renas", "Cavalos"],
+      "correctIndex": 2
     },
     {
       "id": "qz_pt_0043",
@@ -812,8 +796,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Em que continente vive o pinguim-imperador?",
-      "options": ["Antártida", "Europa", "África", "Ásia"],
-      "correctIndex": 0
+      "options": ["África", "Europa", "Oceânia", "Antártida"],
+      "correctIndex": 3
     },
     {
       "id": "qz_pt_0045",
@@ -823,8 +807,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Em que mês é o dia mais curto no hemisfério norte?",
-      "options": ["Outubro", "Novembro", "Dezembro", "Fevereiro"],
-      "correctIndex": 2
+      "options": ["Fevereiro", "Dezembro", "Outubro", "Novembro"],
+      "correctIndex": 1
     },
     {
       "id": "qz_pt_0046",
@@ -834,8 +818,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Quem escreveu «Um Cântico de Natal», com Ebenezer Scrooge?",
-      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
-      "correctIndex": 0
+      "options": ["Jules Verne", "Oscar Wilde", "Charles Dickens", "Mark Twain"],
+      "correctIndex": 2
     },
     {
       "id": "qz_pt_0047",
@@ -845,8 +829,296 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Quem compôs a música do bailado «O Quebra-Nozes»?",
-      "options": ["Tchaikovsky", "Mozart", "Verdi", "Chopin"],
+      "options": ["Tchaikovsky", "Stravinsky", "Schubert", "Mendelssohn"],
       "correctIndex": 0
+    },
+    {
+      "id": "qz_pt_0048",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual destes animais nos dá leite?",
+      "options": [
+        "Águia",
+        "Leão",
+        "Serpente",
+        "Vaca"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0049",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Que inseto produz mel?",
+      "options": [
+        "Mosca",
+        "Abelha",
+        "Joaninha",
+        "Formiga"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0050",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantas rodas tem uma bicicleta?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0051",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Que cor tem uma banana madura?",
+      "options": [
+        "Vermelha",
+        "Violeta",
+        "Amarela",
+        "Turquesa"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0052",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é o animal mais alto do mundo?",
+      "options": [
+        "Girafa",
+        "Camelo",
+        "Cavalo",
+        "Elefante"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0053",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Como se chama a cria da vaca?",
+      "options": [
+        "Cordeiro",
+        "Potro",
+        "Leitão",
+        "Vitelo"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0054",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Com que parte do corpo sentimos cheiros?",
+      "options": [
+        "Nariz",
+        "Mão",
+        "Olho",
+        "Orelha"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0055",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Que animal tem riscas pretas e brancas?",
+      "options": [
+        "Girafa",
+        "Elefante",
+        "Zebra",
+        "Leão"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0056",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é o maior animal do mundo?",
+      "options": [
+        "Elefante",
+        "Baleia-azul",
+        "Tubarão-branco",
+        "Hipopótamo"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0057",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual destes animais é um mamífero?",
+      "options": [
+        "Polvo",
+        "Tubarão",
+        "Salmão",
+        "Golfinho"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0058",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Em que se transforma uma lagarta?",
+      "options": [
+        "Borboleta",
+        "Escaravelho",
+        "Mosquito",
+        "Libélula"
+      ],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0059",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é o maior planeta do sistema solar?",
+      "options": [
+        "Terra",
+        "Júpiter",
+        "Urano",
+        "Saturno"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0060",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantas patas tem um inseto?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0061",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantas horas tem um dia?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0062",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantos dias tem um ano bissexto?",
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0063",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Que planeta é famoso pelos seus anéis?",
+      "options": [
+        "Mercúrio",
+        "Vénus",
+        "Marte",
+        "Saturno"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
     }
   ]
 }

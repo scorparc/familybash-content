@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "en",
-  "revision": 5,
+  "revision": 6,
   "title": "Quiz – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -12,8 +12,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "What color do you get when you mix blue and yellow?",
-      "options": ["Purple", "Green", "Orange", "Pink"],
-      "correctIndex": 1,
+      "options": ["Orange", "Pink", "Purple", "Green"],
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -22,8 +22,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "How many legs does a spider have?",
-      "options": ["6", "8", "4", "10"],
-      "correctIndex": 1,
+      "options": ["8", "6", "4", "10"],
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -32,8 +32,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "Which animal says \"moo\"?",
-      "options": ["Dog", "Cat", "Cow", "Duck"],
-      "correctIndex": 2,
+      "options": ["Cow", "Dog", "Duck", "Cat"],
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -42,8 +42,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "In the fairy tale, what did Little Red Riding Hood wear on her head?",
-      "options": ["A blue hat", "A red hood", "A green scarf", "A golden crown"],
-      "correctIndex": 1,
+      "options": ["A blue hat", "A green scarf", "A golden crown", "A red hood"],
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -62,8 +62,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "What shape has three sides?",
-      "options": ["Square", "Circle", "Triangle", "Rectangle"],
-      "correctIndex": 2,
+      "options": ["Triangle", "Rectangle", "Circle", "Square"],
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -82,8 +82,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "Which planet is known as the Red Planet?",
-      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
-      "correctIndex": 1,
+      "options": ["Jupiter", "Saturn", "Venus", "Mars"],
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -92,8 +92,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "What is the largest ocean on Earth?",
-      "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
-      "correctIndex": 3,
+      "options": ["Pacific Ocean", "Indian Ocean", "Atlantic Ocean", "Arctic Ocean"],
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -112,8 +112,8 @@
       "filter": "family",
       "tier": "pro",
       "question": "Which artist painted the Mona Lisa?",
-      "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Vincent van Gogh"],
-      "correctIndex": 1,
+      "options": ["Vincent van Gogh", "Michelangelo", "Claude Monet", "Leonardo da Vinci"],
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -122,8 +122,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "What is the chemical symbol for gold?",
-      "options": ["Go", "Gd", "Au", "Ag"],
-      "correctIndex": 2,
+      "options": ["Au", "Gd", "Go", "Ag"],
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -142,8 +142,8 @@
       "filter": "clean",
       "tier": "pro",
       "question": "What is the capital city of Australia?",
-      "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
-      "correctIndex": 2,
+      "options": ["Perth", "Melbourne", "Sydney", "Canberra"],
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -152,8 +152,8 @@
       "filter": "clean",
       "tier": "pro",
       "question": "Which scientist proposed the theory of general relativity?",
-      "options": ["Isaac Newton", "Niels Bohr", "Albert Einstein", "Galileo Galilei"],
-      "correctIndex": 2,
+      "options": ["Albert Einstein", "Isaac Newton", "Niels Bohr", "Galileo Galilei"],
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -172,8 +172,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "Who sang \"What a Wonderful World\" (1967)?",
-      "options": ["Frank Sinatra", "Louis Armstrong", "Elvis Presley", "Nat King Cole"],
-      "correctIndex": 1,
+      "options": ["Nat King Cole", "Elvis Presley", "Frank Sinatra", "Louis Armstrong"],
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -192,8 +192,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "Who was the British Prime Minister during most of World War II?",
-      "options": ["Winston Churchill", "Neville Chamberlain", "Clement Attlee", "Harold Wilson"],
-      "correctIndex": 0,
+      "options": ["Harold Wilson", "Neville Chamberlain", "Clement Attlee", "Winston Churchill"],
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -202,8 +202,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "Which composer wrote the \"Ode to Joy\"?",
-      "options": ["Mozart", "Beethoven", "Bach", "Haydn"],
-      "correctIndex": 1,
+      "options": ["Beethoven", "Schubert", "Mozart", "Brahms"],
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -212,8 +212,8 @@
       "filter": "clean",
       "tier": "free",
       "question": "Which animal usually says meow?",
-      "options": ["Dog", "Cat", "Cow", "Duck"],
-      "correctIndex": 1,
+      "options": ["Duck", "Cow", "Dog", "Cat"],
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -221,9 +221,9 @@
       "ageBands": ["kid_6_9", "kid_10_13"],
       "filter": "clean",
       "tier": "free",
-      "question": "How many days are in a week?",
-      "options": ["Five", "Six", "Seven", "Eight"],
-      "correctIndex": 2,
+      "question": "What is frozen water called?",
+      "options": ["Ice", "Steam", "Fog", "Rain"],
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -231,9 +231,9 @@
       "ageBands": ["teen", "senior"],
       "filter": "clean",
       "tier": "free",
-      "question": "Which ocean is the largest?",
-      "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
-      "correctIndex": 1,
+      "question": "Which country gave the Statue of Liberty to the United States?",
+      "options": ["France", "Spain", "Canada", "Italy"],
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -251,9 +251,9 @@
       "ageBands": ["teen"],
       "filter": "clean",
       "tier": "free",
-      "question": "Which planet is known as the red planet?",
-      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
-      "correctIndex": 1,
+      "question": "At what temperature in degrees Celsius does water boil at sea level?",
+      "options": ["80", "90", "100", "110"],
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -262,22 +262,22 @@
       "filter": "clean",
       "tier": "free",
       "question": "Which instrument usually has 88 keys?",
-      "options": ["Piano", "Violin", "Flute", "Trumpet"],
-      "correctIndex": 0,
+      "options": ["Flute", "Violin", "Piano", "Trumpet"],
+      "correctIndex": 2,
       "difficulty": 2
     },
-    {"id":"qz_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which planet is closest to the Sun?","options":["Mercury","Venus","Earth","Mars"],"correctIndex":0,"difficulty":2},
+    {"id":"qz_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which planet is closest to the Sun?","options":["Venus","Earth","Mars","Mercury"],"correctIndex":3,"difficulty":2},
     {"id":"qz_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"How many sides does a hexagon have?","options":["Five","Six","Seven","Eight"],"correctIndex":1,"difficulty":2},
-    {"id":"qz_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What is the largest living land mammal?","options":["Giraffe","Rhino","Elephant","Hippo"],"correctIndex":2,"difficulty":2},
-    {"id":"qz_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What does a thermometer measure?","options":["Wind","Temperature","Time","Sound"],"correctIndex":1,"difficulty":2},
-    {"id":"qz_en_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which instrument has black and white keys?","options":["Drum","Flute","Piano","Violin"],"correctIndex":2,"difficulty":2},
-    {"id":"qz_en_0032","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which continent is the Sahara in?","options":["Asia","Africa","Europe","Australia"],"correctIndex":1,"difficulty":2},
-    {"id":"qz_en_0033","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What color do blue and yellow make?","options":["Orange","Green","Purple","Red"],"correctIndex":1,"difficulty":2},
-    {"id":"qz_en_0034","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What line divides Earth into northern and southern halves?","options":["Equator","Meridian","Horizon","Polar Circle"],"correctIndex":0,"difficulty":2},
-    {"id":"qz_en_0035","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which bird can fly backwards?","options":["Sparrow","Penguin","Hummingbird","Stork"],"correctIndex":2,"difficulty":2},
+    {"id":"qz_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What is the largest living land mammal?","options":["Giraffe","Elephant","Hippo","Rhino"],"correctIndex":1,"difficulty":2},
+    {"id":"qz_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What does a thermometer measure?","options":["Loudness","Wind speed","Distance","Temperature"],"correctIndex":3,"difficulty":2},
+    {"id":"qz_en_0031","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which instrument has black and white keys?","options":["Flute","Drum","Piano","Violin"],"correctIndex":2,"difficulty":2},
+    {"id":"qz_en_0032","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which continent is the Sahara in?","options":["Africa","Europe","Asia","Australia"],"correctIndex":0,"difficulty":2},
+    {"id":"qz_en_0033","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What is the name of the star closest to Earth?","options":["Polaris","Sirius","The Sun","Betelgeuse"],"correctIndex":2,"difficulty":2},
+    {"id":"qz_en_0034","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What line divides Earth into northern and southern halves?","options":["Horizon","Equator","Meridian","Polar Circle"],"correctIndex":1,"difficulty":2},
+    {"id":"qz_en_0035","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which bird can fly backwards?","options":["Pelican","Sparrow","Penguin","Hummingbird"],"correctIndex":3,"difficulty":2},
     {"id":"qz_en_0036","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"How many minutes are in a quarter of an hour?","options":["10","15","20","25"],"correctIndex":1,"difficulty":2},
-    {"id":"qz_en_0037","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What gives most plant leaves their green color?","options":["Chlorophyll","Lime","Salt","Iron"],"correctIndex":0,"difficulty":2},
-    {"id":"qz_en_0038","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"Which ocean is the largest?","options":["Atlantic","Indian","Pacific","Arctic"],"correctIndex":2,"difficulty":2},
+    {"id":"qz_en_0037","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"What gives most plant leaves their green color?","options":["Chlorophyll","Melanin","Keratin","Insulin"],"correctIndex":0,"difficulty":2},
+    {"id":"qz_en_0038","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","question":"How many minutes are in one hour?","options":["50","60","70","80"],"correctIndex":1,"difficulty":1},
     {
       "id": "qz_en_0039",
       "ageBands": ["kid_6_9", "kid_10_13"],
@@ -297,8 +297,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "What is a snowman’s nose usually made of?",
-      "options": ["Carrot", "Banana", "Cucumber", "Spoon"],
-      "correctIndex": 0
+      "options": ["Banana", "Carrot", "Spoon", "Cucumber"],
+      "correctIndex": 1
     },
     {
       "id": "qz_en_0041",
@@ -308,7 +308,7 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "Which animals pull Santa’s sleigh?",
-      "options": ["Reindeer", "Horses", "Dogs", "Camels"],
+      "options": ["Reindeer", "Donkeys", "Horses", "Camels"],
       "correctIndex": 0
     },
     {
@@ -330,8 +330,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "On which continent do emperor penguins live?",
-      "options": ["Antarctica", "Europe", "Africa", "Asia"],
-      "correctIndex": 0
+      "options": ["Africa", "Europe", "Australia", "Antarctica"],
+      "correctIndex": 3
     },
     {
       "id": "qz_en_0044",
@@ -352,8 +352,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Who wrote “A Christmas Carol” with Ebenezer Scrooge?",
-      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
-      "correctIndex": 0
+      "options": ["Jules Verne", "Charles Dickens", "Oscar Wilde", "Mark Twain"],
+      "correctIndex": 1
     },
     {
       "id": "qz_en_0046",
@@ -363,8 +363,168 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Who composed the music for the ballet “The Nutcracker”?",
-      "options": ["Tchaikovsky", "Mozart", "Verdi", "Chopin"],
-      "correctIndex": 0
+      "options": ["Schubert", "Mendelssohn", "Stravinsky", "Tchaikovsky"],
+      "correctIndex": 3
+    },
+    {
+      "id": "qz_en_0047",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which of these animals gives us milk?",
+      "options": ["Eagle", "Snake", "Cow", "Lion"],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0048",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which insect makes honey?",
+      "options": ["Bee", "Fly", "Ladybug", "Ant"],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0049",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "How many wheels does a bicycle have?",
+      "options": ["1", "2", "3", "4"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0050",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "What color is a ripe banana?",
+      "options": ["Blue", "Yellow", "Black", "Purple"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0051",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which animal is the tallest in the world?",
+      "options": ["Elephant", "Camel", "Giraffe", "Horse"],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0052",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "What is a baby cow called?",
+      "options": ["Foal", "Piglet", "Lamb", "Calf"],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0053",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which body part do you use to smell?",
+      "options": ["Nose", "Ear", "Hand", "Eye"],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0054",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which animal has black and white stripes?",
+      "options": ["Giraffe", "Lion", "Elephant", "Zebra"],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_en_0055",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which is the largest animal in the world?",
+      "options": ["Great white shark", "Elephant", "Blue whale", "Giraffe"],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0056",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which of these animals is a mammal?",
+      "options": ["Shark", "Dolphin", "Octopus", "Salmon"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0057",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "What does a caterpillar turn into?",
+      "options": ["Butterfly", "Mosquito", "Beetle", "Dragonfly"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0058",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which is the largest planet in our solar system?",
+      "options": ["Earth", "Saturn", "Uranus", "Jupiter"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0059",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "How many legs does an insect have?",
+      "options": ["4", "6", "8", "10"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0060",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "How many hours are in one day?",
+      "options": ["12", "24", "36", "48"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0061",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "How many days does a leap year have?",
+      "options": ["364", "365", "366", "367"],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_en_0062",
+      "ageBands": ["kid_6_9", "kid_10_13"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Which planet is famous for its bright rings?",
+      "options": ["Mars", "Mercury", "Saturn", "Venus"],
+      "correctIndex": 2,
+      "difficulty": 2
     }
   ]
 }

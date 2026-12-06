@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "en",
-  "revision": 4,
+  "revision": 5,
   "title": "Charades – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -146,8 +146,8 @@
       "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
       "filter": "clean",
       "tier": "free",
-      "term": "Brushing your teeth",
-      "emoji": "🪥",
+      "term": "Painting a picture",
+      "emoji": "🎨",
       "difficulty": 1
     },
     {
@@ -164,7 +164,7 @@
     {"id":"cha_en_0020","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Building a sandcastle","emoji":"🏖️","difficulty":2},
     {"id":"cha_en_0021","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Conducting a marching band","emoji":"🎼","difficulty":3},
     {"id":"cha_en_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Reading a treasure map","emoji":"🗺️","difficulty":2},
-    {"id":"cha_en_0023","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Catching a snowflake","emoji":"❄️","difficulty":2},
+    {"id":"cha_en_0023","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","tags":["winter"],"term":"Catching a snowflake","emoji":"❄️","difficulty":2},
     {"id":"cha_en_0024","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Putting up a tent","emoji":"⛺","difficulty":3},
     {"id":"cha_en_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Growing like a sunflower","emoji":"🌻","difficulty":2},
     {"id":"cha_en_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Floating like an astronaut","emoji":"🧑‍🚀","difficulty":3},

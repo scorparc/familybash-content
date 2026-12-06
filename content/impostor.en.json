@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "en",
-  "revision": 4,
+  "revision": 5,
   "title": "Impostor – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -138,8 +138,8 @@
       "filter": "wild_lite",
       "tier": "free",
       "category": "Vacation",
-      "word": "Snoring tent neighbor",
-      "emoji": "⛺"
+      "word": "Mosquito",
+      "emoji": "🦟"
     },
     {
       "id": "imp_en_0016",
@@ -151,17 +151,17 @@
       "emoji": "🌈"
     },
     {"id":"imp_en_0017","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Nature","word":"Northern lights","emoji":"🌌"},
-    {"id":"imp_en_0018","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Music","word":"Xylophone","emoji":"🎶"},
+    {"id":"imp_en_0018","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Music","word":"Xylophone","emoji":"🎹"},
     {"id":"imp_en_0019","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Space","word":"Shooting star","emoji":"🌠"},
     {"id":"imp_en_0020","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Inventions","word":"Hot-air balloon","emoji":"🎈"},
     {"id":"imp_en_0021","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Kitchen","word":"Waffle iron","emoji":"🧇"},
-    {"id":"imp_en_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Travel","word":"Lighthouse","emoji":"🌊"},
+    {"id":"imp_en_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Travel","word":"Lighthouse","emoji":"🗼"},
     {"id":"imp_en_0023","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Fairy tales","word":"Magic mirror","emoji":"🪞"},
     {"id":"imp_en_0024","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Sports","word":"Trampoline","emoji":"🤸"},
     {"id":"imp_en_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Animals","word":"Flamingo","emoji":"🦩"},
     {"id":"imp_en_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Garden","word":"Sunflower","emoji":"🌻"},
-    {"id":"imp_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Weather","word":"Rainbow","emoji":"🌈"},
-    {"id":"imp_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Crafts","word":"Potter's wheel","emoji":"🏺"},
+    {"id":"imp_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Weather","word":"Thunderstorm","emoji":"⛈️"},
+    {"id":"imp_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Crafts","word":"Potter's wheel","emoji":"🪴"},
     {
       "id": "imp_en_0029",
       "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],

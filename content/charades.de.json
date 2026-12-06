@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "de",
-  "revision": 4,
+  "revision": 5,
   "title": "Scharade – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -129,7 +129,7 @@
       "filter": "family",
       "tier": "pro",
       "term": "Dirigent",
-      "emoji": "🧑‍🎤",
+      "emoji": "🎼",
       "difficulty": 3
     },
     {
@@ -146,8 +146,8 @@
       "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
       "filter": "clean",
       "tier": "free",
-      "term": "Zähne putzen",
-      "emoji": "🪥",
+      "term": "Ein Bild malen",
+      "emoji": "🎨",
       "difficulty": 1
     },
     {"id":"cha_de_0017","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Einen Drachen steigen lassen","emoji":"🪁","difficulty":2},
@@ -155,7 +155,7 @@
     {"id":"cha_de_0019","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Eine Sandburg bauen","emoji":"🏖️","difficulty":2},
     {"id":"cha_de_0020","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Ein Orchester dirigieren","emoji":"🎼","difficulty":3},
     {"id":"cha_de_0021","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Eine Schatzkarte lesen","emoji":"🗺️","difficulty":2},
-    {"id":"cha_de_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Eine Schneeflocke fangen","emoji":"❄️","difficulty":2},
+    {"id":"cha_de_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","tags":["winter"],"term":"Eine Schneeflocke fangen","emoji":"❄️","difficulty":2},
     {"id":"cha_de_0023","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Ein Zelt aufbauen","emoji":"⛺","difficulty":3},
     {"id":"cha_de_0024","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Eine Sonnenblume wachsen lassen","emoji":"🌻","difficulty":2},
     {"id":"cha_de_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","term":"Als Astronaut schweben","emoji":"🧑‍🚀","difficulty":3},

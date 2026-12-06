@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "it",
-  "revision": 2,
+  "revision": 3,
   "title": "Sfida a quiz – Italia",
   "minAppVersion": "1.1.0",
   "items": [
@@ -11,20 +11,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quante zampe ha un ragno?",
       "options": [
-        "Otto",
-        "Sei",
         "Quattro",
-        "Dieci"
+        "Sei",
+        "Dieci",
+        "Otto"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -32,20 +30,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Che colore si ottiene mescolando blu e giallo?",
       "options": [
-        "Viola",
         "Verde",
         "Arancione",
-        "Rosso"
+        "Rosso",
+        "Viola"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -53,9 +49,7 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
@@ -74,17 +68,15 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quale animale porta il guscio sulla schiena?",
       "options": [
-        "Volpe",
         "Anatra",
         "Cavallo",
+        "Volpe",
         "Lumaca"
       ],
       "correctIndex": 3,
@@ -95,18 +87,16 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Quale figura ha tre lati?",
       "options": [
         "Triangolo",
+        "Rettangolo",
         "Quadrato",
-        "Cerchio",
-        "Rettangolo"
+        "Cerchio"
       ],
       "correctIndex": 0,
       "difficulty": 1
@@ -116,20 +106,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "In quale stagione cadono spesso le foglie?",
       "options": [
-        "Primavera",
         "Autunno",
         "Estate",
-        "Inverno"
+        "Inverno",
+        "Primavera"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -137,20 +125,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "Con cosa si osservano le stelle lontane?",
       "options": [
+        "Bussola",
         "Termometro",
-        "Lente",
-        "Telescopio",
-        "Bussola"
+        "Microscopio",
+        "Telescopio"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -158,20 +144,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Quale frutto cresce su un melo?",
+      "question": "Quale animale ci dà la lana?",
       "options": [
-        "Pera",
-        "Pesca",
-        "Prugna",
-        "Mela"
+        "Cane",
+        "Gallina",
+        "Pecora",
+        "Maiale"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -185,12 +169,12 @@
       "tier": "free",
       "question": "Qual è il capoluogo della Toscana?",
       "options": [
-        "Firenze",
         "Pisa",
         "Siena",
-        "Lucca"
+        "Lucca",
+        "Firenze"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -204,12 +188,12 @@
       "tier": "free",
       "question": "Quale fiume attraversa Roma?",
       "options": [
-        "Po",
         "Tevere",
+        "Adige",
         "Arno",
-        "Adige"
+        "Piave"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -223,10 +207,10 @@
       "tier": "free",
       "question": "Su quale isola si trova l'Etna?",
       "options": [
-        "Sardegna",
+        "Capri",
         "Elba",
         "Sicilia",
-        "Capri"
+        "Sardegna"
       ],
       "correctIndex": 2,
       "difficulty": 2
@@ -242,12 +226,12 @@
       "tier": "free",
       "question": "Quale mare bagna Napoli?",
       "options": [
+        "Tirreno",
         "Adriatico",
-        "Baltico",
         "Egeo",
-        "Tirreno"
+        "Baltico"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -261,12 +245,12 @@
       "tier": "free",
       "question": "In quale città si trova la Mole Antonelliana?",
       "options": [
-        "Torino",
-        "Milano",
+        "Verona",
         "Genova",
-        "Verona"
+        "Milano",
+        "Torino"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -282,8 +266,8 @@
       "options": [
         "Pirenei",
         "Appennini",
-        "Ande",
-        "Urali"
+        "Carpazi",
+        "Dolomiti"
       ],
       "correctIndex": 1,
       "difficulty": 2
@@ -297,14 +281,14 @@
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Quale gas assorbono le piante durante la fotosintesi?",
+      "question": "Quale gas rilasciano le piante durante la fotosintesi?",
       "options": [
         "Ossigeno",
-        "Elio",
-        "Anidride carbonica",
+        "Idrogeno",
+        "Metano",
         "Azoto"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -320,10 +304,10 @@
       "options": [
         "Gianni Rodari",
         "Italo Calvino",
-        "Emilio Salgari",
-        "Carlo Collodi"
+        "Carlo Collodi",
+        "Emilio Salgari"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 2
     },
     {
@@ -336,12 +320,12 @@
       "tier": "free",
       "question": "Chi cantava «Nel blu dipinto di blu»?",
       "options": [
-        "Domenico Modugno",
-        "Lucio Dalla",
+        "Edoardo Bennato",
         "Adriano Celentano",
-        "Edoardo Bennato"
+        "Lucio Dalla",
+        "Domenico Modugno"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -355,11 +339,11 @@
       "question": "Quale moneta si usava in Italia prima dell'euro?",
       "options": [
         "Franco",
-        "Lira",
         "Peseta",
-        "Marco"
+        "Marco",
+        "Lira"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -372,10 +356,10 @@
       "tier": "free",
       "question": "Quale programma televisivo italiano era famoso per gli sketch pubblicitari serali?",
       "options": [
-        "Quark",
-        "Domenica In",
+        "Rischiatutto",
+        "Fantastico",
         "Carosello",
-        "Fantastico"
+        "Domenica In"
       ],
       "correctIndex": 2,
       "difficulty": 3
@@ -390,12 +374,12 @@
       "tier": "free",
       "question": "Quale regista ha diretto La dolce vita?",
       "options": [
-        "Vittorio De Sica",
-        "Roberto Rossellini",
         "Luchino Visconti",
-        "Federico Fellini"
+        "Federico Fellini",
+        "Roberto Rossellini",
+        "Vittorio De Sica"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -409,9 +393,9 @@
       "question": "Chi dipinse La nascita di Venere?",
       "options": [
         "Sandro Botticelli",
-        "Leonardo da Vinci",
         "Michelangelo",
-        "Raffaello"
+        "Leonardo da Vinci",
+        "Filippo Lippi"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -426,12 +410,12 @@
       "tier": "free",
       "question": "Quale veicolo a due ruote fu prodotto dalla Piaggio nel 1946?",
       "options": [
+        "Ducati Monster",
         "Ciao",
         "Vespa",
-        "Lambretta",
-        "Ducati Monster"
+        "Lambretta"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -444,12 +428,12 @@
       "tier": "free",
       "question": "Quale città ospita il Festival della canzone italiana?",
       "options": [
-        "Rimini",
-        "Mantova",
         "Sanremo",
-        "Perugia"
+        "Perugia",
+        "Mantova",
+        "Rimini"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -462,12 +446,12 @@
       "tier": "free",
       "question": "Chi scrisse Il barone rampante?",
       "options": [
-        "Primo Levi",
         "Alberto Moravia",
+        "Italo Calvino",
         "Dino Buzzati",
-        "Italo Calvino"
+        "Primo Levi"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -483,12 +467,12 @@
       "tier": "pro",
       "question": "Quale animale costruisce dighe?",
       "options": [
-        "Castoro",
-        "Riccio",
         "Lepre",
-        "Scoiattolo"
+        "Scoiattolo",
+        "Riccio",
+        "Castoro"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -525,12 +509,12 @@
       "tier": "pro",
       "question": "Quale strumento misura la temperatura?",
       "options": [
-        "Barometro",
         "Cronometro",
         "Termometro",
+        "Barometro",
         "Altimetro"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "difficulty": 1
     },
     {
@@ -546,12 +530,12 @@
       "tier": "pro",
       "question": "Quale città italiana è nota per il Palio?",
       "options": [
-        "Trieste",
-        "Bari",
+        "Siena",
         "Parma",
-        "Siena"
+        "Bari",
+        "Trieste"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -565,14 +549,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "Quale frutto si usa per il limoncello?",
+      "question": "Da quale frutto si ottiene il vino?",
       "options": [
-        "Limone",
-        "Arancia",
-        "Mela",
-        "Pera"
+        "Pera",
+        "Ciliegia",
+        "Uva",
+        "Mela"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -586,12 +570,12 @@
       "tier": "pro",
       "question": "Quale città italiana è chiamata «la Serenissima»?",
       "options": [
-        "Napoli",
-        "Venezia",
         "Bologna",
-        "Genova"
+        "Napoli",
+        "Genova",
+        "Venezia"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -624,12 +608,12 @@
       "tier": "pro",
       "question": "Quale scrittore inventò il personaggio del commissario Montalbano?",
       "options": [
-        "Umberto Eco",
-        "Giorgio Bassani",
         "Giorgio Scerbanenco",
-        "Andrea Camilleri"
+        "Andrea Camilleri",
+        "Umberto Eco",
+        "Giorgio Bassani"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 2
     },
     {
@@ -643,12 +627,12 @@
       "tier": "pro",
       "question": "Quale strumento musicale ha tasti bianchi e neri?",
       "options": [
-        "Pianoforte",
-        "Tamburo",
+        "Violino",
         "Flauto",
-        "Violino"
+        "Tamburo",
+        "Pianoforte"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -662,12 +646,12 @@
       "tier": "pro",
       "question": "Quale città ospita la Torre pendente?",
       "options": [
-        "Brescia",
         "Pisa",
+        "Modena",
         "Arezzo",
-        "Modena"
+        "Brescia"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -678,14 +662,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "Quale film d'animazione italiano racconta le avventure di una gatta e un gabbiano?",
+      "question": "Quale film d'animazione italiano racconta le avventure di un gatto e una gabbianella?",
       "options": [
         "La freccia azzurra",
-        "Cipollino",
-        "La gabbianella e il gatto",
-        "Winx Club"
+        "Il piccolo principe",
+        "Il gatto con gli stivali",
+        "La gabbianella e il gatto"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -699,11 +683,11 @@
       "question": "Quale cantante italiana era soprannominata «la tigre di Cremona»?",
       "options": [
         "Milva",
+        "Mina",
         "Ornella Vanoni",
-        "Patty Pravo",
-        "Mina"
+        "Patty Pravo"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -717,9 +701,9 @@
       "question": "Quale dolce italiano usa mascarpone e caffè?",
       "options": [
         "Tiramisù",
+        "Crostata",
         "Panna cotta",
-        "Cannolo",
-        "Crostata"
+        "Cannolo"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -734,12 +718,12 @@
       "tier": "pro",
       "question": "Quale artista progettò l'Uomo vitruviano?",
       "options": [
-        "Donatello",
+        "Sandro Botticelli",
+        "Giorgio Vasari",
         "Leonardo da Vinci",
-        "Caravaggio",
-        "Giorgio Vasari"
+        "Michelangelo"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -752,12 +736,12 @@
       "tier": "pro",
       "question": "In quale sport si usa una rete alta e si colpisce la palla con le mani?",
       "options": [
-        "Tennis",
-        "Pallanuoto",
         "Pallavolo",
-        "Calcio"
+        "Calcio",
+        "Pallanuoto",
+        "Tennis"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -779,8 +763,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "Che cosa si usa di solito come naso di un pupazzo di neve?",
-      "options": ["Una carota", "Una banana", "Un cetriolo", "Un cucchiaio"],
-      "correctIndex": 0
+      "options": ["Una banana", "Una carota", "Un cucchiaio", "Un cetriolo"],
+      "correctIndex": 1
     },
     {
       "id": "qz_it_0042",
@@ -790,8 +774,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "Quali animali trainano la slitta di Babbo Natale?",
-      "options": ["Le renne", "I cavalli", "I cani", "I cammelli"],
-      "correctIndex": 0
+      "options": ["I cani", "I cammelli", "Le renne", "I cavalli"],
+      "correctIndex": 2
     },
     {
       "id": "qz_it_0043",
@@ -812,8 +796,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "In quale continente vive il pinguino imperatore?",
-      "options": ["Antartide", "Europa", "Africa", "Asia"],
-      "correctIndex": 0
+      "options": ["Africa", "Oceania", "Europa", "Antartide"],
+      "correctIndex": 3
     },
     {
       "id": "qz_it_0045",
@@ -823,8 +807,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "In quale mese cade il giorno più corto nell'emisfero nord?",
-      "options": ["Ottobre", "Novembre", "Dicembre", "Febbraio"],
-      "correctIndex": 2
+      "options": ["Novembre", "Dicembre", "Febbraio", "Ottobre"],
+      "correctIndex": 1
     },
     {
       "id": "qz_it_0046",
@@ -834,8 +818,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Chi scrisse «Canto di Natale», con Ebenezer Scrooge?",
-      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
-      "correctIndex": 0
+      "options": ["Jules Verne", "Mark Twain", "Charles Dickens", "Oscar Wilde"],
+      "correctIndex": 2
     },
     {
       "id": "qz_it_0047",
@@ -845,8 +829,296 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "Chi compose la musica del balletto «Lo schiaccianoci»?",
-      "options": ["Čajkovskij", "Mozart", "Verdi", "Chopin"],
+      "options": ["Čajkovskij", "Mendelssohn", "Schubert", "Stravinskij"],
       "correctIndex": 0
+    },
+    {
+      "id": "qz_it_0048",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale di questi animali ci dà il latte?",
+      "options": [
+        "Serpente",
+        "Aquila",
+        "Leone",
+        "Mucca"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0049",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale insetto produce il miele?",
+      "options": [
+        "Formica",
+        "Ape",
+        "Coccinella",
+        "Mosca"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0050",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quante ruote ha una bicicletta?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0051",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Di che colore è una banana matura?",
+      "options": [
+        "Viola",
+        "Nera",
+        "Gialla",
+        "Azzurra"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0052",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale animale è il più alto del mondo?",
+      "options": [
+        "Giraffa",
+        "Cammello",
+        "Elefante",
+        "Cavallo"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0053",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Come si chiama il cucciolo della mucca?",
+      "options": [
+        "Agnello",
+        "Maialino",
+        "Puledro",
+        "Vitello"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0054",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Con quale parte del corpo si sentono gli odori?",
+      "options": [
+        "Naso",
+        "Mano",
+        "Orecchio",
+        "Occhio"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0055",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale animale ha strisce bianche e nere?",
+      "options": [
+        "Leone",
+        "Giraffa",
+        "Zebra",
+        "Elefante"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0056",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual è l'animale più grande del mondo?",
+      "options": [
+        "Squalo bianco",
+        "Balena azzurra",
+        "Ippopotamo",
+        "Elefante africano"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0057",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale di questi animali è un mammifero?",
+      "options": [
+        "Squalo",
+        "Polpo",
+        "Salmone",
+        "Delfino"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0058",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "In che cosa si trasforma un bruco?",
+      "options": [
+        "Farfalla",
+        "Zanzara",
+        "Libellula",
+        "Scarabeo"
+      ],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0059",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual è il pianeta più grande del sistema solare?",
+      "options": [
+        "Terra",
+        "Giove",
+        "Saturno",
+        "Urano"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0060",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quante zampe ha un insetto?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0061",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quante ore ha un giorno?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0062",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quanti giorni ha un anno bisestile?",
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0063",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale pianeta è famoso per i suoi anelli?",
+      "options": [
+        "Mercurio",
+        "Venere",
+        "Marte",
+        "Saturno"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "es",
-  "revision": 3,
+  "revision": 4,
   "title": "Impostor – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -94,7 +94,7 @@
       "tier": "free",
       "category": "Comida",
       "word": "Churros",
-      "emoji": "🥨"
+      "emoji": "🍩"
     },
     {
       "id": "imp_es_0007",

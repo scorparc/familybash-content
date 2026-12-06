@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "en",
-  "revision": 3,
+  "revision": 4,
   "title": "Word Bomb – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -12,7 +12,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Animals",
-      "examples": "e.g. dog, cat, horse"
+      "examples": "dog, cat, horse"
     },
     {
       "id": "wb_en_0002",
@@ -20,7 +20,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Fruits & Vegetables",
-      "examples": "e.g. apple, banana, carrot"
+      "examples": "apple, banana, carrot"
     },
     {
       "id": "wb_en_0003",
@@ -28,7 +28,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Colors",
-      "examples": "e.g. red, blue, green"
+      "examples": "red, blue, green"
     },
     {
       "id": "wb_en_0004",
@@ -36,7 +36,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Toys & Games",
-      "examples": "e.g. ball, doll, teddy bear"
+      "examples": "ball, doll, teddy bear"
     },
     {
       "id": "wb_en_0005",
@@ -44,7 +44,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Body Parts",
-      "examples": "e.g. hand, nose, foot"
+      "examples": "hand, nose, foot"
     },
     {
       "id": "wb_en_0006",
@@ -52,7 +52,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Things in the Bathroom",
-      "examples": "e.g. towel, soap, toothbrush"
+      "examples": "towel, soap, toothbrush"
     },
     {
       "id": "wb_en_0007",
@@ -60,7 +60,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Things in the Kitchen",
-      "examples": "e.g. spoon, plate, fridge"
+      "examples": "spoon, plate, fridge"
     },
     {
       "id": "wb_en_0008",
@@ -68,7 +68,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Clothes",
-      "examples": "e.g. shirt, socks, hat"
+      "examples": "shirt, socks, hat"
     },
     {
       "id": "wb_en_0009",
@@ -76,7 +76,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Things You Find Outside",
-      "examples": "e.g. tree, rock, flower"
+      "examples": "tree, rock, flower"
     },
     {
       "id": "wb_en_0010",
@@ -84,7 +84,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Things That Can Fly",
-      "examples": "e.g. bird, plane, kite"
+      "examples": "bird, plane, kite"
     },
     {
       "id": "wb_en_0011",
@@ -92,7 +92,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Countries",
-      "examples": "e.g. France, Brazil, Japan"
+      "examples": "France, Brazil, Japan"
     },
     {
       "id": "wb_en_0012",
@@ -100,7 +100,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Car Brands",
-      "examples": "e.g. Toyota, Ford, BMW"
+      "examples": "Toyota, Ford, BMW"
     },
     {
       "id": "wb_en_0013",
@@ -108,7 +108,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Movies",
-      "examples": "e.g. Frozen, Titanic, Avatar"
+      "examples": "Frozen, Titanic, Avatar"
     },
     {
       "id": "wb_en_0014",
@@ -116,7 +116,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Famous People",
-      "examples": "e.g. Einstein, Beyoncé, Gandhi"
+      "examples": "Einstein, Beyoncé, Gandhi"
     },
     {
       "id": "wb_en_0015",
@@ -124,7 +124,7 @@
       "filter": "clean",
       "tier": "pro",
       "category": "Capital Cities",
-      "examples": "e.g. Paris, Tokyo, Cairo"
+      "examples": "Paris, Tokyo, Cairo"
     },
     {
       "id": "wb_en_0016",
@@ -132,7 +132,7 @@
       "filter": "family",
       "tier": "pro",
       "category": "Soccer Teams",
-      "examples": "e.g. Barcelona, Liverpool, Bayern"
+      "examples": "Barcelona, Liverpool, Bayern"
     },
     {
       "id": "wb_en_0017",
@@ -140,7 +140,7 @@
       "filter": "clean",
       "tier": "free",
       "category": "Jobs & Professions",
-      "examples": "e.g. teacher, doctor, baker"
+      "examples": "teacher, doctor, baker"
     },
     {
       "id": "wb_en_0018",
@@ -148,20 +148,20 @@
       "filter": "clean",
       "tier": "pro",
       "category": "Musical Instruments",
-      "examples": "e.g. guitar, piano, violin"
+      "examples": "guitar, piano, violin"
     },
-    {"id":"wb_en_0019","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in the sky","examples":"e.g. cloud, star, airplane"},
-    {"id":"wb_en_0020","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Inventions","examples":"e.g. bicycle, compass, magnifier"},
-    {"id":"wb_en_0021","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Words with double letters","examples":"e.g. balloon, coffee, letter"},
-    {"id":"wb_en_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in a museum","examples":"e.g. painting, fossil, statue"},
-    {"id":"wb_en_0023","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Sounds in nature","examples":"e.g. thunder, birdsong, waterfall"},
-    {"id":"wb_en_0024","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Jobs that use tools","examples":"e.g. gardener, carpenter, baker"},
-    {"id":"wb_en_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things on a trip","examples":"e.g. ticket, suitcase, map"},
-    {"id":"wb_en_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Striped or spotted animals","examples":"e.g. zebra, ladybug, tiger"},
-    {"id":"wb_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things that roll","examples":"e.g. marble, wheel, ball"},
-    {"id":"wb_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Words about space","examples":"e.g. planet, rocket, comet"},
-    {"id":"wb_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in a library","examples":"e.g. book, shelf, bookmark"},
-    {"id":"wb_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things at the beach","examples":"e.g. shell, sandcastle, wave"},
+    {"id":"wb_en_0019","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in the sky","examples":"cloud, star, airplane"},
+    {"id":"wb_en_0020","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Inventions","examples":"bicycle, compass, magnifier"},
+    {"id":"wb_en_0021","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Words with double letters","examples":"balloon, coffee, letter"},
+    {"id":"wb_en_0022","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in a museum","examples":"painting, fossil, statue"},
+    {"id":"wb_en_0023","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Sounds in nature","examples":"thunder, birdsong, waterfall"},
+    {"id":"wb_en_0024","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Jobs that use tools","examples":"gardener, carpenter, baker"},
+    {"id":"wb_en_0025","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things on a trip","examples":"ticket, suitcase, map"},
+    {"id":"wb_en_0026","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Striped or spotted animals","examples":"zebra, ladybug, tiger"},
+    {"id":"wb_en_0027","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things that roll","examples":"marble, wheel, ball"},
+    {"id":"wb_en_0028","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Words about space","examples":"planet, rocket, comet"},
+    {"id":"wb_en_0029","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things in a library","examples":"book, shelf, bookmark"},
+    {"id":"wb_en_0030","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","category":"Things at the beach","examples":"shell, sandcastle, wave"},
     {
       "id": "wb_en_0031",
       "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],

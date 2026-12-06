@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "fr",
-  "revision": 3,
+  "revision": 4,
   "title": "Imposteur – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -154,7 +154,7 @@
       "tier": "pro",
       "category": "Goûter",
       "word": "Macaron",
-      "emoji": "🍪"
+      "emoji": "🧁"
     },
     {
       "id": "imp_fr_0011",

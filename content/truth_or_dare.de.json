@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "de",
-  "revision": 5,
+  "revision": 6,
   "title": "Wahrheit oder Pflicht – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -212,7 +212,7 @@
       "filter": "clean",
       "tier": "free",
       "kind": "truth",
-      "text": "Verrate, welchen Berufswunsch du als Kind hattest."
+      "text": "Verrate, welches Spielzeug du als Kind am meisten geliebt hast."
     },
     {
       "id": "tod_de_0027",
@@ -281,14 +281,14 @@
     {"id":"tod_de_0035","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welche Kleinigkeit bringt dich sofort zum Lächeln?"},
     {"id":"tod_de_0036","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Erfinde einen freundlichen Gruß und zeige ihn der Runde."},
     {"id":"tod_de_0037","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welches Fantasietier hättest du gern als Begleiter?"},
-    {"id":"tod_de_0038","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Stelle zehn Sekunden lang einen Roboter dar."},
+    {"id":"tod_de_0038","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Bewege dich zehn Sekunden lang in Zeitlupe durch den Raum."},
     {"id":"tod_de_0039","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welchen Ort würdest du gern einmal erkunden?"},
     {"id":"tod_de_0040","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Erzähle eine Mini-Geschichte mit den Wörtern Wolke und Fahrrad."},
     {"id":"tod_de_0041","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welches Spiel würdest du für einen Familienabend erfinden?"},
-    {"id":"tod_de_0042","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Mache drei verschiedene Tiergeräusche."},
+    {"id":"tod_de_0042","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Gehe wie ein Astronaut auf dem Mond einmal durch den Raum."},
     {"id":"tod_de_0043","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Was hast du zuletzt Neues gelernt?"},
     {"id":"tod_de_0044","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"dare","text":"Zeichne mit dem Finger einen Stern in die Luft."},
-    {"id":"tod_de_0045","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welche Superkraft wäre im Alltag besonders praktisch?"},
+    {"id":"tod_de_0045","ageBands":["kid_6_9","kid_10_13","teen","adult","senior"],"filter":"clean","tier":"pro","kind":"truth","text":"Welche Erfindung würdest du gern machen, damit der Alltag leichter wird?"},
     {
       "id": "tod_de_0046",
       "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],

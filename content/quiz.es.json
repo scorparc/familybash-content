@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "es",
-  "revision": 2,
+  "revision": 3,
   "title": "Duelo de preguntas – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -11,20 +11,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "¿Cuántas patas tiene una araña?",
       "options": [
-        "Ocho",
-        "Seis",
         "Cuatro",
-        "Diez"
+        "Diez",
+        "Seis",
+        "Ocho"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -32,20 +30,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "¿Qué color sale al mezclar azul y amarillo?",
       "options": [
-        "Morado",
         "Verde",
+        "Morado",
         "Naranja",
         "Rojo"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -53,9 +49,7 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
@@ -74,18 +68,16 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "¿Qué animal vive en el mar y salta fuera del agua?",
+      "question": "¿Qué animal marino tiene ocho brazos?",
       "options": [
-        "Caballo",
-        "Oveja",
-        "Gato",
-        "Delfín"
+        "Delfín",
+        "Tortuga",
+        "Foca",
+        "Pulpo"
       ],
       "correctIndex": 3,
       "difficulty": 1
@@ -95,18 +87,16 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "¿Qué forma tiene tres lados?",
       "options": [
         "Triángulo",
-        "Cuadrado",
+        "Rectángulo",
         "Círculo",
-        "Rectángulo"
+        "Cuadrado"
       ],
       "correctIndex": 0,
       "difficulty": 1
@@ -116,20 +106,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
       "question": "¿En qué estación suelen caer las hojas?",
       "options": [
-        "Primavera",
         "Otoño",
         "Verano",
-        "Invierno"
+        "Invierno",
+        "Primavera"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -137,9 +125,7 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
@@ -147,10 +133,10 @@
       "options": [
         "Termómetro",
         "Microscopio",
-        "Telescopio",
-        "Brújula"
+        "Brújula",
+        "Telescopio"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -158,20 +144,18 @@
       "ageBands": [
         "kid_6_9",
         "kid_10_13",
-        "teen",
-        "adult",
-        "senior"
+        "teen"
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "¿Qué fruta es una naranja?",
+      "question": "¿Qué animal nos da la lana?",
       "options": [
-        "Baya",
-        "Fruto seco",
-        "Legumbre",
-        "Cítrico"
+        "Gallina",
+        "Perro",
+        "Oveja",
+        "Cerdo"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -185,12 +169,12 @@
       "tier": "free",
       "question": "¿Cuál es la capital de Aragón?",
       "options": [
-        "Zaragoza",
+        "Cádiz",
         "Toledo",
         "Burgos",
-        "Cádiz"
+        "Zaragoza"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -204,12 +188,12 @@
       "tier": "free",
       "question": "¿En qué isla está el Teide?",
       "options": [
-        "Mallorca",
         "Tenerife",
         "Menorca",
-        "Ibiza"
+        "Ibiza",
+        "Mallorca"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -242,12 +226,12 @@
       "tier": "free",
       "question": "¿Qué ciudad acogió los Juegos Olímpicos de 1992?",
       "options": [
-        "Madrid",
-        "Sevilla",
+        "Barcelona",
         "Bilbao",
-        "Barcelona"
+        "Sevilla",
+        "Madrid"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -261,12 +245,12 @@
       "tier": "free",
       "question": "¿Qué mar baña la costa de Málaga?",
       "options": [
-        "Mediterráneo",
-        "Báltico",
         "Mar del Norte",
-        "Mar Negro"
+        "Báltico",
+        "Mar Negro",
+        "Mediterráneo"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -280,9 +264,9 @@
       "tier": "free",
       "question": "¿Qué cordillera separa España y Francia?",
       "options": [
-        "Alpes",
-        "Pirineos",
         "Andes",
+        "Pirineos",
+        "Alpes",
         "Apeninos"
       ],
       "correctIndex": 1,
@@ -299,12 +283,12 @@
       "tier": "free",
       "question": "¿Qué material atrae un imán común?",
       "options": [
-        "Madera",
-        "Vidrio",
         "Hierro",
-        "Papel"
+        "Papel",
+        "Vidrio",
+        "Madera"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -318,12 +302,12 @@
       "tier": "free",
       "question": "¿Cómo se llama el proceso por el que las plantas fabrican alimento con luz?",
       "options": [
-        "Evaporación",
-        "Erosión",
         "Condensación",
-        "Fotosíntesis"
+        "Erosión",
+        "Fotosíntesis",
+        "Evaporación"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "difficulty": 2
     },
     {
@@ -336,12 +320,12 @@
       "tier": "free",
       "question": "¿Quién escribió Don Quijote?",
       "options": [
-        "Miguel de Cervantes",
         "Federico García Lorca",
         "Benito Pérez Galdós",
-        "Antonio Machado"
+        "Antonio Machado",
+        "Miguel de Cervantes"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -354,12 +338,12 @@
       "tier": "free",
       "question": "¿Qué cantante hizo famosa la canción Mediterráneo?",
       "options": [
-        "Nino Bravo",
-        "Joan Manuel Serrat",
+        "Rocío Jurado",
         "Julio Iglesias",
-        "Rocío Jurado"
+        "Miguel Bosé",
+        "Joan Manuel Serrat"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -370,12 +354,12 @@
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "¿Qué concurso televisivo popularizó el lema «Un, dos, tres»?",
+      "question": "¿Quién grabó el himno «Resistiré» en 1988?",
       "options": [
-        "Saber y ganar",
-        "Pasapalabra",
-        "Un, dos, tres... responda otra vez",
-        "Operación Triunfo"
+        "Los Pecos",
+        "Los Brincos",
+        "Dúo Dinámico",
+        "Los Bravos"
       ],
       "correctIndex": 2,
       "difficulty": 3
@@ -390,12 +374,12 @@
       "tier": "free",
       "question": "¿Qué moneda se usaba en España antes del euro?",
       "options": [
-        "Franco",
-        "Escudo",
         "Lira",
-        "Peseta"
+        "Peseta",
+        "Franco",
+        "Escudo"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -409,9 +393,9 @@
       "question": "¿En qué año se celebró el Mundial de fútbol en España?",
       "options": [
         "1982",
+        "1998",
         "1974",
-        "1990",
-        "1998"
+        "1990"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -426,12 +410,12 @@
       "tier": "free",
       "question": "¿En qué ciudad se encuentra la Alhambra?",
       "options": [
-        "Córdoba",
-        "Granada",
         "Salamanca",
-        "Murcia"
+        "Murcia",
+        "Granada",
+        "Córdoba"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -444,12 +428,12 @@
       "tier": "free",
       "question": "¿Qué pintor español creó Las meninas?",
       "options": [
-        "Pablo Picasso",
-        "Joan Miró",
         "Diego Velázquez",
-        "Francisco Goya"
+        "Francisco Goya",
+        "Joan Miró",
+        "Pablo Picasso"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -462,12 +446,12 @@
       "tier": "free",
       "question": "¿Qué deporte se juega con una cesta llamada «cesta punta»?",
       "options": [
-        "Balonmano",
-        "Pádel",
         "Bádminton",
-        "Pelota vasca"
+        "Pelota vasca",
+        "Waterpolo",
+        "Balonmano"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -483,12 +467,12 @@
       "tier": "pro",
       "question": "¿Qué animal lleva su casa a cuestas?",
       "options": [
-        "Caracol",
         "Conejo",
+        "Zorro",
         "Pato",
-        "Zorro"
+        "Caracol"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 1
     },
     {
@@ -525,12 +509,12 @@
       "tier": "pro",
       "question": "¿Qué usamos para medir la lluvia?",
       "options": [
-        "Reloj",
-        "Brújula",
+        "Balanza",
         "Pluviómetro",
-        "Balanza"
+        "Termómetro",
+        "Brújula"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "difficulty": 1
     },
     {
@@ -546,12 +530,12 @@
       "tier": "pro",
       "question": "¿Qué ciudad española es famosa por las Fallas?",
       "options": [
-        "León",
-        "Huelva",
-        "Soria",
-        "Valencia"
+        "Valencia",
+        "Salamanca",
+        "Pamplona",
+        "Albacete"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "difficulty": 1
     },
     {
@@ -565,14 +549,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "¿Qué fruto se obtiene del olivo?",
+      "question": "¿De qué fruto se obtiene el vino?",
       "options": [
-        "Aceituna",
-        "Cereza",
-        "Higo",
-        "Ciruela"
+        "Manzana",
+        "Pera",
+        "Uva",
+        "Cereza"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "difficulty": 1
     },
     {
@@ -584,14 +568,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "¿Qué isla canaria tiene la capital Las Palmas de Gran Canaria?",
+      "question": "¿En qué isla están las famosas Dunas de Maspalomas?",
       "options": [
-        "La Gomera",
-        "Gran Canaria",
         "El Hierro",
-        "La Palma"
+        "La Gomera",
+        "La Palma",
+        "Gran Canaria"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -605,8 +589,8 @@
       "tier": "pro",
       "question": "¿Qué arquitecto diseñó la Casa Batlló?",
       "options": [
-        "Santiago Calatrava",
         "Rafael Moneo",
+        "Santiago Calatrava",
         "Antoni Gaudí",
         "Ildefons Cerdà"
       ],
@@ -624,12 +608,12 @@
       "tier": "pro",
       "question": "¿Qué escritor creó a Platero, el pequeño burro?",
       "options": [
-        "Miguel Delibes",
+        "Gabriel Celaya",
+        "Juan Ramón Jiménez",
         "Camilo José Cela",
-        "Pío Baroja",
-        "Juan Ramón Jiménez"
+        "Miguel Delibes"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 2
     },
     {
@@ -643,12 +627,12 @@
       "tier": "pro",
       "question": "¿Cómo se llama el instrumento de percusión típico del flamenco?",
       "options": [
-        "Cajón",
         "Arpa",
+        "Trompa",
         "Oboe",
-        "Trompa"
+        "Cajón"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "difficulty": 2
     },
     {
@@ -662,12 +646,12 @@
       "tier": "pro",
       "question": "¿En qué comunidad está el Parque Nacional de Doñana?",
       "options": [
-        "Cantabria",
         "Andalucía",
         "Navarra",
+        "Cantabria",
         "La Rioja"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "difficulty": 2
     },
     {
@@ -678,14 +662,14 @@
       ],
       "filter": "clean",
       "tier": "pro",
-      "question": "¿Qué película de animación española presentó a Tadeo Jones?",
+      "question": "¿Qué personaje de dibujos animados es un albañil que sueña con ser arqueólogo?",
       "options": [
-        "Atrapa la bandera",
-        "Klaus",
-        "Las aventuras de Tadeo Jones",
-        "Chico y Rita"
+        "Rompetechos",
+        "Mortadelo",
+        "Carpanta",
+        "Tadeo Jones"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "difficulty": 3
     },
     {
@@ -698,12 +682,12 @@
       "tier": "pro",
       "question": "¿Qué actriz española ganó un Óscar por Vicky Cristina Barcelona?",
       "options": [
-        "Carmen Maura",
-        "Maribel Verdú",
         "Ángela Molina",
-        "Penélope Cruz"
+        "Penélope Cruz",
+        "Carmen Maura",
+        "Maribel Verdú"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "difficulty": 3
     },
     {
@@ -718,8 +702,8 @@
       "options": [
         "Mecano",
         "Hombres G",
-        "El Canto del Loco",
-        "Amaral"
+        "Amaral",
+        "El Canto del Loco"
       ],
       "correctIndex": 0,
       "difficulty": 3
@@ -735,11 +719,11 @@
       "question": "¿Qué científica española investigó el ADN y fue discípula de Severo Ochoa?",
       "options": [
         "María Blasco",
-        "Margarita Salas",
         "Ángela Ruiz Robles",
+        "Margarita Salas",
         "Elena García Armada"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "difficulty": 3
     },
     {
@@ -752,12 +736,12 @@
       "tier": "pro",
       "question": "¿Qué título lleva la novela picaresca cuyo protagonista sirve a varios amos?",
       "options": [
-        "La Celestina",
-        "Fortunata y Jacinta",
         "Lazarillo de Tormes",
-        "El árbol de la ciencia"
+        "El árbol de la ciencia",
+        "Fortunata y Jacinta",
+        "La Celestina"
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "difficulty": 3
     },
     {
@@ -779,8 +763,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "¿Qué se suele usar de nariz en un muñeco de nieve?",
-      "options": ["Zanahoria", "Plátano", "Pepino", "Cuchara"],
-      "correctIndex": 0
+      "options": ["Plátano", "Zanahoria", "Pepino", "Cuchara"],
+      "correctIndex": 1
     },
     {
       "id": "qz_es_0042",
@@ -790,8 +774,8 @@
       "tags": ["winter"],
       "difficulty": 1,
       "question": "¿Qué animales tiran del trineo de Papá Noel?",
-      "options": ["Renos", "Caballos", "Perros", "Camellos"],
-      "correctIndex": 0
+      "options": ["Camellos", "Perros", "Renos", "Caballos"],
+      "correctIndex": 2
     },
     {
       "id": "qz_es_0043",
@@ -812,8 +796,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "¿En qué continente vive el pingüino emperador?",
-      "options": ["Antártida", "Europa", "África", "Asia"],
-      "correctIndex": 0
+      "options": ["África", "Oceanía", "Europa", "Antártida"],
+      "correctIndex": 3
     },
     {
       "id": "qz_es_0045",
@@ -823,8 +807,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "¿En qué mes cae el día más corto en el hemisferio norte?",
-      "options": ["Octubre", "Noviembre", "Diciembre", "Febrero"],
-      "correctIndex": 2
+      "options": ["Noviembre", "Diciembre", "Octubre", "Febrero"],
+      "correctIndex": 1
     },
     {
       "id": "qz_es_0046",
@@ -834,8 +818,8 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "¿Quién escribió «Cuento de Navidad», con Ebenezer Scrooge?",
-      "options": ["Charles Dickens", "Mark Twain", "Jules Verne", "Oscar Wilde"],
-      "correctIndex": 0
+      "options": ["Mark Twain", "Jules Verne", "Charles Dickens", "Oscar Wilde"],
+      "correctIndex": 2
     },
     {
       "id": "qz_es_0047",
@@ -845,8 +829,296 @@
       "tags": ["winter"],
       "difficulty": 2,
       "question": "¿Quién compuso la música del ballet «El cascanueces»?",
-      "options": ["Chaikovski", "Mozart", "Verdi", "Chopin"],
+      "options": ["Chaikovski", "Mendelssohn", "Schubert", "Stravinski"],
       "correctIndex": 0
+    },
+    {
+      "id": "qz_es_0048",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál de estos animales nos da leche?",
+      "options": [
+        "Águila",
+        "Serpiente",
+        "León",
+        "Vaca"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0049",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué insecto fabrica miel?",
+      "options": [
+        "Hormiga",
+        "Abeja",
+        "Mosca",
+        "Mariquita"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0050",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántas ruedas tiene una bicicleta?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0051",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿De qué color es un plátano maduro?",
+      "options": [
+        "Morado",
+        "Turquesa",
+        "Amarillo",
+        "Naranja"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0052",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué animal es el más alto del mundo?",
+      "options": [
+        "Jirafa",
+        "Elefante",
+        "Caballo",
+        "Camello"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0053",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cómo se llama la cría de la vaca?",
+      "options": [
+        "Potro",
+        "Lechón",
+        "Cordero",
+        "Ternero"
+      ],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0054",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Con qué parte del cuerpo olemos?",
+      "options": [
+        "Nariz",
+        "Mano",
+        "Oreja",
+        "Ojo"
+      ],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0055",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué animal tiene rayas blancas y negras?",
+      "options": [
+        "Elefante",
+        "Jirafa",
+        "Cebra",
+        "León"
+      ],
+      "correctIndex": 2,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0056",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál es el animal más grande del mundo?",
+      "options": [
+        "Hipopótamo",
+        "Ballena azul",
+        "Tiburón blanco",
+        "Elefante"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0057",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál de estos animales es un mamífero?",
+      "options": [
+        "Salmón",
+        "Tiburón",
+        "Pulpo",
+        "Delfín"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0058",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿En qué se transforma una oruga?",
+      "options": [
+        "Mariposa",
+        "Escarabajo",
+        "Mosquito",
+        "Libélula"
+      ],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0059",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál es el planeta más grande del sistema solar?",
+      "options": [
+        "Urano",
+        "Júpiter",
+        "Tierra",
+        "Saturno"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0060",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántas patas tiene un insecto?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0061",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántas horas tiene un día?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0062",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántos días tiene un año bisiesto?",
+      "options": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0063",
+      "ageBands": [
+        "kid_6_9",
+        "kid_10_13"
+      ],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué planeta es famoso por sus anillos?",
+      "options": [
+        "Marte",
+        "Mercurio",
+        "Venus",
+        "Saturno"
+      ],
+      "correctIndex": 3,
+      "difficulty": 2
     }
   ]
 }
