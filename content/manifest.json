@@ -47,7 +47,7 @@
     { "mode": "who_would",        "language": "pt", "file": "who_would.pt.json",        "revision": 3 },
     { "mode": "would_you_rather", "language": "pt", "file": "would_you_rather.pt.json", "revision": 3 },
     { "mode": "charades",         "language": "pt", "file": "charades.pt.json",         "revision": 4 },
-    { "mode": "quiz",             "language": "pt", "file": "quiz.pt.json",             "revision": 3 },
+    { "mode": "quiz",             "language": "pt", "file": "quiz.pt.json",             "revision": 4 },
     { "mode": "truth_or_dare",    "language": "pt", "file": "truth_or_dare.pt.json",    "revision": 3 },
     { "mode": "word_bomb",        "language": "pt", "file": "word_bomb.pt.json",        "revision": 3 }
   ]

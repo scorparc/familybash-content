@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "pt",
-  "revision": 3,
+  "revision": 4,
   "title": "Duelo de perguntas – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -167,7 +167,7 @@
       ],
       "filter": "clean",
       "tier": "free",
-      "question": "Qual é a capital do Alentejo?",
+      "question": "Que cidade alentejana é famosa pelo seu Templo Romano?",
       "options": [
         "Beja",
         "Portalegre",
