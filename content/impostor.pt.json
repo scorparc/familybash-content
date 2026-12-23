@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "pt",
-  "revision": 4,
+  "revision": 5,
   "title": "Impostor – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -658,7 +658,7 @@
       "tier": "free",
       "category": "Profissões",
       "word": "Bombeiro",
-      "emoji": "🚒"
+      "emoji": "👨‍🚒"
     },
     {
       "id": "imp_pt_0055",
@@ -667,7 +667,7 @@
       "tier": "free",
       "category": "Profissões",
       "word": "Padeiro",
-      "emoji": "🥖"
+      "emoji": "👨‍🍳"
     },
     {
       "id": "imp_pt_0056",

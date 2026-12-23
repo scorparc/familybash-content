@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "de",
-  "revision": 5,
+  "revision": 6,
   "title": "Impostor – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -402,7 +402,7 @@
       "tier": "free",
       "category": "Berufe",
       "word": "Feuerwehrmann",
-      "emoji": "🚒"
+      "emoji": "👨‍🚒"
     },
     {
       "id": "imp_de_0055",
@@ -411,7 +411,7 @@
       "tier": "free",
       "category": "Berufe",
       "word": "Bäcker",
-      "emoji": "🥖"
+      "emoji": "👨‍🍳"
     },
     {
       "id": "imp_de_0056",

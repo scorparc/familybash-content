@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "it",
-  "revision": 4,
+  "revision": 5,
   "title": "Impostore – Italia",
   "minAppVersion": "1.1.0",
   "items": [
@@ -658,7 +658,7 @@
       "tier": "free",
       "category": "Mestieri",
       "word": "Pompiere",
-      "emoji": "🚒"
+      "emoji": "👨‍🚒"
     },
     {
       "id": "imp_it_0055",
@@ -667,7 +667,7 @@
       "tier": "free",
       "category": "Mestieri",
       "word": "Panettiere",
-      "emoji": "🥖"
+      "emoji": "👨‍🍳"
     },
     {
       "id": "imp_it_0056",

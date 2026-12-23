@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "fr",
-  "revision": 5,
+  "revision": 6,
   "title": "Imposteur – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -658,7 +658,7 @@
       "tier": "free",
       "category": "Métiers",
       "word": "Pompier",
-      "emoji": "🚒"
+      "emoji": "👨‍🚒"
     },
     {
       "id": "imp_fr_0055",
@@ -667,7 +667,7 @@
       "tier": "free",
       "category": "Métiers",
       "word": "Boulanger",
-      "emoji": "🥖"
+      "emoji": "👨‍🍳"
     },
     {
       "id": "imp_fr_0056",

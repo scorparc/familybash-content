@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "en",
-  "revision": 6,
+  "revision": 7,
   "title": "Impostor – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -411,7 +411,7 @@
       "tier": "free",
       "category": "Jobs",
       "word": "Firefighter",
-      "emoji": "🚒"
+      "emoji": "👨‍🚒"
     },
     {
       "id": "imp_en_0056",
@@ -420,7 +420,7 @@
       "tier": "free",
       "category": "Jobs",
       "word": "Baker",
-      "emoji": "🥖"
+      "emoji": "👨‍🍳"
     },
     {
       "id": "imp_en_0057",
