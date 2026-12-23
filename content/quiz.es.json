@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "es",
-  "revision": 3,
+  "revision": 4,
   "title": "Duelo de preguntas – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -1118,6 +1118,186 @@
         "Saturno"
       ],
       "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0064",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál es la capital de Canadá?",
+      "options": ["Toronto", "Ottawa", "Vancouver", "Montreal"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0065",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué planeta es el más caliente del sistema solar?",
+      "options": ["Venus", "Mercurio", "Marte", "Júpiter"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0066",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántos huesos tiene aproximadamente una persona adulta?",
+      "options": ["106", "206", "306", "406"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0067",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántas casillas tiene un tablero de ajedrez?",
+      "options": ["48", "64", "81", "100"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0068",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuántas cuerdas tiene normalmente un violín?",
+      "options": ["3", "4", "6", "8"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0069",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál es la fosa oceánica más profunda de la Tierra?",
+      "options": ["Fosa de las Marianas", "Fosa de Tonga", "Fosa de Japón", "Fosa de Puerto Rico"],
+      "correctIndex": 0,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_es_0070",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Quién pintó «La noche estrellada» (1889)?",
+      "options": ["Claude Monet", "Rembrandt", "Paul Cézanne", "Vincent van Gogh"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0071",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿En qué año se hundió el Titanic?",
+      "options": ["1902", "1912", "1922", "1932"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0072",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Quién compartió el Premio Nobel por el descubrimiento de la penicilina?",
+      "options": ["Isaac Newton", "Alexander Fleming", "Charles Darwin", "Galileo Galilei"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0073",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué autor creó a Sherlock Holmes?",
+      "options": ["Arthur Conan Doyle", "Charles Dickens", "Oscar Wilde", "Mark Twain"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0074",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Quién escribió «Romeo y Julieta»?",
+      "options": ["Victor Hugo", "Charles Dickens", "Molière", "William Shakespeare"],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0075",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Quién compuso «Las cuatro estaciones» (publicadas en 1725)?",
+      "options": ["Wolfgang Amadeus Mozart", "Frédéric Chopin", "Antonio Vivaldi", "Giuseppe Verdi"],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0076",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿En qué país está la ciudadela inca de Machu Picchu?",
+      "options": ["México", "Perú", "Chile", "Brasil"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0077",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Cuál es el país más grande de Sudamérica?",
+      "options": ["Brasil", "Argentina", "Colombia", "Chile"],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_es_0078",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Frente a la costa de qué país está la Gran Barrera de Coral?",
+      "options": ["Sudáfrica", "India", "Japón", "Australia"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0079",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Quién ganó el Premio Nobel de Física y el de Química?",
+      "options": ["Albert Einstein", "Lise Meitner", "Marie Curie", "Max Planck"],
+      "correctIndex": 2,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_es_0080",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Quién pintó el «Guernica» (1937)?",
+      "options": ["Salvador Dalí", "Pablo Picasso", "Joan Miró", "Henri Matisse"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_es_0081",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "¿Qué escritora creó al detective Hércules Poirot?",
+      "options": ["Agatha Christie", "Jane Austen", "Virginia Woolf", "Astrid Lindgren"],
+      "correctIndex": 0,
       "difficulty": 2
     }
   ]

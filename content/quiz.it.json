@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "it",
-  "revision": 3,
+  "revision": 4,
   "title": "Sfida a quiz – Italia",
   "minAppVersion": "1.1.0",
   "items": [
@@ -1118,6 +1118,186 @@
         "Saturno"
       ],
       "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0064",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual è la capitale del Canada?",
+      "options": ["Toronto", "Ottawa", "Vancouver", "Montréal"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0065",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual è il pianeta più caldo del sistema solare?",
+      "options": ["Venere", "Mercurio", "Marte", "Giove"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0066",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quante ossa ha circa una persona adulta?",
+      "options": ["106", "206", "306", "406"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0067",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quante caselle ha una scacchiera?",
+      "options": ["48", "64", "81", "100"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0068",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quante corde ha di solito un violino?",
+      "options": ["3", "4", "6", "8"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0069",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual è la fossa oceanica più profonda della Terra?",
+      "options": ["Fossa delle Marianne", "Fossa di Tonga", "Fossa del Giappone", "Fossa di Porto Rico"],
+      "correctIndex": 0,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_it_0070",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Chi dipinse «Notte stellata» (1889)?",
+      "options": ["Claude Monet", "Rembrandt", "Paul Cézanne", "Vincent van Gogh"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0071",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "In che anno affondò il Titanic?",
+      "options": ["1902", "1912", "1922", "1932"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0072",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Chi condivise il premio Nobel per la scoperta della penicillina?",
+      "options": ["Isaac Newton", "Alexander Fleming", "Charles Darwin", "Galileo Galilei"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0073",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale autore creò Sherlock Holmes?",
+      "options": ["Arthur Conan Doyle", "Charles Dickens", "Oscar Wilde", "Mark Twain"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0074",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Chi scrisse «Romeo e Giulietta»?",
+      "options": ["Victor Hugo", "Charles Dickens", "Molière", "William Shakespeare"],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0075",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Chi compose «Le quattro stagioni» (pubblicate nel 1725)?",
+      "options": ["Wolfgang Amadeus Mozart", "Frédéric Chopin", "Antonio Vivaldi", "Giuseppe Verdi"],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0076",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "In quale Paese si trova la città inca di Machu Picchu?",
+      "options": ["Messico", "Perù", "Cile", "Brasile"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0077",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual è il Paese più grande del Sudamerica?",
+      "options": ["Brasile", "Argentina", "Colombia", "Cile"],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_it_0078",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Al largo di quale Paese si trova la Grande barriera corallina?",
+      "options": ["Sudafrica", "India", "Giappone", "Australia"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0079",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Chi vinse il premio Nobel sia per la fisica sia per la chimica?",
+      "options": ["Albert Einstein", "Lise Meitner", "Marie Curie", "Max Planck"],
+      "correctIndex": 2,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_it_0080",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Chi dipinse «Guernica» (1937)?",
+      "options": ["Salvador Dalí", "Pablo Picasso", "Joan Miró", "Henri Matisse"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_it_0081",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quale scrittrice inventò l'investigatore Hercule Poirot?",
+      "options": ["Agatha Christie", "Jane Austen", "Virginia Woolf", "Astrid Lindgren"],
+      "correctIndex": 0,
       "difficulty": 2
     }
   ]

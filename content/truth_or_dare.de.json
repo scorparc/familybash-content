@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "de",
-  "revision": 6,
+  "revision": 7,
   "title": "Wahrheit oder Pflicht – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -360,6 +360,102 @@
       "tags": ["winter"],
       "kind": "dare",
       "text": "Sag jeder Person am Tisch einen guten Wunsch fürs neue Jahr."
+    },
+    {
+      "id": "tod_de_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Was würdest du tun, wenn du einen Tag lang unsichtbar wärst?"
+    },
+    {
+      "id": "tod_de_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Wovor hattest du früher Angst und heute nicht mehr?"
+    },
+    {
+      "id": "tod_de_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Welche drei Dinge würdest du auf eine einsame Insel mitnehmen?"
+    },
+    {
+      "id": "tod_de_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Was kann die Person links neben dir besonders gut?"
+    },
+    {
+      "id": "tod_de_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Welches Essen magst du überhaupt nicht?"
+    },
+    {
+      "id": "tod_de_0059",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Welche Regel würdest du für alle zu Hause einführen?"
+    },
+    {
+      "id": "tod_de_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Balanciere einen Löffel fünf Sekunden auf dem Finger."
+    },
+    {
+      "id": "tod_de_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Zeichne mit geschlossenen Augen ein Haus. Die anderen bewerten es freundlich."
+    },
+    {
+      "id": "tod_de_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Spiel ohne Worte vor, was du heute gegessen hast."
+    },
+    {
+      "id": "tod_de_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Sag deinen Namen rückwärts."
+    },
+    {
+      "id": "tod_de_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Kommentiere zehn Sekunden lang wie im Sportfernsehen, was am Tisch passiert."
+    },
+    {
+      "id": "tod_de_0065",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Verkaufe der Runde einen Gegenstand vom Tisch wie in der Werbung."
     }
   ]
 }

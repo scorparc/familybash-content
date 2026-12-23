@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "pt",
-  "revision": 4,
+  "revision": 5,
   "title": "Duelo de perguntas – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -1118,6 +1118,186 @@
         "Saturno"
       ],
       "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0064",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é a capital do Canadá?",
+      "options": ["Toronto", "Otava", "Vancouver", "Montreal"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0065",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é o planeta mais quente do sistema solar?",
+      "options": ["Vénus", "Mercúrio", "Marte", "Júpiter"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0066",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantos ossos tem, aproximadamente, uma pessoa adulta?",
+      "options": ["106", "206", "306", "406"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0067",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantas casas tem um tabuleiro de xadrez?",
+      "options": ["48", "64", "81", "100"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0068",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quantas cordas tem normalmente um violino?",
+      "options": ["3", "4", "6", "8"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0069",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é a fossa oceânica mais profunda da Terra?",
+      "options": ["Fossa das Marianas", "Fossa de Tonga", "Fossa do Japão", "Fossa de Porto Rico"],
+      "correctIndex": 0,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_pt_0070",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quem pintou «A Noite Estrelada» (1889)?",
+      "options": ["Claude Monet", "Rembrandt", "Paul Cézanne", "Vincent van Gogh"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0071",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Em que ano se afundou o Titanic?",
+      "options": ["1902", "1912", "1922", "1932"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0072",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quem partilhou o Prémio Nobel pela descoberta da penicilina?",
+      "options": ["Isaac Newton", "Alexander Fleming", "Charles Darwin", "Galileo Galilei"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0073",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Que autor criou Sherlock Holmes?",
+      "options": ["Arthur Conan Doyle", "Charles Dickens", "Oscar Wilde", "Mark Twain"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0074",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quem escreveu «Romeu e Julieta»?",
+      "options": ["Victor Hugo", "Charles Dickens", "Molière", "William Shakespeare"],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0075",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quem compôs «As Quatro Estações» (publicadas em 1725)?",
+      "options": ["Wolfgang Amadeus Mozart", "Frédéric Chopin", "Antonio Vivaldi", "Giuseppe Verdi"],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0076",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Em que país fica a cidade inca de Machu Picchu?",
+      "options": ["México", "Peru", "Chile", "Brasil"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0077",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Qual é o maior país da América do Sul?",
+      "options": ["Brasil", "Argentina", "Colômbia", "Chile"],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_pt_0078",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Ao largo de que país fica a Grande Barreira de Coral?",
+      "options": ["África do Sul", "Índia", "Japão", "Austrália"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0079",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quem recebeu o Prémio Nobel da Física e o da Química?",
+      "options": ["Albert Einstein", "Lise Meitner", "Marie Curie", "Max Planck"],
+      "correctIndex": 2,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_pt_0080",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Quem pintou «Guernica» (1937)?",
+      "options": ["Salvador Dalí", "Pablo Picasso", "Joan Miró", "Henri Matisse"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_pt_0081",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Que escritora criou o detetive Hercule Poirot?",
+      "options": ["Agatha Christie", "Jane Austen", "Virginia Woolf", "Astrid Lindgren"],
+      "correctIndex": 0,
       "difficulty": 2
     }
   ]

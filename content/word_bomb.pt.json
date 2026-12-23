@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "pt",
-  "revision": 3,
+  "revision": 4,
   "title": "Bomba de palavras – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -482,6 +482,110 @@
       "tags": ["winter"],
       "category": "Coisas para um serão aconchegante",
       "examples": "manta, chá, jogo de tabuleiro"
+    },
+    {
+      "id": "wb_pt_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas redondas",
+      "examples": "bola, moeda, prato"
+    },
+    {
+      "id": "wb_pt_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas frias",
+      "examples": "gelo, neve, congelador"
+    },
+    {
+      "id": "wb_pt_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Sabores de gelado",
+      "examples": "baunilha, chocolate, morango"
+    },
+    {
+      "id": "wb_pt_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas de madeira",
+      "examples": "mesa, lápis, porta"
+    },
+    {
+      "id": "wb_pt_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas macias",
+      "examples": "almofada, algodão, peluche"
+    },
+    {
+      "id": "wb_pt_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "No supermercado",
+      "examples": "pão, carrinho, caixa"
+    },
+    {
+      "id": "wb_pt_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Personagens de contos",
+      "examples": "princesa, bruxa, anão"
+    },
+    {
+      "id": "wb_pt_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas que fazem barulho",
+      "examples": "tambor, aspirador, sirene"
+    },
+    {
+      "id": "wb_pt_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas verdes",
+      "examples": "relva, pepino, sapo"
+    },
+    {
+      "id": "wb_pt_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Numa festa de anos",
+      "examples": "bolo, balão, presente"
+    },
+    {
+      "id": "wb_pt_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Passatempos",
+      "examples": "ler, dançar, pescar"
+    },
+    {
+      "id": "wb_pt_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Disciplinas da escola",
+      "examples": "matemática, música, história"
+    },
+    {
+      "id": "wb_pt_0051",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Coisas com ficha elétrica",
+      "examples": "candeeiro, torradeira, televisão"
     }
   ]
 }

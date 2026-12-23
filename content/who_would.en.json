@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "en",
-  "revision": 4,
+  "revision": 5,
   "title": "Who's more likely – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -214,6 +214,90 @@
       "tier": "free",
       "tags": ["winter"],
       "text": "Who is most likely to leave their gloves somewhere?"
+    },
+    {
+      "id": "who_en_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to chat with an animal as if it could answer?"
+    },
+    {
+      "id": "who_en_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to walk to the mailbox in pajamas?"
+    },
+    {
+      "id": "who_en_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to share the last slice of cake?"
+    },
+    {
+      "id": "who_en_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to laugh before finishing their own joke?"
+    },
+    {
+      "id": "who_en_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to spend a night in a tent in the backyard?"
+    },
+    {
+      "id": "who_en_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to join an astronaut on a trip to space?"
+    },
+    {
+      "id": "who_en_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to taste a new dish with their eyes closed?"
+    },
+    {
+      "id": "who_en_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to never give up on a riddle?"
+    },
+    {
+      "id": "who_en_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to solve the mystery before the detective does?"
+    },
+    {
+      "id": "who_en_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to bring a wooden spoon to a desert island?"
+    },
+    {
+      "id": "who_en_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to write a message and forget to send it?"
+    },
+    {
+      "id": "who_en_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Who's most likely to come home from shopping without the one thing they needed?"
     }
   ]
 }

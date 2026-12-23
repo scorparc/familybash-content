@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "en",
-  "revision": 5,
+  "revision": 6,
   "title": "Charades – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -250,6 +250,150 @@
       "emoji": "🚗",
       "difficulty": 3,
       "term": "Scrape ice off a windscreen"
+    },
+    {
+      "id": "cha_en_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Kangaroo",
+      "emoji": "🦘",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Robot",
+      "emoji": "🤖",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Snake",
+      "emoji": "🐍",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Washing your hands",
+      "emoji": "🧼",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Jumping rope",
+      "emoji": "🪢",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Riding a horse",
+      "emoji": "🏇",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Driving a bus",
+      "emoji": "🚌",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Blowing out birthday candles",
+      "emoji": "🎂",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Sneezing",
+      "emoji": "🤧",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_en_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Carrying a heavy suitcase",
+      "emoji": "🧳",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_en_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Walking a tightrope",
+      "emoji": "🎪",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_en_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Being stuck in an elevator",
+      "emoji": "🛗",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_en_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Watching a scary movie",
+      "emoji": "😱",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_en_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Searching for a phone signal",
+      "emoji": "📶",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_en_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Squeezing into a tight parking spot",
+      "emoji": "🚗",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_en_0053",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Changing a diaper",
+      "emoji": "👶",
+      "difficulty": 3
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "fr",
-  "revision": 3,
+  "revision": 4,
   "title": "Bombe à mots – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -482,6 +482,110 @@
       "tags": ["winter"],
       "category": "Pour une soirée douillette",
       "examples": "plaid, thé, jeu de société"
+    },
+    {
+      "id": "wb_fr_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses rondes",
+      "examples": "balle, pièce, assiette"
+    },
+    {
+      "id": "wb_fr_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses froides",
+      "examples": "glaçon, neige, congélateur"
+    },
+    {
+      "id": "wb_fr_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parfums de glace",
+      "examples": "vanille, chocolat, fraise"
+    },
+    {
+      "id": "wb_fr_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses en bois",
+      "examples": "table, crayon, cabane"
+    },
+    {
+      "id": "wb_fr_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses douces",
+      "examples": "oreiller, coton, peluche"
+    },
+    {
+      "id": "wb_fr_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Au supermarché",
+      "examples": "pain, chariot, caisse"
+    },
+    {
+      "id": "wb_fr_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Personnages de conte",
+      "examples": "princesse, sorcière, nain"
+    },
+    {
+      "id": "wb_fr_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses qui font du bruit",
+      "examples": "tambour, aspirateur, sirène"
+    },
+    {
+      "id": "wb_fr_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses vertes",
+      "examples": "herbe, concombre, grenouille"
+    },
+    {
+      "id": "wb_fr_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "À une fête d'anniversaire",
+      "examples": "gâteau, ballon, cadeau"
+    },
+    {
+      "id": "wb_fr_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Loisirs",
+      "examples": "lecture, danse, pêche"
+    },
+    {
+      "id": "wb_fr_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Matières scolaires",
+      "examples": "maths, musique, histoire"
+    },
+    {
+      "id": "wb_fr_0051",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Choses qui se branchent",
+      "examples": "lampe, grille-pain, télévision"
     }
   ]
 }

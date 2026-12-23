@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "en",
-  "revision": 4,
+  "revision": 5,
   "title": "Word Bomb – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -233,6 +233,110 @@
       "tags": ["winter"],
       "category": "Things for a cosy evening",
       "examples": "blanket, tea, board game"
+    },
+    {
+      "id": "wb_en_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Round things",
+      "examples": "ball, coin, plate"
+    },
+    {
+      "id": "wb_en_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cold things",
+      "examples": "ice cube, snow, freezer"
+    },
+    {
+      "id": "wb_en_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Ice cream flavors",
+      "examples": "vanilla, chocolate, strawberry"
+    },
+    {
+      "id": "wb_en_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Things made of wood",
+      "examples": "table, pencil, treehouse"
+    },
+    {
+      "id": "wb_en_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Soft things",
+      "examples": "pillow, cotton ball, teddy bear"
+    },
+    {
+      "id": "wb_en_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Things in a supermarket",
+      "examples": "bread, shopping cart, checkout"
+    },
+    {
+      "id": "wb_en_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fairy-tale characters",
+      "examples": "princess, witch, dwarf"
+    },
+    {
+      "id": "wb_en_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Noisy things",
+      "examples": "drum, vacuum cleaner, siren"
+    },
+    {
+      "id": "wb_en_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Green things",
+      "examples": "grass, cucumber, frog"
+    },
+    {
+      "id": "wb_en_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "At a birthday party",
+      "examples": "cake, balloon, present"
+    },
+    {
+      "id": "wb_en_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Hobbies",
+      "examples": "reading, dancing, fishing"
+    },
+    {
+      "id": "wb_en_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "School subjects",
+      "examples": "math, art, science"
+    },
+    {
+      "id": "wb_en_0051",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Things with a plug",
+      "examples": "lamp, toaster, television"
     }
   ]
 }

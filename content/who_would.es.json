@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "es",
-  "revision": 3,
+  "revision": 4,
   "title": "¿Quién es más probable? – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -465,6 +465,90 @@
       "tier": "free",
       "tags": ["winter"],
       "text": "¿Quién se olvidaría los guantes en cualquier sitio?"
+    },
+    {
+      "id": "who_es_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién hablaría con un animal como si fuera a contestar?"
+    },
+    {
+      "id": "who_es_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién saldría a tirar la basura en pijama?"
+    },
+    {
+      "id": "who_es_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién compartiría el último trozo de tarta?"
+    },
+    {
+      "id": "who_es_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién se reiría antes de terminar su propio chiste?"
+    },
+    {
+      "id": "who_es_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién dormiría una noche en una tienda de campaña?"
+    },
+    {
+      "id": "who_es_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién viajaría al espacio con un astronauta?"
+    },
+    {
+      "id": "who_es_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién probaría un plato nuevo con los ojos cerrados?"
+    },
+    {
+      "id": "who_es_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién no se rendiría nunca con una adivinanza?"
+    },
+    {
+      "id": "who_es_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién resolvería el misterio antes que el detective?"
+    },
+    {
+      "id": "who_es_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién se llevaría una cuchara de madera a una isla desierta?"
+    },
+    {
+      "id": "who_es_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién escribiría un mensaje y se olvidaría de enviarlo?"
+    },
+    {
+      "id": "who_es_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "¿Quién volvería de la compra sin lo más importante?"
     }
   ]
 }

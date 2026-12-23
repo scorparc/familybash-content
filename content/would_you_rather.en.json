@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "en",
-  "revision": 5,
+  "revision": 6,
   "title": "Would you rather – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -233,6 +233,102 @@
       "tags": ["winter"],
       "optionA": "give home-made presents",
       "optionB": "give shared day trips as presents"
+    },
+    {
+      "id": "wyr_en_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "be as small as a mouse for a day",
+      "optionB": "be as tall as a house for a day"
+    },
+    {
+      "id": "wyr_en_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "have a slide instead of stairs",
+      "optionB": "have a trampoline instead of a bed"
+    },
+    {
+      "id": "wyr_en_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "be a pirate at sea",
+      "optionB": "be a knight in a castle"
+    },
+    {
+      "id": "wyr_en_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "only be able to whisper",
+      "optionB": "only be able to sing"
+    },
+    {
+      "id": "wyr_en_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "walk backwards for a day",
+      "optionB": "hop on one leg for a day"
+    },
+    {
+      "id": "wyr_en_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "eat soup with a fork",
+      "optionB": "eat spaghetti with a spoon"
+    },
+    {
+      "id": "wyr_en_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "give an elephant a bath",
+      "optionB": "comb a lion's mane"
+    },
+    {
+      "id": "wyr_en_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "spend a night in a museum",
+      "optionB": "spend a night in a toy store"
+    },
+    {
+      "id": "wyr_en_0047",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "see every movie before anyone else",
+      "optionB": "hear every song before anyone else"
+    },
+    {
+      "id": "wyr_en_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "go a year without sweets",
+      "optionB": "go a year without music"
+    },
+    {
+      "id": "wyr_en_0049",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "never have to iron again",
+      "optionB": "never have to wash dishes again"
+    },
+    {
+      "id": "wyr_en_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "travel the world in a camper van",
+      "optionB": "travel the world by train"
     }
   ]
 }

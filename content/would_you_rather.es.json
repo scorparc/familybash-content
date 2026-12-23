@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "es",
-  "revision": 3,
+  "revision": 4,
   "title": "¿Qué prefieres? – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -490,6 +490,102 @@
       "tags": ["winter"],
       "optionA": "regalar cosas hechas a mano",
       "optionB": "regalar excursiones juntos"
+    },
+    {
+      "id": "wyr_es_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "ser pequeño como un ratón un día",
+      "optionB": "ser alto como una casa un día"
+    },
+    {
+      "id": "wyr_es_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "tener un tobogán en vez de escaleras",
+      "optionB": "tener una cama elástica en vez de cama"
+    },
+    {
+      "id": "wyr_es_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "ser pirata en alta mar",
+      "optionB": "ser caballero en un castillo"
+    },
+    {
+      "id": "wyr_es_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "poder hablar solo susurrando",
+      "optionB": "poder hablar solo cantando"
+    },
+    {
+      "id": "wyr_es_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "caminar hacia atrás un día entero",
+      "optionB": "saltar a la pata coja un día entero"
+    },
+    {
+      "id": "wyr_es_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "comer sopa con tenedor",
+      "optionB": "comer espaguetis con cuchara"
+    },
+    {
+      "id": "wyr_es_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "bañar a un elefante",
+      "optionB": "peinar la melena de un león"
+    },
+    {
+      "id": "wyr_es_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "pasar una noche en un museo",
+      "optionB": "pasar una noche en una juguetería"
+    },
+    {
+      "id": "wyr_es_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "ver todas las películas antes que nadie",
+      "optionB": "oír todas las canciones antes que nadie"
+    },
+    {
+      "id": "wyr_es_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "vivir un año sin dulces",
+      "optionB": "vivir un año sin música"
+    },
+    {
+      "id": "wyr_es_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "no tener que planchar nunca más",
+      "optionB": "no tener que fregar nunca más"
+    },
+    {
+      "id": "wyr_es_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "dar la vuelta al mundo en autocaravana",
+      "optionB": "dar la vuelta al mundo en tren"
     }
   ]
 }

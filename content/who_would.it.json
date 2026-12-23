@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "it",
-  "revision": 3,
+  "revision": 4,
   "title": "Chi è più probabile? – Italia",
   "minAppVersion": "1.1.0",
   "items": [
@@ -465,6 +465,90 @@
       "tier": "free",
       "tags": ["winter"],
       "text": "Chi dimenticherebbe i guanti da qualche parte?"
+    },
+    {
+      "id": "who_it_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi parlerebbe con un animale come se potesse rispondere?"
+    },
+    {
+      "id": "who_it_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi andrebbe a prendere la posta in pigiama?"
+    },
+    {
+      "id": "who_it_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi dividerebbe l'ultima fetta di torta?"
+    },
+    {
+      "id": "who_it_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi riderebbe prima di finire la propria barzelletta?"
+    },
+    {
+      "id": "who_it_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi dormirebbe una notte in tenda in giardino?"
+    },
+    {
+      "id": "who_it_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi partirebbe per lo spazio con un astronauta?"
+    },
+    {
+      "id": "who_it_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi assaggerebbe un piatto nuovo a occhi chiusi?"
+    },
+    {
+      "id": "who_it_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi non si arrenderebbe mai davanti a un indovinello?"
+    },
+    {
+      "id": "who_it_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi risolverebbe il mistero prima del detective?"
+    },
+    {
+      "id": "who_it_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi porterebbe un cucchiaio di legno su un'isola deserta?"
+    },
+    {
+      "id": "who_it_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi scriverebbe un messaggio e si dimenticherebbe di inviarlo?"
+    },
+    {
+      "id": "who_it_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Chi tornerebbe dalla spesa senza la cosa più importante?"
     }
   ]
 }

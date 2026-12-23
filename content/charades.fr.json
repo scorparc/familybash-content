@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "fr",
-  "revision": 4,
+  "revision": 5,
   "title": "Mimes – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -495,6 +495,150 @@
       "emoji": "🚗",
       "difficulty": 3,
       "term": "Gratter le givre du pare-brise"
+    },
+    {
+      "id": "cha_fr_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Kangourou",
+      "emoji": "🦘",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Robot",
+      "emoji": "🤖",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Serpent",
+      "emoji": "🐍",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Se laver les mains",
+      "emoji": "🧼",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Sauter à la corde",
+      "emoji": "🪢",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Monter à cheval",
+      "emoji": "🏇",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Conduire un bus",
+      "emoji": "🚌",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Souffler les bougies",
+      "emoji": "🎂",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Éternuer",
+      "emoji": "🤧",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_fr_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Porter une valise lourde",
+      "emoji": "🧳",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_fr_0047",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Marcher sur un fil de funambule",
+      "emoji": "🎪",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_fr_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Être coincé dans un ascenseur",
+      "emoji": "🛗",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_fr_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Regarder un film qui fait peur",
+      "emoji": "😱",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_fr_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Chercher du réseau",
+      "emoji": "📶",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_fr_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Se garer dans une place étroite",
+      "emoji": "🚗",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_fr_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Changer une couche",
+      "emoji": "👶",
+      "difficulty": 3
     }
   ]
 }

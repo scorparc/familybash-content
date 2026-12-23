@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "fr",
-  "revision": 4,
+  "revision": 5,
   "title": "Qui serait le plus susceptible ? – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -465,6 +465,90 @@
       "tier": "free",
       "tags": ["winter"],
       "text": "Qui oublierait ses gants quelque part ?"
+    },
+    {
+      "id": "who_fr_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui parlerait à un animal comme s'il allait répondre ?"
+    },
+    {
+      "id": "who_fr_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui irait chercher le courrier en pyjama ?"
+    },
+    {
+      "id": "who_fr_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui partagerait la dernière part de gâteau ?"
+    },
+    {
+      "id": "who_fr_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui rirait avant la fin de sa propre blague ?"
+    },
+    {
+      "id": "who_fr_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui dormirait une nuit sous la tente dans le jardin ?"
+    },
+    {
+      "id": "who_fr_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui partirait dans l'espace avec un astronaute ?"
+    },
+    {
+      "id": "who_fr_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui goûterait un nouveau plat les yeux fermés ?"
+    },
+    {
+      "id": "who_fr_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui n'abandonnerait jamais devant une devinette ?"
+    },
+    {
+      "id": "who_fr_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui résoudrait l'énigme avant le détective ?"
+    },
+    {
+      "id": "who_fr_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui emporterait une cuillère en bois sur une île déserte ?"
+    },
+    {
+      "id": "who_fr_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui écrirait un message et oublierait de l'envoyer ?"
+    },
+    {
+      "id": "who_fr_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Qui rentrerait des courses en oubliant l'essentiel ?"
     }
   ]
 }

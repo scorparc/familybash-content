@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "de",
-  "revision": 4,
+  "revision": 5,
   "title": "Wortbombe – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -233,6 +233,110 @@
       "tags": ["winter"],
       "category": "Dinge für einen gemütlichen Abend",
       "examples": "Decke, Tee, Brettspiel"
+    },
+    {
+      "id": "wb_de_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dinge, die rund sind",
+      "examples": "Ball, Münze, Teller"
+    },
+    {
+      "id": "wb_de_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dinge, die kalt sind",
+      "examples": "Eiswürfel, Schnee, Gefrierfach"
+    },
+    {
+      "id": "wb_de_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Eissorten",
+      "examples": "Vanille, Schokolade, Erdbeere"
+    },
+    {
+      "id": "wb_de_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dinge aus Holz",
+      "examples": "Tisch, Bleistift, Baumhaus"
+    },
+    {
+      "id": "wb_de_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Weiche Dinge",
+      "examples": "Kissen, Watte, Kuscheltier"
+    },
+    {
+      "id": "wb_de_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dinge im Supermarkt",
+      "examples": "Brot, Einkaufswagen, Kasse"
+    },
+    {
+      "id": "wb_de_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Märchenfiguren",
+      "examples": "Prinzessin, Hexe, Zwerg"
+    },
+    {
+      "id": "wb_de_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dinge, die Lärm machen",
+      "examples": "Trommel, Staubsauger, Sirene"
+    },
+    {
+      "id": "wb_de_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Grüne Dinge",
+      "examples": "Gras, Gurke, Frosch"
+    },
+    {
+      "id": "wb_de_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Beim Kindergeburtstag",
+      "examples": "Kuchen, Luftballon, Geschenk"
+    },
+    {
+      "id": "wb_de_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Hobbys",
+      "examples": "Lesen, Tanzen, Angeln"
+    },
+    {
+      "id": "wb_de_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Schulfächer",
+      "examples": "Mathe, Sport, Kunst"
+    },
+    {
+      "id": "wb_de_0051",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Dinge mit Stecker",
+      "examples": "Lampe, Toaster, Fernseher"
     }
   ]
 }

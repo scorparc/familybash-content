@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "quiz",
   "language": "de",
-  "revision": 6,
+  "revision": 7,
   "title": "Quiz – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -523,6 +523,186 @@
       "tier": "free",
       "question": "Welcher Planet ist für seine auffälligen Ringe bekannt?",
       "options": ["Saturn", "Merkur", "Mars", "Venus"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0064",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wie heißt die Hauptstadt von Kanada?",
+      "options": ["Toronto", "Ottawa", "Vancouver", "Montréal"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0065",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Welcher Planet ist der heißeste im Sonnensystem?",
+      "options": ["Venus", "Merkur", "Mars", "Jupiter"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0066",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+      "options": ["106", "206", "306", "406"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0067",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wie viele Felder hat ein Schachbrett?",
+      "options": ["48", "64", "81", "100"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_de_0068",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wie viele Saiten hat eine Geige normalerweise?",
+      "options": ["3", "4", "6", "8"],
+      "correctIndex": 1,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_de_0069",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wie heißt der tiefste Meeresgraben der Erde?",
+      "options": ["Marianengraben", "Tongagraben", "Japangraben", "Puerto-Rico-Graben"],
+      "correctIndex": 0,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_de_0070",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wer malte „Sternennacht“ (1889)?",
+      "options": ["Claude Monet", "Rembrandt", "Paul Cézanne", "Vincent van Gogh"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0071",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "In welchem Jahr sank die Titanic?",
+      "options": ["1902", "1912", "1922", "1932"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0072",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wer erhielt den Nobelpreis mit für die Entdeckung des Penicillins?",
+      "options": ["Isaac Newton", "Alexander Fleming", "Charles Darwin", "Galileo Galilei"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0073",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Welcher Autor erfand Sherlock Holmes?",
+      "options": ["Arthur Conan Doyle", "Charles Dickens", "Oscar Wilde", "Mark Twain"],
+      "correctIndex": 0,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0074",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wer schrieb „Romeo und Julia“?",
+      "options": ["Victor Hugo", "Charles Dickens", "Molière", "William Shakespeare"],
+      "correctIndex": 3,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_de_0075",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wer komponierte „Die vier Jahreszeiten“ (veröffentlicht 1725)?",
+      "options": ["Wolfgang Amadeus Mozart", "Frédéric Chopin", "Antonio Vivaldi", "Giuseppe Verdi"],
+      "correctIndex": 2,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0076",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "In welchem Land liegt die Inka-Stadt Machu Picchu?",
+      "options": ["Mexiko", "Peru", "Chile", "Brasilien"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0077",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Welches Land ist das größte in Südamerika?",
+      "options": ["Brasilien", "Argentinien", "Kolumbien", "Chile"],
+      "correctIndex": 0,
+      "difficulty": 1
+    },
+    {
+      "id": "qz_de_0078",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Vor der Küste welches Landes liegt das Great Barrier Reef?",
+      "options": ["Südafrika", "Indien", "Japan", "Australien"],
+      "correctIndex": 3,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0079",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wer erhielt Nobelpreise in Physik und in Chemie?",
+      "options": ["Albert Einstein", "Lise Meitner", "Marie Curie", "Max Planck"],
+      "correctIndex": 2,
+      "difficulty": 3
+    },
+    {
+      "id": "qz_de_0080",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Wer malte „Guernica“ (1937)?",
+      "options": ["Salvador Dalí", "Pablo Picasso", "Joan Miró", "Henri Matisse"],
+      "correctIndex": 1,
+      "difficulty": 2
+    },
+    {
+      "id": "qz_de_0081",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "question": "Welche Schriftstellerin erfand den Detektiv Hercule Poirot?",
+      "options": ["Agatha Christie", "Jane Austen", "Virginia Woolf", "Astrid Lindgren"],
       "correctIndex": 0,
       "difficulty": 2
     }

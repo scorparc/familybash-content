@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "pt",
-  "revision": 3,
+  "revision": 4,
   "title": "Verdade ou desafio – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -676,6 +676,102 @@
       "tags": ["winter"],
       "kind": "dare",
       "text": "Deseja a cada pessoa algo de bom para o ano novo."
+    },
+    {
+      "id": "tod_pt_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "O que farias se fosses invisível durante um dia?"
+    },
+    {
+      "id": "tod_pt_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "De que tinhas medo antigamente e agora já não tens?"
+    },
+    {
+      "id": "tod_pt_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Que três coisas levarias para uma ilha deserta?"
+    },
+    {
+      "id": "tod_pt_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "O que é que a pessoa à tua esquerda faz muito bem?"
+    },
+    {
+      "id": "tod_pt_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "De que comida não gostas nada?"
+    },
+    {
+      "id": "tod_pt_0059",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Que regra criarias para todos lá em casa?"
+    },
+    {
+      "id": "tod_pt_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Equilibra uma colher no dedo durante cinco segundos."
+    },
+    {
+      "id": "tod_pt_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Desenha uma casa de olhos fechados e mostra-a a todos."
+    },
+    {
+      "id": "tod_pt_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Mostra por gestos o que comeste hoje."
+    },
+    {
+      "id": "tod_pt_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Diz o teu nome ao contrário."
+    },
+    {
+      "id": "tod_pt_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Faz o relato desportivo do que se passa à mesa durante dez segundos."
+    },
+    {
+      "id": "tod_pt_0065",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Escolhe um objeto da mesa e vende-o como num anúncio."
     }
   ]
 }

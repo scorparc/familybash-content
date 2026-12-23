@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "es",
-  "revision": 4,
+  "revision": 5,
   "title": "Impostor – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -488,6 +488,348 @@
       "emoji": "⛸️",
       "category": "Invierno",
       "word": "Patín de hielo"
+    },
+    {
+      "id": "imp_es_0036",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animales",
+      "word": "León",
+      "emoji": "🦁"
+    },
+    {
+      "id": "imp_es_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animales",
+      "word": "Rana",
+      "emoji": "🐸"
+    },
+    {
+      "id": "imp_es_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animales",
+      "word": "Búho",
+      "emoji": "🦉"
+    },
+    {
+      "id": "imp_es_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animales",
+      "word": "Cocodrilo",
+      "emoji": "🐊"
+    },
+    {
+      "id": "imp_es_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Comida",
+      "word": "Queso",
+      "emoji": "🧀"
+    },
+    {
+      "id": "imp_es_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Comida",
+      "word": "Palomitas",
+      "emoji": "🍿"
+    },
+    {
+      "id": "imp_es_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Comida",
+      "word": "Sandía",
+      "emoji": "🍉"
+    },
+    {
+      "id": "imp_es_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Comida",
+      "word": "Miel",
+      "emoji": "🍯"
+    },
+    {
+      "id": "imp_es_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Casa",
+      "word": "Sofá",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "imp_es_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Casa",
+      "word": "Espejo",
+      "emoji": "🪞"
+    },
+    {
+      "id": "imp_es_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Casa",
+      "word": "Llave",
+      "emoji": "🔑"
+    },
+    {
+      "id": "imp_es_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Casa",
+      "word": "Despertador",
+      "emoji": "⏰"
+    },
+    {
+      "id": "imp_es_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Escuela",
+      "emoji": "🏫"
+    },
+    {
+      "id": "imp_es_0049",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Cine",
+      "emoji": "🎬"
+    },
+    {
+      "id": "imp_es_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Hospital",
+      "emoji": "🏥"
+    },
+    {
+      "id": "imp_es_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Castillo",
+      "emoji": "🏰"
+    },
+    {
+      "id": "imp_es_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Piscina",
+      "emoji": "🏊"
+    },
+    {
+      "id": "imp_es_0053",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Aeropuerto",
+      "emoji": "✈️"
+    },
+    {
+      "id": "imp_es_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Oficios",
+      "word": "Bombero",
+      "emoji": "🚒"
+    },
+    {
+      "id": "imp_es_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Oficios",
+      "word": "Panadero",
+      "emoji": "🥖"
+    },
+    {
+      "id": "imp_es_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Oficios",
+      "word": "Astronauta",
+      "emoji": "🧑‍🚀"
+    },
+    {
+      "id": "imp_es_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Transporte",
+      "word": "Cohete",
+      "emoji": "🚀"
+    },
+    {
+      "id": "imp_es_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Transporte",
+      "word": "Tractor",
+      "emoji": "🚜"
+    },
+    {
+      "id": "imp_es_0059",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Transporte",
+      "word": "Ambulancia",
+      "emoji": "🚑"
+    },
+    {
+      "id": "imp_es_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fiestas",
+      "word": "Tarta de cumpleaños",
+      "emoji": "🎂"
+    },
+    {
+      "id": "imp_es_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fiestas",
+      "word": "Globo",
+      "emoji": "🎈"
+    },
+    {
+      "id": "imp_es_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fiestas",
+      "word": "Fuegos artificiales",
+      "emoji": "🎆"
+    },
+    {
+      "id": "imp_es_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fantasía",
+      "word": "Dragón",
+      "emoji": "🐉"
+    },
+    {
+      "id": "imp_es_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fantasía",
+      "word": "Robot",
+      "emoji": "🤖"
+    },
+    {
+      "id": "imp_es_0065",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fantasía",
+      "word": "Pirata",
+      "emoji": "🏴‍☠️"
+    },
+    {
+      "id": "imp_es_0066",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Lugares",
+      "word": "Ascensor",
+      "emoji": "🛗"
+    },
+    {
+      "id": "imp_es_0067",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Tecnología",
+      "word": "Auriculares",
+      "emoji": "🎧"
+    },
+    {
+      "id": "imp_es_0068",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Oficios",
+      "word": "Dentista",
+      "emoji": "🦷"
+    },
+    {
+      "id": "imp_es_0069",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Viajes",
+      "word": "Hotel",
+      "emoji": "🏨"
+    },
+    {
+      "id": "imp_es_0070",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Viajes",
+      "word": "Pasaporte",
+      "emoji": "🛂"
+    },
+    {
+      "id": "imp_es_0071",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Naturaleza",
+      "word": "Volcán",
+      "emoji": "🌋"
+    },
+    {
+      "id": "imp_es_0072",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fiestas",
+      "word": "Boda",
+      "emoji": "💒"
+    },
+    {
+      "id": "imp_es_0073",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Viajes",
+      "word": "Atasco",
+      "emoji": "🚗"
     }
   ]
 }

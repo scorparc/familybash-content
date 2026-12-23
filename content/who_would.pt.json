@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "pt",
-  "revision": 3,
+  "revision": 4,
   "title": "Quem é mais provável? – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -465,6 +465,90 @@
       "tier": "free",
       "tags": ["winter"],
       "text": "Quem se esqueceria das luvas em qualquer lado?"
+    },
+    {
+      "id": "who_pt_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem falaria com um animal como se ele fosse responder?"
+    },
+    {
+      "id": "who_pt_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem iria buscar o correio de pijama?"
+    },
+    {
+      "id": "who_pt_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem partilharia a última fatia de bolo?"
+    },
+    {
+      "id": "who_pt_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem se riria antes de acabar a própria piada?"
+    },
+    {
+      "id": "who_pt_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem dormiria uma noite numa tenda no jardim?"
+    },
+    {
+      "id": "who_pt_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem viajaria até ao espaço com um astronauta?"
+    },
+    {
+      "id": "who_pt_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem provaria um prato novo de olhos fechados?"
+    },
+    {
+      "id": "who_pt_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem nunca desistiria de uma adivinha?"
+    },
+    {
+      "id": "who_pt_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem resolveria o mistério antes do detetive?"
+    },
+    {
+      "id": "who_pt_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem levaria uma colher de pau para uma ilha deserta?"
+    },
+    {
+      "id": "who_pt_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem escreveria uma mensagem e se esqueceria de a enviar?"
+    },
+    {
+      "id": "who_pt_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Quem voltaria das compras sem o mais importante?"
     }
   ]
 }

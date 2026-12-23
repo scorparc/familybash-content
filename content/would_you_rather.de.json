@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "would_you_rather",
   "language": "de",
-  "revision": 5,
+  "revision": 6,
   "title": "Würdest du lieber – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -241,6 +241,102 @@
       "tags": ["winter"],
       "optionA": "selbstgemachte Geschenke verschenken",
       "optionB": "gemeinsame Ausflüge verschenken"
+    },
+    {
+      "id": "wyr_de_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "einen Tag so klein wie eine Maus sein",
+      "optionB": "einen Tag so groß wie ein Haus sein"
+    },
+    {
+      "id": "wyr_de_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "eine Rutsche statt einer Treppe haben",
+      "optionB": "ein Trampolin statt eines Betts haben"
+    },
+    {
+      "id": "wyr_de_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "Pirat auf hoher See sein",
+      "optionB": "Ritter auf einer Burg sein"
+    },
+    {
+      "id": "wyr_de_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "nur noch flüstern können",
+      "optionB": "nur noch singen können"
+    },
+    {
+      "id": "wyr_de_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "einen Tag rückwärts gehen",
+      "optionB": "einen Tag auf einem Bein hüpfen"
+    },
+    {
+      "id": "wyr_de_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "Suppe mit der Gabel essen",
+      "optionB": "Spaghetti mit dem Löffel essen"
+    },
+    {
+      "id": "wyr_de_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "einen Elefanten baden",
+      "optionB": "einem Löwen die Mähne kämmen"
+    },
+    {
+      "id": "wyr_de_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "eine Nacht im Museum verbringen",
+      "optionB": "eine Nacht im Spielzeugladen verbringen"
+    },
+    {
+      "id": "wyr_de_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "jeden Film vor allen anderen sehen",
+      "optionB": "jedes Lied vor allen anderen hören"
+    },
+    {
+      "id": "wyr_de_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "ein Jahr ohne Süßes leben",
+      "optionB": "ein Jahr ohne Musik leben"
+    },
+    {
+      "id": "wyr_de_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "nie wieder bügeln müssen",
+      "optionB": "nie wieder abwaschen müssen"
+    },
+    {
+      "id": "wyr_de_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "optionA": "mit einem Wohnmobil um die Welt reisen",
+      "optionB": "mit einem Zug um die Welt reisen"
     }
   ]
 }

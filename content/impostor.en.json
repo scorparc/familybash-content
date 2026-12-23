@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "impostor",
   "language": "en",
-  "revision": 5,
+  "revision": 6,
   "title": "Impostor – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -241,6 +241,348 @@
       "emoji": "⛸️",
       "category": "Winter",
       "word": "Ice skate"
+    },
+    {
+      "id": "imp_en_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animals",
+      "word": "Lion",
+      "emoji": "🦁"
+    },
+    {
+      "id": "imp_en_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animals",
+      "word": "Frog",
+      "emoji": "🐸"
+    },
+    {
+      "id": "imp_en_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animals",
+      "word": "Owl",
+      "emoji": "🦉"
+    },
+    {
+      "id": "imp_en_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Animals",
+      "word": "Crocodile",
+      "emoji": "🐊"
+    },
+    {
+      "id": "imp_en_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Food",
+      "word": "Cheese",
+      "emoji": "🧀"
+    },
+    {
+      "id": "imp_en_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Food",
+      "word": "Popcorn",
+      "emoji": "🍿"
+    },
+    {
+      "id": "imp_en_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Food",
+      "word": "Watermelon",
+      "emoji": "🍉"
+    },
+    {
+      "id": "imp_en_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Food",
+      "word": "Honey",
+      "emoji": "🍯"
+    },
+    {
+      "id": "imp_en_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Home",
+      "word": "Sofa",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "imp_en_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Home",
+      "word": "Mirror",
+      "emoji": "🪞"
+    },
+    {
+      "id": "imp_en_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Home",
+      "word": "Key",
+      "emoji": "🔑"
+    },
+    {
+      "id": "imp_en_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Home",
+      "word": "Alarm clock",
+      "emoji": "⏰"
+    },
+    {
+      "id": "imp_en_0049",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "School",
+      "emoji": "🏫"
+    },
+    {
+      "id": "imp_en_0050",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "Movie theater",
+      "emoji": "🎬"
+    },
+    {
+      "id": "imp_en_0051",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "Hospital",
+      "emoji": "🏥"
+    },
+    {
+      "id": "imp_en_0052",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "Castle",
+      "emoji": "🏰"
+    },
+    {
+      "id": "imp_en_0053",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "Swimming pool",
+      "emoji": "🏊"
+    },
+    {
+      "id": "imp_en_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "Airport",
+      "emoji": "✈️"
+    },
+    {
+      "id": "imp_en_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Jobs",
+      "word": "Firefighter",
+      "emoji": "🚒"
+    },
+    {
+      "id": "imp_en_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Jobs",
+      "word": "Baker",
+      "emoji": "🥖"
+    },
+    {
+      "id": "imp_en_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Jobs",
+      "word": "Astronaut",
+      "emoji": "🧑‍🚀"
+    },
+    {
+      "id": "imp_en_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Vehicles",
+      "word": "Rocket",
+      "emoji": "🚀"
+    },
+    {
+      "id": "imp_en_0059",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Vehicles",
+      "word": "Tractor",
+      "emoji": "🚜"
+    },
+    {
+      "id": "imp_en_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Vehicles",
+      "word": "Ambulance",
+      "emoji": "🚑"
+    },
+    {
+      "id": "imp_en_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parties",
+      "word": "Birthday cake",
+      "emoji": "🎂"
+    },
+    {
+      "id": "imp_en_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parties",
+      "word": "Balloon",
+      "emoji": "🎈"
+    },
+    {
+      "id": "imp_en_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parties",
+      "word": "Fireworks",
+      "emoji": "🎆"
+    },
+    {
+      "id": "imp_en_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fantasy",
+      "word": "Dragon",
+      "emoji": "🐉"
+    },
+    {
+      "id": "imp_en_0065",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fantasy",
+      "word": "Robot",
+      "emoji": "🤖"
+    },
+    {
+      "id": "imp_en_0066",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Fantasy",
+      "word": "Pirate",
+      "emoji": "🏴‍☠️"
+    },
+    {
+      "id": "imp_en_0067",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Places",
+      "word": "Elevator",
+      "emoji": "🛗"
+    },
+    {
+      "id": "imp_en_0068",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Technology",
+      "word": "Headphones",
+      "emoji": "🎧"
+    },
+    {
+      "id": "imp_en_0069",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Jobs",
+      "word": "Dentist",
+      "emoji": "🦷"
+    },
+    {
+      "id": "imp_en_0070",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Travel",
+      "word": "Hotel",
+      "emoji": "🏨"
+    },
+    {
+      "id": "imp_en_0071",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Travel",
+      "word": "Passport",
+      "emoji": "🛂"
+    },
+    {
+      "id": "imp_en_0072",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Nature",
+      "word": "Volcano",
+      "emoji": "🌋"
+    },
+    {
+      "id": "imp_en_0073",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Parties",
+      "word": "Wedding",
+      "emoji": "💒"
+    },
+    {
+      "id": "imp_en_0074",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Travel",
+      "word": "Traffic jam",
+      "emoji": "🚗"
     }
   ]
 }

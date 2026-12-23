@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "es",
-  "revision": 4,
+  "revision": 5,
   "title": "Mímica – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -495,6 +495,150 @@
       "emoji": "🚗",
       "difficulty": 3,
       "term": "Quitar el hielo del parabrisas"
+    },
+    {
+      "id": "cha_es_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Canguro",
+      "emoji": "🦘",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Robot",
+      "emoji": "🤖",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Serpiente",
+      "emoji": "🐍",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Lavarse las manos",
+      "emoji": "🧼",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Saltar a la comba",
+      "emoji": "🪢",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Montar a caballo",
+      "emoji": "🏇",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Conducir un autobús",
+      "emoji": "🚌",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Soplar las velas",
+      "emoji": "🎂",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Estornudar",
+      "emoji": "🤧",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_es_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Llevar una maleta pesada",
+      "emoji": "🧳",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_es_0047",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Caminar por la cuerda floja",
+      "emoji": "🎪",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_es_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Quedarse atrapado en un ascensor",
+      "emoji": "🛗",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_es_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Ver una película de miedo",
+      "emoji": "😱",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_es_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Buscar cobertura con el móvil",
+      "emoji": "📶",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_es_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Aparcar en un hueco pequeño",
+      "emoji": "🚗",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_es_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Cambiar un pañal",
+      "emoji": "👶",
+      "difficulty": 3
     }
   ]
 }

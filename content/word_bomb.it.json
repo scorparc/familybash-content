@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "word_bomb",
   "language": "it",
-  "revision": 3,
+  "revision": 4,
   "title": "Bomba di parole – Italia",
   "minAppVersion": "1.1.0",
   "items": [
@@ -482,6 +482,110 @@
       "tags": ["winter"],
       "category": "Cose per una serata accogliente",
       "examples": "coperta, tè, gioco da tavolo"
+    },
+    {
+      "id": "wb_it_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose rotonde",
+      "examples": "palla, moneta, piatto"
+    },
+    {
+      "id": "wb_it_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose fredde",
+      "examples": "ghiaccio, neve, congelatore"
+    },
+    {
+      "id": "wb_it_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Gusti di gelato",
+      "examples": "vaniglia, cioccolato, fragola"
+    },
+    {
+      "id": "wb_it_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose di legno",
+      "examples": "tavolo, matita, porta"
+    },
+    {
+      "id": "wb_it_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose morbide",
+      "examples": "cuscino, cotone, peluche"
+    },
+    {
+      "id": "wb_it_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Al supermercato",
+      "examples": "pane, carrello, cassa"
+    },
+    {
+      "id": "wb_it_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Personaggi delle fiabe",
+      "examples": "principessa, strega, nano"
+    },
+    {
+      "id": "wb_it_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose che fanno rumore",
+      "examples": "tamburo, aspirapolvere, sirena"
+    },
+    {
+      "id": "wb_it_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose verdi",
+      "examples": "erba, cetriolo, rana"
+    },
+    {
+      "id": "wb_it_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "A una festa di compleanno",
+      "examples": "torta, palloncino, regalo"
+    },
+    {
+      "id": "wb_it_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Hobby",
+      "examples": "leggere, ballare, pescare"
+    },
+    {
+      "id": "wb_it_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Materie scolastiche",
+      "examples": "matematica, musica, storia"
+    },
+    {
+      "id": "wb_it_0051",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "category": "Cose con la spina",
+      "examples": "lampada, tostapane, televisore"
     }
   ]
 }

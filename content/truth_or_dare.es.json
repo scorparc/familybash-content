@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "es",
-  "revision": 3,
+  "revision": 4,
   "title": "Verdad o reto – España",
   "minAppVersion": "1.1.0",
   "items": [
@@ -676,6 +676,102 @@
       "tags": ["winter"],
       "kind": "dare",
       "text": "Desea algo bueno para el año nuevo a cada persona de la mesa."
+    },
+    {
+      "id": "tod_es_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué harías si fueras invisible durante un día?"
+    },
+    {
+      "id": "tod_es_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué te daba miedo antes y ahora ya no?"
+    },
+    {
+      "id": "tod_es_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué tres cosas te llevarías a una isla desierta?"
+    },
+    {
+      "id": "tod_es_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué se le da muy bien a la persona de tu izquierda?"
+    },
+    {
+      "id": "tod_es_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué comida no te gusta nada?"
+    },
+    {
+      "id": "tod_es_0059",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "¿Qué norma pondrías en casa para todos?"
+    },
+    {
+      "id": "tod_es_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Mantén una cuchara en equilibrio sobre el dedo cinco segundos."
+    },
+    {
+      "id": "tod_es_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Dibuja una casa con los ojos cerrados y enséñala."
+    },
+    {
+      "id": "tod_es_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Representa sin hablar lo que has comido hoy."
+    },
+    {
+      "id": "tod_es_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Di tu nombre al revés."
+    },
+    {
+      "id": "tod_es_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Narra durante diez segundos lo que pasa en la mesa como un comentarista deportivo."
+    },
+    {
+      "id": "tod_es_0065",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Elige un objeto de la mesa y véndelo como en un anuncio."
     }
   ]
 }

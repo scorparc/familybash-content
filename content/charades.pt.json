@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "charades",
   "language": "pt",
-  "revision": 4,
+  "revision": 5,
   "title": "Mímica – Portugal",
   "minAppVersion": "1.1.0",
   "items": [
@@ -495,6 +495,150 @@
       "emoji": "🚗",
       "difficulty": 3,
       "term": "Raspar o gelo do para-brisas"
+    },
+    {
+      "id": "cha_pt_0037",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Canguru",
+      "emoji": "🦘",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0038",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Robô",
+      "emoji": "🤖",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0039",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Cobra",
+      "emoji": "🐍",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0040",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Lavar as mãos",
+      "emoji": "🧼",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Saltar à corda",
+      "emoji": "🪢",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Andar a cavalo",
+      "emoji": "🏇",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Conduzir um autocarro",
+      "emoji": "🚌",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Apagar as velas do bolo",
+      "emoji": "🎂",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Espirrar",
+      "emoji": "🤧",
+      "difficulty": 1
+    },
+    {
+      "id": "cha_pt_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Carregar uma mala pesada",
+      "emoji": "🧳",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_pt_0047",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Andar na corda bamba",
+      "emoji": "🎪",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_pt_0048",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Ficar preso no elevador",
+      "emoji": "🛗",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_pt_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Ver um filme de terror",
+      "emoji": "😱",
+      "difficulty": 2
+    },
+    {
+      "id": "cha_pt_0050",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Procurar rede no telemóvel",
+      "emoji": "📶",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_pt_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Estacionar num lugar apertado",
+      "emoji": "🚗",
+      "difficulty": 3
+    },
+    {
+      "id": "cha_pt_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "term": "Mudar uma fralda",
+      "emoji": "👶",
+      "difficulty": 3
     }
   ]
 }

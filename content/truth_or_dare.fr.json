@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "fr",
-  "revision": 3,
+  "revision": 4,
   "title": "Action ou vérité – France",
   "minAppVersion": "1.1.0",
   "items": [
@@ -676,6 +676,102 @@
       "tags": ["winter"],
       "kind": "dare",
       "text": "Adresse un vœu à chacun pour la nouvelle année."
+    },
+    {
+      "id": "tod_fr_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Que ferais-tu si tu étais invisible pendant une journée ?"
+    },
+    {
+      "id": "tod_fr_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "De quoi avais-tu peur avant, mais plus maintenant ?"
+    },
+    {
+      "id": "tod_fr_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quelles trois choses emporterais-tu sur une île déserte ?"
+    },
+    {
+      "id": "tod_fr_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Pour quoi la personne à ta gauche est-elle très douée ?"
+    },
+    {
+      "id": "tod_fr_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quel aliment n'aimes-tu pas du tout ?"
+    },
+    {
+      "id": "tod_fr_0059",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Quelle règle créerais-tu pour toute la maison ?"
+    },
+    {
+      "id": "tod_fr_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Fais tenir une cuillère en équilibre sur ton doigt pendant cinq secondes."
+    },
+    {
+      "id": "tod_fr_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Dessine une maison les yeux fermés et montre-la."
+    },
+    {
+      "id": "tod_fr_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Mime ce que tu as mangé aujourd'hui."
+    },
+    {
+      "id": "tod_fr_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Dis ton prénom à l'envers."
+    },
+    {
+      "id": "tod_fr_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Commente pendant dix secondes ce qui se passe à table, comme un journaliste sportif."
+    },
+    {
+      "id": "tod_fr_0065",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Choisis un objet sur la table et vends-le comme dans une publicité."
     }
   ]
 }

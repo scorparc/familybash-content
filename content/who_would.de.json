@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "who_would",
   "language": "de",
-  "revision": 4,
+  "revision": 5,
   "title": "Wer würde eher – Basis DE",
   "minAppVersion": "1.1.0",
   "items": [
@@ -221,6 +221,90 @@
       "tier": "free",
       "tags": ["winter"],
       "text": "Wer würde eher die Handschuhe irgendwo vergessen?"
+    },
+    {
+      "id": "who_de_0041",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher mit einem Tier sprechen, als würde es antworten?"
+    },
+    {
+      "id": "who_de_0042",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher im Schlafanzug zum Briefkasten gehen?"
+    },
+    {
+      "id": "who_de_0043",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher das letzte Stück Kuchen teilen?"
+    },
+    {
+      "id": "who_de_0044",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher bei einem Witz vor der Pointe lachen?"
+    },
+    {
+      "id": "who_de_0045",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher eine Nacht im Zelt im Garten schlafen?"
+    },
+    {
+      "id": "who_de_0046",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher mit einem Astronauten ins All fliegen?"
+    },
+    {
+      "id": "who_de_0047",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher ein neues Gericht mit geschlossenen Augen probieren?"
+    },
+    {
+      "id": "who_de_0048",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher beim Rätselraten nicht aufgeben?"
+    },
+    {
+      "id": "who_de_0049",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher die Lösung im Krimi als Erstes erraten?"
+    },
+    {
+      "id": "who_de_0050",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher auf eine einsame Insel einen Kochlöffel mitnehmen?"
+    },
+    {
+      "id": "who_de_0051",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher eine Nachricht tippen und nie abschicken?"
+    },
+    {
+      "id": "who_de_0052",
+      "ageBands": ["teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "text": "Wer würde eher mit dem Einkauf ohne das Wichtigste heimkommen?"
     }
   ]
 }

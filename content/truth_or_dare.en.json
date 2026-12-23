@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "mode": "truth_or_dare",
   "language": "en",
-  "revision": 6,
+  "revision": 7,
   "title": "Truth or Dare – Core EN",
   "minAppVersion": "1.1.0",
   "items": [
@@ -360,6 +360,102 @@
       "tags": ["winter"],
       "kind": "dare",
       "text": "Give everyone at the table a good wish for the new year."
+    },
+    {
+      "id": "tod_en_0054",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "What would you do if you were invisible for one day?"
+    },
+    {
+      "id": "tod_en_0055",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "What used to scare you but doesn't anymore?"
+    },
+    {
+      "id": "tod_en_0056",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Which three things would you take to a desert island?"
+    },
+    {
+      "id": "tod_en_0057",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "What is the person on your left really good at?"
+    },
+    {
+      "id": "tod_en_0058",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Which food do you not like at all?"
+    },
+    {
+      "id": "tod_en_0059",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "truth",
+      "text": "Which rule would you introduce for everyone at home?"
+    },
+    {
+      "id": "tod_en_0060",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Balance a spoon on your finger for five seconds."
+    },
+    {
+      "id": "tod_en_0061",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Draw a house with your eyes closed and show everyone."
+    },
+    {
+      "id": "tod_en_0062",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Act out what you ate today without speaking."
+    },
+    {
+      "id": "tod_en_0063",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Say your name backwards."
+    },
+    {
+      "id": "tod_en_0064",
+      "ageBands": ["kid_6_9", "kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Be a sports commentator for ten seconds and describe what's happening at the table."
+    },
+    {
+      "id": "tod_en_0065",
+      "ageBands": ["kid_10_13", "teen", "adult", "senior"],
+      "filter": "clean",
+      "tier": "free",
+      "kind": "dare",
+      "text": "Pick something on the table and sell it like in a commercial."
     }
   ]
 }
